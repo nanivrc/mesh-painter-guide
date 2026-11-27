@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>補助パネル | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-6">画面とパネル</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg>補助パネル</h1>
+<dl class="facts">
+<div>
+<dt>場所</dt>
+<dd><a href="#assist">補助パネル</a>、<a class="place" href="screen.html#area-10">バリュー</a>、<a class="place" href="screen.html#area-11">参照画像</a>、<a class="place" href="screen.html#area-5">試し描き</a></dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#assist">補助</a></li>
+<li class="l3"><a href="#wire-color">ワイヤ色</a></li>
+<li class="l2"><a href="#ruler">定規</a></li>
+<li class="l3"><a href="#ruler-symmetry">対称</a></li>
+<li class="l3"><a href="#ruler-straight">直線</a></li>
+<li class="l3"><a href="#ruler-concentric">同心円</a></li>
+<li class="l3"><a href="#ruler-enabled">対称定規 (2D) / 直線定規 (2D) / 同心円定規 (2D)</a></li>
+<li class="l3"><a href="#place-ruler">定規を配置</a></li>
+<li class="l2"><a href="#value">バリュー</a></li>
+<li class="l3"><a href="#value-view">バリュー表示</a></li>
+<li class="l3"><a href="#value-pin">ピン配置</a></li>
+<li class="l3"><a href="#value-circle">バリューサークル</a></li>
+<li class="l2"><a href="#reference">参照画像</a></li>
+<li class="l3"><a href="#reference-clear">解除</a></li>
+<li class="l3"><a href="#reference-eyedropper">スポイト</a></li>
+<li class="l3"><a href="#reference-overlay">半透明で重ねる</a></li>
+<li class="l2"><a href="#scratch">試し描き</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<h2 id="assist">補助</h2>
+<p>補助パネルには、「2Dビュー」と「ワイヤ / 定規」の2つの見出しがあります。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>見出し</th><th>項目</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">「2Dビュー」</th><td>「回転」の行：<a href="view.html#rotate-left">左回転、右回転</a>、<a href="view.html#reset-display">リセット</a><br>「反転」の行：<a href="view.html#flip-h">左右反転、上下反転</a></td></tr>
+<tr><th scope="row">「ワイヤ / 定規」</th><td><a href="view.html#uv-wire-2d">UVワイヤ 2D</a>、<a href="view.html#uv-wire-3d">UVワイヤ 3D</a>、<a href="#wire-color">ワイヤ色</a>、定規の種類（<a href="#ruler-symmetry">対称</a>、<a href="#ruler-straight">直線</a>、<a href="#ruler-concentric">同心円</a>）、<a href="#ruler-enabled">定規のオンとオフ</a>、<a href="#place-ruler">定規を配置</a></td></tr>
+</tbody>
+</table></div>
+<p>「2Dビュー」の項目と UVワイヤの切り替えは、ヘッダーと2Dビューのボタンにある、同じ名前のボタンと同じ働きです。説明は「<a href="view.html#view2d">ビューと表示</a>」にあります。</p>
+<section class="item">
+<h3 id="wire-color">ワイヤ色</h3>
+<dl class="spec">
+<div>
+<dt>条件</dt>
+<dd>「UVワイヤ 2D」、または「UVワイヤ 3D」がオンのとき</dd></div>
+</dl>
+<p>UVワイヤの線の色です。色の欄をクリックして色を選択します。<br>2Dビューのワイヤと3Dビューのワイヤに、同じ色が使われます。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">初期の色（水色）</div><img src="img/assist_wire_default.png?v=244e6f99" alt="初期の色（水色）" width="900" height="640" loading="lazy"></div>
+<div>
+<div class="pair-label">赤（230, 26, 26）</div><img src="img/assist_wire_red.png?v=2f8077e0" alt="赤（230, 26, 26）" width="900" height="640" loading="lazy"></div></div>
+<figcaption>「UVワイヤ 3D」と「UVワイヤ 2D」をオンにして、ワイヤ色だけを変えたとき。3Dビューと2Dビューの両方のワイヤが同じ色になる</figcaption></figure>
+</section>
+<h2 id="ruler">定規</h2>
+<p>2Dビューに定規の線を配置し、その線を基準にして描画します。</p>
+<ol class="steps">
+<li>
+<div class="step-main">補助パネルの「ワイヤ / 定規」で、「対称」「直線」「同心円」のいずれかをクリックする。</div>
+<div class="step-sub">定規がオンになります。</div></li>
+<li>
+<div class="step-main">「定規を配置」をクリックする。</div></li>
+<li>
+<div class="step-main">2Dビューの上で、線の始点から終点までドラッグする。</div>
+<div class="step-sub">ドラッグした位置に定規の線が引き直されます。</div></li>
+<li>
+<div class="step-main">2Dビューで描画する。</div></li>
+</ol>
+<ul>
+<li>定規をオンにすると、<a href="view.html#mirror">ミラー</a>はオフになります。ミラーをオンにすると、定規はオフになります。</li>
+<li>定規がオンの間は、3Dビューでの描画を受け付けません。</li>
+<li>選択中の種類のボタンをもう一度クリックすると、定規がオフになり、ツールがブラシに替わります。</li>
+</ul>
+<section class="item">
+<h3 id="ruler-symmetry">対称</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#assist">補助パネル</a> ＞ ワイヤ / 定規</dd></div>
+</dl>
+<p>定規の線を軸に、線対称の位置にも同時に描画されます。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">定規なし</div><img src="img/ruler_none_wave.png?v=7b0c4234" alt="定規なし" width="766" height="766" loading="lazy"></div>
+<div>
+<div class="pair-label">対称の定規</div><img src="img/ruler_symmetry.png?v=a2b557e5" alt="対称の定規" width="766" height="766" loading="lazy"></div></div>
+<figcaption>同じ波線を描いたとき。対称の定規では、縦の定規の線を軸に、反対側にも同じ線が描かれる</figcaption></figure>
+<p>対象は、ブラシ、消しゴム、ぼかし / 指先です。2Dビューで配置するデカール、パターン、テキストも、線対称の位置に同じものが配置されます。</p>
+<p>モデルの左右を基準にして反対側へ描画するときは、<a href="view.html#mirror">ミラー</a>を使用します。</p>
+</section>
+<section class="item">
+<h3 id="ruler-straight">直線</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#assist">補助パネル</a> ＞ ワイヤ / 定規</dd></div>
+</dl>
+<p>描画した線が、定規の線と平行な直線になります。<br>線は、描き始めた位置を通ります。カーソルを斜めに動かしても、定規の線と平行な方向の動きだけが線になります。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">定規なし</div><img src="img/ruler_none_line.png?v=7c700b86" alt="定規なし" width="766" height="766" loading="lazy"></div>
+<div>
+<div class="pair-label">直線の定規</div><img src="img/ruler_straight.png?v=55e43780" alt="直線の定規" width="766" height="766" loading="lazy"></div></div>
+<figcaption>横に波線をドラッグしたとき。直線の定規では、斜めに置いた定規の線と平行な直線になる</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="ruler-concentric">同心円</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#assist">補助パネル</a> ＞ ワイヤ / 定規</dd></div>
+</dl>
+<p>描画した線が、定規の始点を中心とする円の上をなぞる線になります。<br>円の半径は、定規の始点から、描き始めた位置までの距離です。描き始める位置を変えると、中心が同じで半径が異なる円を描けます。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">定規なし</div><img src="img/ruler_none_diag.png?v=5ff1ef57" alt="定規なし" width="766" height="766" loading="lazy"></div>
+<div>
+<div class="pair-label">同心円の定規</div><img src="img/ruler_concentric.png?v=c1dee5e2" alt="同心円の定規" width="766" height="766" loading="lazy"></div></div>
+<figcaption>同じ斜めのドラッグをしたとき。同心円の定規では、中央に置いた定規の始点を中心とする円の上の線になる</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="ruler-enabled">対称定規 (2D) / 直線定規 (2D) / 同心円定規 (2D)</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#assist">補助パネル</a> ＞ ワイヤ / 定規</dd></div>
+</dl>
+<p>選択中の種類の定規の、オンとオフを切り替えます。</p>
+<ul>
+<li>オンにすると、定規の線が2Dビューに表示され、描画に定規が働きます。</li>
+<li>オフにすると、定規が解除され、ツールがブラシに替わります。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="place-ruler">定規を配置</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#assist">補助パネル</a> ＞ ワイヤ / 定規</dd></div>
+<div>
+<dt>条件</dt>
+<dd>定規がオンのとき、または配置の途中</dd></div>
+</dl>
+<p>クリックすると定規の配置が始まります。<br>2Dビューで始点から終点までドラッグすると、定規の線が引き直されます。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">対称の定規がオンの補助パネル</div><img src="img/assist_place_ruler_before.png?v=e8bd8f90" alt="対称の定規がオンの補助パネル" width="321" height="290" loading="lazy"></div>
+<div>
+<div class="pair-label">配置の途中の補助パネル</div><img src="img/assist_place_ruler_after.png?v=0d26c46c" alt="配置の途中の補助パネル" width="321" height="290" loading="lazy"></div></div>
+<figcaption>対称の定規がオンのときと、「定規を配置」をクリックした後。ボタンの文字が「キャンセル」に替わる</figcaption></figure>
+<p>3Dビューをクリックしたときも、配置を取りやめます。</p>
+</section>
+<h2 id="value">バリュー</h2>
+<p>バリューパネルでは、色の違いを除いた、明るさだけの見え方を確かめます。</p>
+<section class="item">
+<h3 id="value-view">バリュー表示</h3>
+<p>オンにすると、3Dビューと2Dビューが、明るさだけを表す灰色の濃淡で表示されます。<br>表示だけが変わり、テクスチャには影響しません。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">バリュー表示オフ</div><img src="img/view_base.png?v=a3867daf" alt="バリュー表示オフ" width="900" height="467" loading="lazy"></div>
+<div>
+<div class="pair-label">バリュー表示オン</div><img src="img/value_view_on.png?v=d14ea5c9" alt="バリュー表示オン" width="900" height="467" loading="lazy"></div></div>
+<figcaption>同じモデルとテクスチャで、バリュー表示をオンにしたとき</figcaption></figure>
+<p>次の項目は、「バリュー表示」がオンのときだけ変更できます。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>項目</th><th>値</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">「バンド表示」</th><td>なし / 5 / 7 / 10</td><td>明るさを、選択した数の段階に区切って表示します。数が小さいほど、大まかな明暗のまとまりになります。「なし」では、区切らずに滑らかな濃淡で表示します。</td></tr>
+<tr><th scope="row">「カラーサークルも連動」</th><td>オン / オフ</td><td>オンにすると、カラーパネルの<a href="color.html#color-circle">カラーサークル</a>と<a href="color.html#color-bar">カラーバー</a>も、灰色の濃淡で表示されます。</td></tr>
+</tbody>
+</table></div>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">バンド表示 なし</div><img src="img/value_view_on.png?v=d14ea5c9" alt="バンド表示 なし" width="900" height="467" loading="lazy"></div>
+<div>
+<div class="pair-label">バンド表示 5</div><img src="img/value_band5.png?v=7315e091" alt="バンド表示 5" width="900" height="467" loading="lazy"></div></div>
+<figcaption>バリュー表示がオンのときに、「バンド表示」を 5 にしたとき。明るさが 5 段階に区切られる</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="value-pin">ピン配置</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-10">バリュー</a> ＞ バリューピン</dd></div>
+</dl>
+<p>2Dビューのテクスチャの上にピンを置き、その位置の色の明るさを、<a href="#value-circle">バリューサークル</a>の明るさとして使います。</p>
+<ol class="steps">
+<li>
+<div class="step-main">「ピン配置」をクリックする。</div></li>
+<li>
+<div class="step-main">2Dビューで、明るさの基準にする位置をクリックする。</div>
+<div class="step-sub">クリックした位置にピンが置かれます。</div></li>
+</ol>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>項目</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">ピンをドラッグ</th><td>2Dビューの上でピンをドラッグすると、ピンの位置が変わります。</td></tr>
+<tr><th scope="row">「解除」</th><td>ピンを外します。</td></tr>
+</tbody>
+</table></div>
+</section>
+<section class="item">
+<h3 id="value-circle">バリューサークル</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-10">バリュー</a></dd></div>
+</dl>
+<p>明るさを固定したまま、色相と彩度だけが異なる色を並べた円です。<br>円の中をクリックまたはドラッグすると、その位置の色が、カラーパネルで色を変更する対象（描画色または2ndカラー）の色になります。選択した色は、スウォッチパネルの「<a href="color.html#color-history">履歴</a>」にも追加されます。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">ピンを置く前のバリューサークル</div><img src="img/value_circle_before.png?v=4b382139" alt="ピンを置く前のバリューサークル" width="303" height="255" loading="lazy"></div>
+<div>
+<div class="pair-label">暗い色の位置にピンを置いた後のバリューサークル</div><img src="img/value_circle_after.png?v=a7f98af4" alt="暗い色の位置にピンを置いた後のバリューサークル" width="303" height="255" loading="lazy"></div></div>
+<figcaption>ピンを置く前と、暗い色の位置にピンを置いた後。円の明るさがピンの位置の色の明るさになる</figcaption></figure>
+<p>円の明るさは、<a href="#value-pin">ピン</a>の位置の色の明るさです。ピンが無いときは、中間の明るさになります。</p>
+</section>
+<h2 id="reference">参照画像</h2>
+<p>手本にする画像を読み込んで、パネルの中に表示します。</p>
+<ol class="steps">
+<li>
+<div class="step-main">「画像を追加」をクリックする。</div></li>
+<li>
+<div class="step-main">PNG、または JPEG の画像を選択する。</div>
+<div class="step-sub">パネルの下の「半透明で重ねる」と「不透明度」で、重ね方を指定します。</div></li>
+</ol>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>操作</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">画像の枠の上でマウスホイールを回す</th><td>画像の表示が拡大または縮小されます。</td></tr>
+<tr><th scope="row">画像の枠の中を左ドラッグ</th><td>画像の表示の位置が動きます。</td></tr>
+</tbody>
+</table></div>
+<p>参照画像は、ヘッダーのテクスチャのタブごとに別々に保持されます。</p>
+<section class="item">
+<h3 id="reference-clear">解除</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-11">参照画像</a></dd></div>
+</dl>
+<p>参照画像を外し、表示の倍率と位置を初めの状態に戻します。画像のファイルは削除されません。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">参照画像を読み込んだ参照画像パネル</div><img src="img/assist_reference_before.png?v=618a738b" alt="参照画像を読み込んだ参照画像パネル" width="303" height="252" loading="lazy"></div>
+<div>
+<div class="pair-label">解除した後の参照画像パネル</div><img src="img/assist_reference_cleared.png?v=82cebbe1" alt="解除した後の参照画像パネル" width="303" height="252" loading="lazy"></div></div>
+<figcaption>参照画像を読み込んでいるときと、「解除」をクリックした後</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="reference-eyedropper">スポイト</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-11">参照画像</a></dd></div>
+</dl>
+<p>参照画像の色を、描画に使う色として取得します。</p>
+<ol class="steps">
+<li>
+<div class="step-main">スポイトのボタンをクリックしてオンにする。</div></li>
+<li>
+<div class="step-main">参照画像の枠の中をクリックする。</div>
+<div class="step-sub">クリックした位置の色が、カラーパネルで色を変更する対象の色になります。</div></li>
+<li>
+<div class="step-main">もう一度スポイトのボタンをクリックして、オフにする。</div></li>
+</ol>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">スポイトをオンにする前</div><img src="img/assist_eyedropper_before.png?v=8ca639f4" alt="スポイトをオンにする前" width="303" height="330" loading="lazy"></div>
+<div>
+<div class="pair-label">スポイトをオンにして、緑の部分をクリックした後</div><img src="img/assist_eyedropper_green.png?v=9e302270" alt="スポイトをオンにして、緑の部分をクリックした後" width="303" height="330" loading="lazy"></div></div>
+<figcaption>スポイトをオンにして、参照画像の緑の部分をクリックしたとき。カラーパネルの描画色が緑になる</figcaption></figure>
+<p>オフにするまで、続けて何回でも色を取得できます。</p>
+</section>
+<section class="item">
+<h3 id="reference-overlay">半透明で重ねる</h3>
+<dl class="spec">
+<div>
+<dt>不透明度</dt>
+<dd>0〜1</dd></div>
+</dl>
+<p>オンにすると、参照画像が、2Dビューのテクスチャの上に半透明で重ねて表示されます。<br>「不透明度」は、重ねた画像の濃さです。値が大きいほど参照画像が濃く表示され、下のテクスチャが見えにくくなります。「半透明で重ねる」がオンのときだけ変更できます。</p>
+<div class="gallery">
+<figure><img src="img/assist_reference_off.png?v=40eaf1c7" alt="オフ" width="382" height="212" loading="lazy">
+<figcaption>オフ</figcaption></figure>
+<figure><img src="img/assist_reference_50.png?v=5f40bf63" alt="オン・不透明度 0.5" width="382" height="212" loading="lazy">
+<figcaption>オン・不透明度 0.5</figcaption></figure>
+<figure><img src="img/assist_reference_100.png?v=f35b19b0" alt="オン・不透明度 1" width="382" height="212" loading="lazy">
+<figcaption>オン・不透明度 1</figcaption></figure></div>
+<p class="gallery-cap">赤い波線と青い帯を描いたテクスチャに、縞と円の参照画像を読み込んだとき</p>
+</section>
+<h2 id="scratch">試し描き</h2>
+<p>白い紙に、選択中のブラシで線を描いて、線の太さや質感を確かめます。<br>紙に描いた線は、描画対象のテクスチャにも、取り消しの履歴にも影響しません。</p>
+<p>「クリア」（ごみ箱のアイコン）をクリックすると、紙に描いた線がすべて消えます。</p>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="view.html">ビューと表示</a>：2Dビューの回転と反転、UVワイヤ、ミラーの説明があります。</li>
+<li><a href="color.html">カラー</a>：バリューサークルと参照画像のスポイトで取得した色は、カラーパネルの描画色または2ndカラーになります。</li>
+<li><a href="panels.html#panel-right-column">パネル配置</a>：各パネルを置く列と順番を変更できます。</li>
+<li><a href="tool-eyedropper.html">スポイト</a>：ビューに表示されている色を取得するツールです。</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#assist">補助</a></li>
+<li class="l3"><a href="#wire-color">ワイヤ色</a></li>
+<li class="l2"><a href="#ruler">定規</a></li>
+<li class="l3"><a href="#ruler-symmetry">対称</a></li>
+<li class="l3"><a href="#ruler-straight">直線</a></li>
+<li class="l3"><a href="#ruler-concentric">同心円</a></li>
+<li class="l3"><a href="#ruler-enabled">対称定規 (2D) / 直線定規 (2D) / 同心円定規 (2D)</a></li>
+<li class="l3"><a href="#place-ruler">定規を配置</a></li>
+<li class="l2"><a href="#value">バリュー</a></li>
+<li class="l3"><a href="#value-view">バリュー表示</a></li>
+<li class="l3"><a href="#value-pin">ピン配置</a></li>
+<li class="l3"><a href="#value-circle">バリューサークル</a></li>
+<li class="l2"><a href="#reference">参照画像</a></li>
+<li class="l3"><a href="#reference-clear">解除</a></li>
+<li class="l3"><a href="#reference-eyedropper">スポイト</a></li>
+<li class="l3"><a href="#reference-overlay">半透明で重ねる</a></li>
+<li class="l2"><a href="#scratch">試し描き</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

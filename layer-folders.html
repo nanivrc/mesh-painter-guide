@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>フォルダー | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-4">レイヤー</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg>フォルダー</h1>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#folders">概要</a></li>
+<li class="l2"><a href="#items">項目</a></li>
+<li class="l3"><a href="#folder-create">フォルダー作成</a></li>
+<li class="l3"><a href="#group-into-folder">フォルダーにまとめる</a></li>
+<li class="l3"><a href="#folder-expand">フォルダーを展開</a></li>
+<li class="l3"><a href="#folder-settings">設定欄</a></li>
+<li class="l3"><a href="#folder-opacity">不透明度（フォルダー）</a></li>
+<li class="l3"><a href="#folder-blend-mode">合成モード（フォルダー）</a></li>
+<li class="l3"><a href="#folder-ungroup">フォルダーを解除</a></li>
+<li class="l3"><a href="#folder-merge">フォルダーを結合</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<figure class="shot"><img src="img/lyr_folder_panel.png?v=ba5c5e91" alt="赤い波線のレイヤーを「フォルダー 1」にまとめたときのレイヤーパネル" width="292" height="340" loading="lazy">
+<figcaption>赤い波線のレイヤーを「フォルダー 1」にまとめたときのレイヤーパネル</figcaption></figure>
+<h2 id="folders">概要</h2>
+<p>フォルダーに入れたレイヤーには、フォルダーの表示、不透明度、合成モード、マスクがまとめて掛かります。<br>フォルダーの中に、フォルダーを入れることはできません。フォルダーに、編集ロックはありません。</p>
+<p>そのフォルダーに対する操作は、フォルダーの行を右クリックして選択します。</p>
+<figure class="shot"><img src="img/layer-folders_menu_folder.png?v=572d5ce0" alt="フォルダーの行を右クリックしたときのメニュー" width="165" height="182" loading="lazy">
+<figcaption>中身の入ったフォルダーの行を右クリックしたとき。</figcaption></figure>
+<h2 id="items">項目</h2>
+<section class="item">
+<h3 id="folder-create">フォルダー作成</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-9">レイヤー</a></dd></div>
+</dl>
+<p>中のレイヤーが 0 枚のフォルダー「フォルダー N」が、選択中の行のすぐ上に追加され、選択されます。<br>フォルダー、またはフォルダーの中のレイヤーを選択しているときは、そのフォルダーのすぐ上（フォルダーの外）に追加されます。<br>選択中のレイヤーは、新しいフォルダーの中へ入りません。レイヤーを入れるには、レイヤーの行をフォルダーの行へ<a href="layers.html#list-drag">ドラッグ</a>します。</p>
+<div class="gallery">
+<figure><img src="img/layer-folders_create_before.png?v=f95a7180" alt="作成する前" width="293" height="480" loading="lazy">
+<figcaption>作成する前</figcaption></figure>
+<figure><img src="img/layer-folders_create_after.png?v=f34281b3" alt="作成した後" width="293" height="480" loading="lazy">
+<figcaption>作成した後</figcaption></figure></div>
+<p class="gallery-cap">「上のレイヤー」を選択して「フォルダー作成」を実行したとき。中身が無いフォルダーが追加され、選択される。「上のレイヤー」はフォルダーの外のまま</p>
+<p>フォルダーは 256 個まで追加できます。</p>
+</section>
+<section class="item">
+<h3 id="group-into-folder">フォルダーにまとめる</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-9">レイヤーの右クリックメニュー</a>（複数を選択しているとき）</dd></div>
+</dl>
+<p>選択したレイヤーのうち一番上のレイヤーの位置に、新しいフォルダー「フォルダー N」が追加され、選択したレイヤーのすべてが、一覧の順のまま、そのフォルダーの中へ入ります。</p>
+<div class="gallery">
+<figure><img src="img/layer-folders_group_before.png?v=7b863436" alt="まとめる前" width="293" height="480" loading="lazy">
+<figcaption>まとめる前</figcaption></figure>
+<figure><img src="img/layer-folders_group_after.png?v=647f9d00" alt="まとめた後" width="293" height="480" loading="lazy">
+<figcaption>まとめた後</figcaption></figure></div>
+<p class="gallery-cap">「上のレイヤー」と「レイヤー 1」を選択して「フォルダーにまとめる」を実行したとき。2枚が、一覧の順のまま新しいフォルダーの中に入り、フォルダーが選択される</p>
+<p>フォルダーを含まない、レイヤーだけの選択で実行します。</p>
+</section>
+<section class="item">
+<h3 id="folder-expand">フォルダーを展開</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-9">レイヤー</a> ＞ 一覧</dd></div>
+</dl>
+<p>フォルダーの中のレイヤーの行を、一覧に表示するか、隠すかを切り替えます。</p>
+<div class="gallery">
+<figure><img src="img/layer-folders_expand_open.png?v=647f9d00" alt="開いたフォルダー" width="293" height="480" loading="lazy">
+<figcaption>開いたフォルダー</figcaption></figure>
+<figure><img src="img/layer-folders_expand_closed.png?v=a5fd752d" alt="閉じたフォルダー" width="293" height="480" loading="lazy">
+<figcaption>閉じたフォルダー</figcaption></figure></div>
+<p class="gallery-cap">開閉のアイコンをクリックしたとき。閉じると、中のレイヤーの行が一覧から隠れる</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>操作</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">開閉のアイコンをクリック</th><td>閉じているフォルダーは開き、開いているフォルダーは閉じます。選択は変わりません。</td></tr>
+<tr><th scope="row">行のほかの位置をクリック</th><td>フォルダーが選択されます。閉じているフォルダーは開きます。</td></tr>
+</tbody>
+</table></div>
+</section>
+<section class="item">
+<h3 id="folder-settings">設定欄</h3>
+<p>フォルダーでは、「<a href="#folder-opacity">不透明度</a>」と「<a href="#folder-blend-mode">合成モード</a>」を設定できます。マスクがあるフォルダーでは、「<a href="layer-mask.html#mask-enable">マスク</a>」も設定できます。</p>
+<div class="gallery">
+<figure><img src="img/layer-folders_settings.png?v=647f9d00" alt="フォルダーを選択" width="293" height="480" loading="lazy">
+<figcaption>フォルダーを選択</figcaption></figure></div>
+<p class="gallery-cap">フォルダーを選択したときの設定欄。フォルダーの名前、不透明度、合成モードが表示される</p>
+</section>
+<section class="item">
+<h3 id="folder-opacity">不透明度（フォルダー）</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜100%（1% 刻み）</dd></div>
+</dl>
+<p>フォルダーの中のレイヤーをまとめた結果の濃さです。</p>
+<div class="gallery">
+<figure><img src="img/layer_folders_base.png?v=ebb4abbe" alt="不透明度 100%" width="382" height="212" loading="lazy">
+<figcaption>不透明度 100%</figcaption></figure>
+<figure><img src="img/layer_folders_opacity_50.png?v=901ad830" alt="不透明度 50%" width="382" height="212" loading="lazy">
+<figcaption>不透明度 50%</figcaption></figure>
+<figure><img src="img/layer_folders_opacity_25.png?v=366d97ec" alt="不透明度 25%" width="382" height="212" loading="lazy">
+<figcaption>不透明度 25%</figcaption></figure></div>
+<p class="gallery-cap">赤い波線のレイヤーを入れたフォルダーの不透明度を変えたとき。下の青い帯が、波線を通して透けて見える</p>
+</section>
+<section class="item">
+<h3 id="folder-blend-mode">合成モード（フォルダー）</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>「通過」と、レイヤーの合成モードの 20 種</dd></div>
+</dl>
+<p>フォルダーの中のレイヤーを、フォルダーの下のレイヤーへ重ねる方法です。</p>
+<div class="gallery">
+<figure><img src="img/layer_folders_base.png?v=ebb4abbe" alt="通過" width="382" height="212" loading="lazy">
+<figcaption>通過</figcaption></figure>
+<figure><img src="img/layer_folders_blend_multiply.png?v=180af335" alt="乗算" width="382" height="212" loading="lazy">
+<figcaption>乗算</figcaption></figure>
+<figure><img src="img/layer_folders_blend_screen.png?v=e73b7c68" alt="スクリーン" width="382" height="212" loading="lazy">
+<figcaption>スクリーン</figcaption></figure>
+<figure><img src="img/layer_folders_blend_difference.png?v=e811dc3e" alt="差の絶対値" width="382" height="212" loading="lazy">
+<figcaption>差の絶対値</figcaption></figure></div>
+<p class="gallery-cap">赤い波線のレイヤーを入れたフォルダーの合成モードを変えたとき。青い帯の上で、フォルダーの内容の重なり方が変わる</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>合成モード</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr id="blend-pass-through"><th scope="row">通過</th><td>中のレイヤーが、1枚ずつ、それぞれの合成モードで、フォルダーの下のレイヤーへ重なります。フォルダーに入れていないときと同じ重なり方です。</td></tr>
+<tr><th scope="row">「通過」以外</th><td>中のレイヤーだけを先に1枚にまとめ、まとめた結果を、選択した合成モードで、フォルダーの下のレイヤーへ重ねます。中のレイヤーの合成モードは、フォルダーの中のレイヤーどうしにだけ効きます。</td></tr>
+</tbody>
+</table></div>
+<p>「通過」以外の選択肢ごとの結果は、レイヤーの「<a href="layer-appearance.html#blend-mode">合成モード</a>」と同じです。<br>「通過」でも、フォルダーの不透明度が 100% より小さいとき、有効なマスクがあるとき、フォルダーのすぐ上のレイヤーが「クリッピング」でフォルダーに掛かっているときは、中のレイヤーの合成モードは、フォルダーの中のレイヤーどうしにだけ効きます。</p>
+</section>
+<section class="item">
+<h3 id="folder-ungroup">フォルダーを解除</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-9">フォルダーの右クリックメニュー</a></dd></div>
+</dl>
+<p>フォルダーが無くなり、中のレイヤーが、一覧の同じ位置のまま、フォルダーの外へ出ます。<br>フォルダーの不透明度、合成モード、マスクは無くなります。</p>
+<div class="gallery">
+<figure><img src="img/layer-folders_ungroup_before.png?v=c72d263c" alt="解除する前" width="293" height="480" loading="lazy">
+<figcaption>解除する前</figcaption></figure>
+<figure><img src="img/layer-folders_ungroup_after.png?v=596c7091" alt="解除した後" width="293" height="480" loading="lazy">
+<figcaption>解除した後</figcaption></figure></div>
+<p class="gallery-cap">「フォルダー 1」で「フォルダーを解除」を実行したとき。フォルダーの行が無くなり、中のレイヤーが同じ位置のまま外へ出る</p>
+</section>
+<section class="item">
+<h3 id="folder-merge">フォルダーを結合</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-9">フォルダーの右クリックメニュー</a></dd></div>
+</dl>
+<p>フォルダーの中のレイヤーのすべてが、1枚のレイヤーになり、選択されます。<br>結合したレイヤーは、フォルダーがあった位置に入り、名前と「表示」はフォルダーのものを引き継ぎます。<br>フォルダーの不透明度とマスクは、結合したレイヤーの内容に反映されます。</p>
+<div class="gallery">
+<figure><img src="img/layer-folders_merge_before.png?v=647f9d00" alt="結合する前" width="293" height="480" loading="lazy">
+<figcaption>結合する前</figcaption></figure>
+<figure><img src="img/layer-folders_merge_after.png?v=17ddc432" alt="結合した後" width="293" height="480" loading="lazy">
+<figcaption>結合した後</figcaption></figure></div>
+<p class="gallery-cap">「フォルダー 1」で「フォルダーを結合」を実行したとき。中の2枚が、フォルダーの名前の1枚のレイヤーになり、選択される</p>
+</section>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="layers.html">レイヤー</a>：追加、削除、並べ替え、結合</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#folders">概要</a></li>
+<li class="l2"><a href="#items">項目</a></li>
+<li class="l3"><a href="#folder-create">フォルダー作成</a></li>
+<li class="l3"><a href="#group-into-folder">フォルダーにまとめる</a></li>
+<li class="l3"><a href="#folder-expand">フォルダーを展開</a></li>
+<li class="l3"><a href="#folder-settings">設定欄</a></li>
+<li class="l3"><a href="#folder-opacity">不透明度（フォルダー）</a></li>
+<li class="l3"><a href="#folder-blend-mode">合成モード（フォルダー）</a></li>
+<li class="l3"><a href="#folder-ungroup">フォルダーを解除</a></li>
+<li class="l3"><a href="#folder-merge">フォルダーを結合</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>保存と書き出し | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details open>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-1">開始と保存</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg>保存と書き出し</h1>
+<dl class="facts">
+<div>
+<dt>開き方</dt>
+<dd>ツールバー ＞ 「保存」をクリックします。</dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#kinds">種類と保存先</a></li>
+<li class="l2"><a href="#menu">保存ウィンドウ</a></li>
+<li class="l3"><a href="#save-menu">保存 / 読み込み</a></li>
+<li class="l2"><a href="#project">プロジェクト</a></li>
+<li class="l3"><a href="#save-project">プロジェクトを保存 (.meshpainter)</a></li>
+<li class="l3"><a href="#save-overwrite">プロジェクトを上書き保存</a></li>
+<li class="l3"><a href="#save-as">プロジェクトを別名保存</a></li>
+<li class="l3"><a href="#unsaved-entries-confirm">保存されないファイルがあります</a></li>
+<li class="l3"><a href="#external-change-confirm">保存先が変更されています</a></li>
+<li class="l2"><a href="#texture">テクスチャ / マテリアル</a></li>
+<li class="l3"><a href="#seam-guard">PNG シーム抑制 (px)</a></li>
+<li class="l3"><a href="#png-only">PNG のみ保存</a></li>
+<li class="l3"><a href="#jpg">JPG のみ保存</a></li>
+<li class="l3"><a href="#assign-current">現在のマテリアルに割り当て</a></li>
+<li class="l3"><a href="#assign-copy">マテリアルのコピーに割り当て</a></li>
+<li class="l2"><a href="#compare">比較</a></li>
+<li class="l3"><a href="#comparison-gif">比較GIFを書き出し</a></li>
+<li class="l3"><a href="#turntable-gif">ターンテーブルGIFを書き出し</a></li>
+<li class="l2"><a href="#layers">レイヤー互換</a></li>
+<li class="l3"><a href="#psd-export">PSD レイヤーを書き出し</a></li>
+<li class="l2"><a href="#channels">チャンネル</a></li>
+<li class="l3"><a href="#split-channels">RGBA 分解PNGを書き出し</a></li>
+<li class="l3"><a href="#repack">RGBA 再パック</a></li>
+<li class="l2"><a href="#autosave">自動保存</a></li>
+<li class="l2"><a href="#unsaved">未保存の表示</a></li>
+<li class="l3"><a href="#toolbar-unsaved">●未保存</a></li>
+<li class="l2"><a href="#close">終了時の確認</a></li>
+<li class="l3"><a href="#window-close-confirm">保存して閉じる</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<h2 id="kinds">種類と保存先</h2>
+<div class="box trial"><span class="box-label">体験版</span>
+<div>
+<p>保存と書き出しは使用できません。「保存 / 読み込み」ウィンドウでは、「プロジェクトを読み込み」と「PSD レイヤーを読み込み」を除くボタンと「PNG シーム抑制 (px)」をクリックできません。<span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>S</kbd></span>、<span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>S</kbd></span> でも保存されません。自動保存も行われません。<br>一覧は「<a href="trial.html#blocked">体験版の制限</a>」にあります。</p></div></div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>操作</th><th>保存されるもの</th><th>保存先</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row"><a href="#save-project">プロジェクトを保存 (.meshpainter)</a></th><td>開いているすべてのタブのレイヤー構成を含む作業データ</td><td>指定した場所の .meshpainter ファイル 1 つ</td></tr>
+<tr><th scope="row"><a href="#png-only">PNG のみ保存</a></th><td>表示中のタブのレイヤーを 1 枚に合成した画像（透明度付き）</td><td>Unity プロジェクトの中の PNG</td></tr>
+<tr><th scope="row"><a href="#jpg">JPG のみ保存</a></th><td>表示中のタブの合成結果を、背景色の上に重ねた画像（透明度なし）</td><td>指定した場所の JPG。Unity プロジェクトの外も指定できます</td></tr>
+<tr><th scope="row"><a href="#assign-current">現在のマテリアルに割り当て</a></th><td>「PNG のみ保存」と同じ PNG。この PNG を、編集中のマテリアルに割り当てます</td><td>Unity プロジェクトの中の PNG</td></tr>
+<tr><th scope="row"><a href="#assign-copy">マテリアルのコピーに割り当て</a></th><td>「PNG のみ保存」と同じ PNG と、マテリアルのコピー。この PNG をコピーに割り当て、描画対象のマテリアルをコピーへ差し替えます</td><td>Unity プロジェクトの中の PNG と .mat</td></tr>
+<tr><th scope="row"><a href="#comparison-gif">比較GIFを書き出し</a></th><td>編集前と現在の状態を交互に表示する GIF</td><td>指定した場所の GIF</td></tr>
+<tr><th scope="row"><a href="#turntable-gif">ターンテーブルGIFを書き出し</a></th><td>モデルが回転する GIF（512×512 px）</td><td>指定した場所の GIF</td></tr>
+<tr><th scope="row"><a href="#psd-export">PSD レイヤーを書き出し</a></th><td>表示中のタブのレイヤー構成</td><td>指定した場所の PSD</td></tr>
+<tr><th scope="row"><a href="#split-channels">RGBA 分解PNGを書き出し</a></th><td>表示中のタブの合成結果を R、G、B、A に分けた 4 枚の PNG</td><td>指定したフォルダー</td></tr>
+<tr><th scope="row"><a href="#repack">RGBA 再パック</a></th><td>読み込んだ画像を R、G、B、A にまとめた 1 枚の PNG</td><td>Unity プロジェクトの中の PNG</td></tr>
+<tr><th scope="row"><a href="#autosave">自動保存</a></th><td>編集中の作業データ（復元用）</td><td>Mesh Painter が管理する場所（自動で管理されます）</td></tr>
+</tbody>
+</table></div>
+<p>レイヤーを残して作業を続けるには「プロジェクトを保存 (.meshpainter)」を、アバターの見た目に反映するには「現在のマテリアルに割り当て」または「マテリアルのコピーに割り当て」を使用します。</p>
+<h2 id="menu">保存ウィンドウ</h2>
+<section class="item">
+<h3 id="save-menu">保存 / 読み込み</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-13">ツールバー</a></dd></div>
+</dl>
+<figure class="shot"><img src="img/win_save.png?v=7e15fd22" alt="保存 / 読み込みのウィンドウ" width="280" height="445" loading="lazy">
+<figcaption>保存のボタンをクリックすると開く「保存 / 読み込み」ウィンドウ。</figcaption></figure>
+<p>保存、書き出し、読み込みのボタンを集めたウィンドウです。ツールバーの保存のボタンで開きます。読み込みのボタンの説明は「<a href="import.html#kinds">読み込み</a>」にあります。</p>
+</section>
+<h2 id="project">プロジェクト</h2>
+<section class="item">
+<h3 id="save-project">プロジェクトを保存 (.meshpainter)</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#save-menu">「保存 / 読み込み」ウィンドウ</a>の「プロジェクト (レイヤー付き作業データ)」</dd></div>
+</dl>
+<p>開いているすべてのタブのレイヤー構成を含む作業データを、1 つの .meshpainter ファイルに保存します。<br>保存したファイルを「<a href="import.html#load-project">プロジェクトを読み込み</a>」で開くと、レイヤーを保ったまま作業を再開できます。<br>マテリアルとテクスチャのアセットは変更しません。</p>
+<ol class="steps">
+<li>
+<div class="step-main">「プロジェクトを保存 (.meshpainter)」をクリックする。</div></li>
+<li>
+<div class="step-main">保存先とファイル名を指定して保存する。</div></li>
+</ol>
+<p>このボタンは、クリックするたびに保存先を指定します。同じファイルへ上書きするには「<a href="#save-overwrite">プロジェクトを上書き保存</a>」を使用します。</p>
+<p>レイヤーが 256 枚、またはフォルダーが 256 個を超えていると、プロジェクトを保存できません。</p>
+</section>
+<section class="item">
+<h3 id="save-overwrite">プロジェクトを上書き保存</h3>
+<dl class="spec">
+<div>
+<dt>キー</dt>
+<dd><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>S</kbd></span></dd></div>
+</dl>
+<p>.meshpainter ファイルから開いた作業、または一度 .meshpainter ファイルへ保存した作業では、保存先を指定せずに、そのファイルへ上書き保存します。</p>
+<p>「<a href="import.html#psd-import">PSD レイヤーを読み込み</a>」でレイヤーを置き換えた後は、上書きする先が無いため、保存先を指定します。</p>
+</section>
+<section class="item">
+<h3 id="save-as">プロジェクトを別名保存</h3>
+<dl class="spec">
+<div>
+<dt>キー</dt>
+<dd><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>S</kbd></span></dd></div>
+</dl>
+<p>「プロジェクトを保存 (.meshpainter)」と同じ処理です。必ず保存先を指定します。</p>
+</section>
+<section class="item">
+<h3 id="unsaved-entries-confirm">保存されないファイルがあります</h3>
+<p>保存する前に、読み込めなかったファイルが保存されないことを確認して、保存するかどうかを選択します。<br>「保存する」をクリックすると保存し、「キャンセル」をクリックすると保存しません。</p>
+<figure class="shot"><img src="img/save_confirm_unsaved_entries.png?v=17ea4e40" alt="「保存されないファイルがあります」の確認" width="440" height="131" loading="lazy">
+<figcaption>上書き保存で、読み込めなかった 2 件のファイルが失われるときの確認。</figcaption></figure>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>保存の仕方</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">同じファイルへ上書き</th><td>読み込めなかったファイルは、そのファイルから失われます。</td></tr>
+<tr><th scope="row">新しい名前で保存</th><td>読み込めなかったファイルは新しいファイルに含まれません。元のファイルには残ります。</td></tr>
+</tbody>
+</table></div>
+<p>上書きで失いたくないときは、「キャンセル」をクリックしてから「プロジェクトを保存 (.meshpainter)」で別のファイル名を指定します。</p>
+</section>
+<section class="item">
+<h3 id="external-change-confirm">保存先が変更されています</h3>
+<p>ほかのアプリで変更されたファイルへ上書き保存しようとしたときに、保存のしかたを選択します。上書きすると、ほかのアプリで加えた変更が失われます。</p>
+<figure class="shot"><img src="img/save_confirm_external_change.png?v=87e47167" alt="「保存先が変更されています」の確認" width="440" height="117" loading="lazy">
+<figcaption>保存先のファイルが、ほかのアプリで変更されているときの確認。</figcaption></figure>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>ボタン</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">「別名で保存」</th><td>保存先を指定して、別のファイルへ保存します。保存先にあったファイルは変わりません。</td></tr>
+<tr><th scope="row">「上書きする」</th><td>保存先のファイルを、現在の作業データで置き換えます。</td></tr>
+</tbody>
+</table></div>
+</section>
+<h2 id="texture">テクスチャ / マテリアル</h2>
+<section class="item">
+<h3 id="seam-guard">PNG シーム抑制 (px)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜32</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a href="#save-menu">「保存 / 読み込み」ウィンドウ</a>の「テクスチャ / マテリアル」</dd></div>
+</dl>
+<p>PNG を保存するときに、UV 島の外側へ色を広げる幅です。<br>テクスチャが縮小または補間されて表示されるときに UV 島の境目に見える継ぎ目が、目立ちにくくなります。</p>
+<ul>
+<li>値が大きいほど、UV 島の外側の広い範囲に色が広がります。</li>
+<li>0 にすると、色を広げません。</li>
+</ul>
+<p>「PNG のみ保存」「現在のマテリアルに割り当て」「マテリアルのコピーに割り当て」で保存する PNG に使用されます。JPG には使用されません。</p>
+</section>
+<section class="item">
+<h3 id="png-only">PNG のみ保存</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#save-menu">「保存 / 読み込み」ウィンドウ</a>の「テクスチャ / マテリアル」</dd></div>
+</dl>
+<p>表示中のタブのレイヤーを 1 枚に合成し、透明度付きの PNG として Unity プロジェクトの中に保存します。マテリアルには割り当てません。<br>「参照のみ（出力なし）」に設定したレイヤーは、保存する画像に含まれません。</p>
+<ol class="steps">
+<li>
+<div class="step-main">「PNG のみ保存」をクリックする。</div></li>
+<li>
+<div class="step-main">保存先とファイル名を指定して保存する。</div>
+<div class="step-sub">保存先は Unity プロジェクトの中に限られます。</div></li>
+</ol>
+<p>元のテクスチャと異なる名前で保存すると、元のテクスチャのファイルは変わりません。</p>
+</section>
+<section class="item">
+<h3 id="jpg">JPG のみ保存</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#save-menu">「保存 / 読み込み」ウィンドウ</a>の「テクスチャ / マテリアル」</dd></div>
+</dl>
+<p>表示中のタブの合成結果を、JPG として書き出します。<br>「JPG のみ保存」をクリックしたあと、下の表の項目を指定し、「保存」をクリックして書き出し先を指定します。Unity プロジェクトの外も指定できます。<br>JPG は透明度を持てないため、透明な部分は「JPG 背景色」で塗られます。シーム抑制は行いません。マテリアルには割り当てません。</p>
+<figure class="shot"><img src="img/save_jpg.png?v=22991a85" alt="「JPG のみ保存」の設定" width="280" height="135" loading="lazy">
+<figcaption>「JPG のみ保存」をクリックした後の「保存 / 読み込み」ウィンドウ。</figcaption></figure>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>項目</th><th>値</th><th>内容</th></tr>
+</thead>
+<tbody>
+<tr id="jpg-quality"><th scope="row">「JPG 品質」</th><td>1〜100</td><td>JPG の画質です。</td></tr>
+<tr id="jpg-background"><th scope="row">「JPG 背景色」</th><td>色</td><td>透明な部分と半透明の部分の下に敷く色です。</td></tr>
+</tbody>
+</table></div>
+<p>「JPG 品質」と「JPG 背景色」は、JPG を書き出すと、次回の値として残ります。</p>
+</section>
+<section class="item">
+<h3 id="assign-current">現在のマテリアルに割り当て</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#save-menu">「保存 / 読み込み」ウィンドウ</a>の「テクスチャ / マテリアル」</dd></div>
+</dl>
+<p>「PNG のみ保存」と同じ PNG を保存し、編集中のマテリアルの、編集中のテクスチャの欄に割り当てます。</p>
+<ol class="steps">
+<li>
+<div class="step-main">「現在のマテリアルに割り当て」をクリックし、ファイル選択で保存先とファイル名を指定する。</div></li>
+<li>
+<div class="step-main">「保存前チェック」ウィンドウで、保存先、対象、処理を確かめる。</div>
+<div class="step-sub">同じ名前のアセットがあるときは、保存すると上書きされます。</div></li>
+<li>
+<div class="step-main">「保存する」をクリックする。</div>
+<div class="step-sub">PNG が保存され、マテリアルに割り当てられます。</div></li>
+</ol>
+</section>
+<section class="item">
+<h3 id="assign-copy">マテリアルのコピーに割り当て</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#save-menu">「保存 / 読み込み」ウィンドウ</a>の「テクスチャ / マテリアル」</dd></div>
+</dl>
+<p>元のマテリアルを変更せずに、描いた結果をアバターに反映します。<br>「PNG のみ保存」と同じ PNG を保存し、元のマテリアルのコピーを作成して、PNG をコピーに割り当てます。その後、編集中の描画対象のマテリアルを、コピーへ差し替えます。</p>
+<ul>
+<li>コピーは、元のマテリアルと同じフォルダーに「（元の名前）_painted.mat」の名前で作成されます。</li>
+<li>元のマテリアルを使用しているほかのオブジェクトは、元のマテリアルのまま残り、見た目が分かれます。</li>
+</ul>
+<p>手順は「現在のマテリアルに割り当て」と同じです。</p>
+</section>
+<h2 id="compare">比較</h2>
+<section class="item">
+<h3 id="comparison-gif">比較GIFを書き出し</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#save-menu">「保存 / 読み込み」ウィンドウ</a>の「比較」</dd></div>
+</dl>
+<p>編集前のテクスチャと、現在の合成結果を、1 秒ずつ交互に表示する GIF を書き出します。<br>長い辺が 1024 px を超えるときは、1024 px に縮小されます。</p>
+<p>比較GIFを書き出すには、テクスチャが割り当てられた欄から描き始めます。</p>
+</section>
+<section class="item">
+<h3 id="turntable-gif">ターンテーブルGIFを書き出し</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#save-menu">「保存 / 読み込み」ウィンドウ</a>の「比較」</dd></div>
+</dl>
+<p>3Dビューのモデルが回転する GIF を書き出します。大きさは 512×512 px、24 コマです。</p>
+<p>ターンテーブルGIFを書き出すには、3D のモデルを表示できる対象を開きます。</p>
+</section>
+<h2 id="layers">レイヤー互換</h2>
+<section class="item">
+<h3 id="psd-export">PSD レイヤーを書き出し</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#save-menu">「保存 / 読み込み」ウィンドウ</a>の「レイヤー互換」</dd></div>
+</dl>
+<p>表示中のタブのレイヤー構成を、PSD ファイルに書き出します。フォルダーと、レイヤーマスクも書き出されます。</p>
+<p>次のレイヤーは、PSD での扱いが変わります。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>レイヤー</th><th>PSD での扱い</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">「参照のみ（出力なし）」のレイヤー</th><td>PSD に含まれません。</td></tr>
+<tr><th scope="row">フィルターレイヤー</th><td>下にある表示中のレイヤーへ焼き込まれます。下に表示中のレイヤーが 2 枚以上ある、合成モード、効果、クリッピングのいずれかに当たるときは、PSD では見た目が変わります。焼き込める表示中のレイヤーが無いときは、PSD では効果が失われます。</td></tr>
+</tbody>
+</table></div>
+<figure class="shot"><img src="img/confirm_psd_capacity.png?v=b77b6c50" alt="PSD 書き出しの容量の確認" width="440" height="205" loading="lazy">
+<figcaption>容量が大きい PSD を、未保存の変更がある状態で書き出すときの確認。</figcaption></figure>
+<p>書き出す PSD の容量が大きく、未保存の変更、または確定前の操作があるときは、「保存前チェック」ウィンドウの「保存して書き出す」を使用できます。<br>「保存して書き出す」をクリックすると、先にプロジェクトを保存してから PSD を書き出します。</p>
+<div class="box note"><span class="box-label">補足</span>
+<div>
+<p>Mesh Painter で読み込める PSD の上限は、書き出せる上限より小さい値です。読み込める上限は「<a href="import.html#psd-import">PSD レイヤーを読み込み</a>」にあります。</p></div></div>
+</section>
+<h2 id="channels">チャンネル</h2>
+<section class="item">
+<h3 id="split-channels">RGBA 分解PNGを書き出し</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#save-menu">「保存 / 読み込み」ウィンドウ</a>の「チャンネル」</dd></div>
+</dl>
+<p>表示中のタブの合成結果を、R、G、B、A のチャンネルごとの 4 枚の PNG に分けて書き出します。<br>「参照のみ（出力なし）」のレイヤーは含まれません。</p>
+<ol class="steps">
+<li>
+<div class="step-main">「RGBA 分解PNGを書き出し」をクリックし、フォルダー選択で書き出し先のフォルダーを指定する。</div>
+<div class="step-sub">4 枚の PNG が、元のテクスチャの名前の後ろに「_channels_R」「_channels_G」「_channels_B」「_channels_A」を付けた名前で書き出されます（例：Body_channels_R.png）。</div></li>
+</ol>
+<figure class="shot"><img src="img/save_confirm_split_overwrite.png?v=8f3b514f" alt="「上書き確認」ウィンドウ" width="440" height="146" loading="lazy">
+<figcaption>書き出し先に同じ名前のファイルがあるときの確認。</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="repack">RGBA 再パック</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#save-menu">「保存 / 読み込み」ウィンドウ</a>の「チャンネル」</dd></div>
+</dl>
+<p>R、G、B、A の各チャンネルに別々の画像を読み込み、1 枚の PNG にまとめて書き出します。<br>編集中のレイヤーとテクスチャは使用しません。</p>
+<figure class="shot"><img src="img/save_repack.png?v=0ef2faf7" alt="「RGBA 再パック」ウィンドウ" width="280" height="180" loading="lazy">
+<figcaption>画像を読み込んでいない状態の「RGBA 再パック」ウィンドウ。</figcaption></figure>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>項目</th><th>内容</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">「画像を読み込み」</th><td>チャンネルごとのアイコンのボタンです。png、jpg、jpeg の画像を選択します。</td></tr>
+<tr><th scope="row">「画像を解除」</th><td>チャンネルごとのアイコンのボタンです。そのチャンネルの画像を外します。</td></tr>
+<tr><th scope="row">「反転」</th><td>オンにすると、そのチャンネルの値を反転して書き出します。</td></tr>
+<tr><th scope="row">「幅」「高さ」</th><td>書き出す画像の大きさです。1〜4096 の範囲で指定します。</td></tr>
+<tr><th scope="row">「RGBA PNGを書き出し」</th><td>Unity プロジェクトの中の保存先を指定して書き出します。画像を 1 つ以上読み込むと使用できます。</td></tr>
+</tbody>
+</table></div>
+<p>画像を読み込んでいないチャンネルは、R、G、B では 0、A では最大の値で書き出されます。<br>幅または高さが 4096 を超える画像は、縮小して書き出されます。<br>書き出した PNG は、Unity のインポート設定の sRGB と Alpha Is Transparency がオフの状態で取り込まれます。</p>
+</section>
+<h2 id="autosave">自動保存</h2>
+<p>編集中は、作業データが定期的に自動で保存されます。<br>Unity が異常終了したときに作業を復元するためのデータです。</p>
+<ul>
+<li>ウィンドウを閉じるときの確認で「保存せずに閉じる」を選択すると、自動保存のデータは削除されます。</li>
+</ul>
+<p>自動保存からの復元は、ウィンドウを開いたときの確認から行います。「<a href="import.html#autosave-restore">自動保存から復元</a>」を参照してください。</p>
+<h2 id="unsaved">未保存の表示</h2>
+<section class="item">
+<h3 id="toolbar-unsaved">●未保存</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-13">ツールバー</a></dd></div>
+</dl>
+<p>ツールバーの、編集中の対象の表示の後ろに、最後の保存より後に編集があることを示します。</p>
+<figure class="shot"><img src="img/save_toolbar_unsaved.png?v=2158a0d7" alt="ツールバーの「●未保存」" width="450" height="22" loading="lazy">
+<figcaption>編集中の対象の後ろに「●未保存」が表示された状態。</figcaption></figure>
+<p>編集中の対象の表示、または「●未保存」にカーソルを重ねて、最後に保存した時と、最後に自動保存された時を確認します。</p>
+</section>
+<h2 id="close">終了時の確認</h2>
+<section class="item">
+<h3 id="window-close-confirm">保存して閉じる</h3>
+<p>Mesh Painter のウィンドウを閉じるときの確認にあるボタンです。確定前の操作を確定してから、プロジェクトを上書き保存し、保存できたときにウィンドウを閉じます。上書きする先が無いときは、ファイル選択で保存先を指定します。</p>
+<figure class="shot"><img src="img/save_confirm_window_close.png?v=37099707" alt="ウィンドウを閉じるときの確認" width="440" height="102" loading="lazy">
+<figcaption>ショートカットの「ウィンドウを閉じる」（キーは<a href="shortcuts.html">ショートカット</a>で割り当てます）で閉じたときの確認。</figcaption></figure>
+<p>「保存せずに閉じる」を選択すると、確定前の操作と未保存の変更を破棄して閉じます。保存していないレイヤー構成と、自動保存のデータも残りません。</p>
+<div class="box trial"><span class="box-label">体験版</span>
+<div>
+<p>「保存して閉じる」を選択すると、保存されず、Mesh Painter のウィンドウは閉じません。</p></div></div>
+</section>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="import.html#kinds">読み込み</a>：保存した .meshpainter ファイルと PSD を開く操作</li>
+<li><a href="target.html#tab-close">タブを閉じる</a>：タブを閉じるときにも、保存するかどうかを選択します。</li>
+<li><a href="trial.html#blocked">体験版の制限</a>：体験版で使用できない保存と書き出しの一覧です。</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#kinds">種類と保存先</a></li>
+<li class="l2"><a href="#menu">保存ウィンドウ</a></li>
+<li class="l3"><a href="#save-menu">保存 / 読み込み</a></li>
+<li class="l2"><a href="#project">プロジェクト</a></li>
+<li class="l3"><a href="#save-project">プロジェクトを保存 (.meshpainter)</a></li>
+<li class="l3"><a href="#save-overwrite">プロジェクトを上書き保存</a></li>
+<li class="l3"><a href="#save-as">プロジェクトを別名保存</a></li>
+<li class="l3"><a href="#unsaved-entries-confirm">保存されないファイルがあります</a></li>
+<li class="l3"><a href="#external-change-confirm">保存先が変更されています</a></li>
+<li class="l2"><a href="#texture">テクスチャ / マテリアル</a></li>
+<li class="l3"><a href="#seam-guard">PNG シーム抑制 (px)</a></li>
+<li class="l3"><a href="#png-only">PNG のみ保存</a></li>
+<li class="l3"><a href="#jpg">JPG のみ保存</a></li>
+<li class="l3"><a href="#assign-current">現在のマテリアルに割り当て</a></li>
+<li class="l3"><a href="#assign-copy">マテリアルのコピーに割り当て</a></li>
+<li class="l2"><a href="#compare">比較</a></li>
+<li class="l3"><a href="#comparison-gif">比較GIFを書き出し</a></li>
+<li class="l3"><a href="#turntable-gif">ターンテーブルGIFを書き出し</a></li>
+<li class="l2"><a href="#layers">レイヤー互換</a></li>
+<li class="l3"><a href="#psd-export">PSD レイヤーを書き出し</a></li>
+<li class="l2"><a href="#channels">チャンネル</a></li>
+<li class="l3"><a href="#split-channels">RGBA 分解PNGを書き出し</a></li>
+<li class="l3"><a href="#repack">RGBA 再パック</a></li>
+<li class="l2"><a href="#autosave">自動保存</a></li>
+<li class="l2"><a href="#unsaved">未保存の表示</a></li>
+<li class="l3"><a href="#toolbar-unsaved">●未保存</a></li>
+<li class="l2"><a href="#close">終了時の確認</a></li>
+<li class="l3"><a href="#window-close-confirm">保存して閉じる</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>フィルターレイヤー | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-5">レイヤー効果</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg>フィルターレイヤー</h1>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#filter-layer">使い方</a></li>
+<li class="l2"><a href="#items">項目</a></li>
+<li class="l3"><a href="#filter-kind">フィルター種類</a></li>
+<li class="l3"><a href="#filter-strength">強度</a></li>
+<li class="l2"><a href="#filter-hue">色相（フィルター）</a></li>
+<li class="l3"><a href="#filter-hue-value">色相</a></li>
+<li class="l2"><a href="#filter-saturation">彩度（フィルター）</a></li>
+<li class="l3"><a href="#filter-saturation-value">彩度</a></li>
+<li class="l2"><a href="#filter-brightness">明るさ（フィルター）</a></li>
+<li class="l3"><a href="#filter-brightness-value">明るさ</a></li>
+<li class="l2"><a href="#filter-contrast">コントラスト（フィルター）</a></li>
+<li class="l3"><a href="#filter-contrast-value">コントラスト</a></li>
+<li class="l2"><a href="#filter-levels">レベル補正</a></li>
+<li class="l3"><a href="#filter-black-level">黒レベル</a></li>
+<li class="l3"><a href="#filter-white-level">白レベル</a></li>
+<li class="l3"><a href="#filter-midtone">中間</a></li>
+<li class="l2"><a href="#filter-tone-curve">トーンカーブ</a></li>
+<li class="l3"><a href="#curve-channel">チャンネル</a></li>
+<li class="l3"><a href="#curve-rect">曲線の枠</a></li>
+<li class="l3"><a href="#curve-reset-channel">選択チャンネルをリセット</a></li>
+<li class="l3"><a href="#curve-reset-all">カーブを全リセット</a></li>
+<li class="l2"><a href="#filter-posterize">ポスタリゼーション</a></li>
+<li class="l3"><a href="#filter-level-count">階調数</a></li>
+<li class="l2"><a href="#rules">仕様</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">フィルターなし</div><img src="img/lyr_base.png?v=ebb4abbe" alt="フィルターなし" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">色相のフィルターレイヤー（120）</div><img src="img/le_filter_hue.png?v=3265f3a9" alt="色相のフィルターレイヤー（120）" width="382" height="212" loading="lazy"></div></div>
+<figcaption>一番上に色相のフィルターレイヤーを追加したとき。下のすべてのレイヤーの色が変わる</figcaption></figure>
+<h2 id="filter-layer">使い方</h2>
+<p>フィルターレイヤーは、絵を持たず、下に重なっている絵の表示を変えるレイヤーです。<br>下のレイヤーの内容は書き換えないため、値を後から変更でき、フィルターレイヤーを非表示にする、または削除すると、元の表示に戻ります。</p>
+<ol class="steps">
+<li>
+<div class="step-main">レイヤーパネルの一覧で、効果を掛ける絵のうち、一番上のレイヤーを右クリックする。</div></li>
+<li>
+<div class="step-main">メニューの「フィルターレイヤーを追加」から、「色相」「彩度」「明るさ」「コントラスト」「レベル補正」「トーンカーブ」「ポスタリゼーション」のいずれかを選択する。</div>
+<div class="step-sub">右クリックした行のすぐ上に、選択した種類の名前のフィルターレイヤーが追加され、選択されます。</div></li>
+<li>
+<div class="step-main">一覧の下の設定欄で、値を変更する。</div></li>
+</ol>
+<h2 id="items">項目</h2>
+<section class="item">
+<h3 id="filter-kind">フィルター種類</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>色相 / 彩度 / 明るさ / コントラスト / レベル補正 / トーンカーブ / ポスタリゼーション</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-9">レイヤー</a> ＞ 設定欄</dd></div>
+</dl>
+<p>フィルターレイヤーの効果の種類です。<br>種類を替えると、値は、その種類の既定の値になります。</p>
+<div class="gallery">
+<figure><img src="img/le-filter_kind_hue.png?v=bbed71d5" alt="色相" width="303" height="49" loading="lazy">
+<figcaption>色相</figcaption></figure>
+<figure><img src="img/le-filter_kind_levels.png?v=cd4b16d3" alt="レベル補正" width="303" height="87" loading="lazy">
+<figcaption>レベル補正</figcaption></figure>
+<figure><img src="img/le-filter_kind_curve.png?v=7056537b" alt="トーンカーブ" width="303" height="217" loading="lazy">
+<figcaption>トーンカーブ</figcaption></figure></div>
+<p class="gallery-cap">「フィルター種類」を替えたときの設定欄。種類ごとに値の欄が替わる</p>
+</section>
+<section class="item">
+<h3 id="filter-strength">強度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜100%（1% 刻み）</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-9">レイヤー</a> ＞ 設定欄</dd></div>
+</dl>
+<p>効果を掛ける度合いです。フィルターレイヤーでは、「不透明度」の代わりに設定します。</p>
+<div class="gallery">
+<figure><img src="img/lyr_base.png?v=ebb4abbe" alt="フィルターなし" width="382" height="212" loading="lazy">
+<figcaption>フィルターなし</figcaption></figure>
+<figure><img src="img/le_filter_hue.png?v=3265f3a9" alt="強度 100%" width="382" height="212" loading="lazy">
+<figcaption>強度 100%</figcaption></figure>
+<figure><img src="img/le_filter_strength50.png?v=cada9fb4" alt="強度 50%" width="382" height="212" loading="lazy">
+<figcaption>強度 50%</figcaption></figure></div>
+<p class="gallery-cap">赤い波線と青い帯の上に、色相 120 のフィルターレイヤーを重ねたとき</p>
+</section>
+<h2 id="filter-hue">色相（フィルター）</h2>
+<section class="item">
+<h3 id="filter-hue-value">色相</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>-180〜180</dd></div>
+</dl>
+<p>値と結果は、色調補正の「<a href="le-color.html#ca-hue">色相</a>」と同じです。</p>
+</section>
+<h2 id="filter-saturation">彩度（フィルター）</h2>
+<section class="item">
+<h3 id="filter-saturation-value">彩度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜2</dd></div>
+</dl>
+<p>値と結果は、色調補正の「<a href="le-color.html#ca-saturation">彩度</a>」と同じです。</p>
+</section>
+<h2 id="filter-brightness">明るさ（フィルター）</h2>
+<section class="item">
+<h3 id="filter-brightness-value">明るさ</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>-1〜1</dd></div>
+</dl>
+<p>値と結果は、色調補正の「<a href="le-color.html#ca-brightness">明るさ</a>」と同じです。</p>
+</section>
+<h2 id="filter-contrast">コントラスト（フィルター）</h2>
+<section class="item">
+<h3 id="filter-contrast-value">コントラスト</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜2</dd></div>
+</dl>
+<p>値と結果は、色調補正の「<a href="le-color.html#ca-contrast">コントラスト</a>」と同じです。</p>
+</section>
+<h2 id="filter-levels">レベル補正</h2>
+<section class="item">
+<h3 id="filter-black-level">黒レベル</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜0.95</dd></div>
+</dl>
+<p>値と結果は、色調補正の「<a href="le-color.html#ca-black-level">黒レベル</a>」と同じです。</p>
+</section>
+<section class="item">
+<h3 id="filter-white-level">白レベル</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0.05〜1</dd></div>
+</dl>
+<p>値と結果は、色調補正の「<a href="le-color.html#ca-white-level">白レベル</a>」と同じです。</p>
+</section>
+<section class="item">
+<h3 id="filter-midtone">中間</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0.1〜3</dd></div>
+</dl>
+<p>値と結果は、色調補正の「<a href="le-color.html#ca-gamma">ガンマ</a>」と同じです。</p>
+</section>
+<h2 id="filter-tone-curve">トーンカーブ</h2>
+<p>下の絵の明るさを、曲線で変更します。</p>
+<section class="item">
+<h3 id="curve-channel">チャンネル</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>輝度 / R / G / B</dd></div>
+</dl>
+<p>曲線で変更する対象です。チャンネルごとに、別の曲線を持ちます。</p>
+<div class="gallery">
+<figure><img src="img/lyr_base.png?v=ebb4abbe" alt="フィルターなし" width="382" height="212" loading="lazy">
+<figcaption>フィルターなし</figcaption></figure>
+<figure><img src="img/le-filter_curve_up.png?v=aa6f2b18" alt="輝度 (0.5, 0.8)" width="382" height="212" loading="lazy">
+<figcaption>輝度 (0.5, 0.8)</figcaption></figure>
+<figure><img src="img/le-filter_curve_r_up.png?v=79c0fc7f" alt="R (0.5, 0.9)" width="382" height="212" loading="lazy">
+<figcaption>R (0.5, 0.9)</figcaption></figure></div>
+<p class="gallery-cap">トーンカーブのフィルターレイヤーを一番上に追加し、「チャンネル」ごとに、曲線の中央に点を足して上へ動かしたとき。点の値は（横, 縦）</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>選択肢</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">輝度</th><td>絵の明るさを変えます。赤、緑、青の成分に、同じ量を足し引きします。</td></tr>
+<tr><th scope="row">R</th><td>赤の成分だけを変えます。</td></tr>
+<tr><th scope="row">G</th><td>緑の成分だけを変えます。</td></tr>
+<tr><th scope="row">B</th><td>青の成分だけを変えます。</td></tr>
+</tbody>
+</table></div>
+</section>
+<section class="item">
+<h3 id="curve-rect">曲線の枠</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>1チャンネルにつき点 2〜5 個</dd></div>
+</dl>
+<p>曲線の枠は、横が元の明るさ（左が暗く、右が明るい）、縦が変更した後の明るさ（下が暗く、上が明るい）です。<br>左下から右上への直線のとき、絵は変わりません。<br>曲線を直線より上へ動かすと、その明るさの部分が明るくなります。下へ動かすと、暗くなります。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>操作</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">枠の中の、点の無い位置をクリック</th><td>その位置に点が追加されます。マウスのボタンを離さずにドラッグすると、点が動きます。1チャンネルに点は 5 個まで追加できます。</td></tr>
+<tr><th scope="row">点をドラッグ</th><td>点が動き、曲線が、その点を通る形に変わります。</td></tr>
+<tr><th scope="row">点の近くを右クリック</th><td>点が削除されます。両端の点は削除されません。</td></tr>
+</tbody>
+</table></div>
+<div class="gallery">
+<figure><img src="img/lyr_base.png?v=ebb4abbe" alt="直線" width="382" height="212" loading="lazy">
+<figcaption>直線</figcaption></figure>
+<figure><img src="img/le-filter_curve_up.png?v=aa6f2b18" alt="点 (0.5, 0.8)" width="382" height="212" loading="lazy">
+<figcaption>点 (0.5, 0.8)</figcaption></figure>
+<figure><img src="img/le-filter_curve_down.png?v=641a55ac" alt="点 (0.5, 0.2)" width="382" height="212" loading="lazy">
+<figcaption>点 (0.5, 0.2)</figcaption></figure></div>
+<p class="gallery-cap">「輝度」の曲線の中央に点を足して、上へ、または下へ動かしたとき。点の値は（横, 縦）</p>
+<p>両端の点は、上下にだけ動きます。<br>左端の点を上へ動かすと、絵の最も暗い部分が明るくなります。右端の点を下へ動かすと、絵の最も明るい部分が暗くなります。</p>
+</section>
+<section class="item">
+<h3 id="curve-reset-channel">選択チャンネルをリセット</h3>
+<p>「チャンネル」で選択しているチャンネルの曲線が、直線に戻ります。</p>
+</section>
+<section class="item">
+<h3 id="curve-reset-all">カーブを全リセット</h3>
+<p>すべてのチャンネルの曲線が、直線に戻ります。</p>
+</section>
+<h2 id="filter-posterize">ポスタリゼーション</h2>
+<section class="item">
+<h3 id="filter-level-count">階調数</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>2〜32（整数）</dd></div>
+</dl>
+<p>下の絵の赤、緑、青のそれぞれを、指定した数の段階に減らします。<br>値が小さいほど、色の数が減り、なだらかな濃淡が、境目のはっきりした色の面に分かれます。2 では、赤、緑、青のそれぞれが、最小、または最大の2段階になります。<br>値が大きいほど、元の絵に近くなります。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">フィルターなし</div><img src="img/lyr_base.png?v=ebb4abbe" alt="フィルターなし" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">階調数 3</div><img src="img/le_filter_posterize.png?v=0c8fa255" alt="階調数 3" width="382" height="212" loading="lazy"></div></div>
+<figcaption>一番上にポスタリゼーションのフィルターレイヤーを追加し、階調数を 3 にしたとき。下のすべてのレイヤーの色の段階が減る</figcaption></figure>
+</section>
+<h2 id="rules">仕様</h2>
+<ul>
+<li>効果は、フィルターレイヤーより下の絵に掛かります。下に何も描かれていない位置は、透明のままです。</li>
+<li>フィルターレイヤーは、レイヤーの枚数（256 枚まで）に含まれます。</li>
+</ul>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="layer-effects.html">レイヤー効果</a>：効果ごとの、レイヤーの内容を書き換えるかどうかの違い</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#filter-layer">使い方</a></li>
+<li class="l2"><a href="#items">項目</a></li>
+<li class="l3"><a href="#filter-kind">フィルター種類</a></li>
+<li class="l3"><a href="#filter-strength">強度</a></li>
+<li class="l2"><a href="#filter-hue">色相（フィルター）</a></li>
+<li class="l3"><a href="#filter-hue-value">色相</a></li>
+<li class="l2"><a href="#filter-saturation">彩度（フィルター）</a></li>
+<li class="l3"><a href="#filter-saturation-value">彩度</a></li>
+<li class="l2"><a href="#filter-brightness">明るさ（フィルター）</a></li>
+<li class="l3"><a href="#filter-brightness-value">明るさ</a></li>
+<li class="l2"><a href="#filter-contrast">コントラスト（フィルター）</a></li>
+<li class="l3"><a href="#filter-contrast-value">コントラスト</a></li>
+<li class="l2"><a href="#filter-levels">レベル補正</a></li>
+<li class="l3"><a href="#filter-black-level">黒レベル</a></li>
+<li class="l3"><a href="#filter-white-level">白レベル</a></li>
+<li class="l3"><a href="#filter-midtone">中間</a></li>
+<li class="l2"><a href="#filter-tone-curve">トーンカーブ</a></li>
+<li class="l3"><a href="#curve-channel">チャンネル</a></li>
+<li class="l3"><a href="#curve-rect">曲線の枠</a></li>
+<li class="l3"><a href="#curve-reset-channel">選択チャンネルをリセット</a></li>
+<li class="l3"><a href="#curve-reset-all">カーブを全リセット</a></li>
+<li class="l2"><a href="#filter-posterize">ポスタリゼーション</a></li>
+<li class="l3"><a href="#filter-level-count">階調数</a></li>
+<li class="l2"><a href="#rules">仕様</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>色調補正 | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-5">レイヤー効果</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg>色調補正</h1>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#color-adjust">使い方</a></li>
+<li class="l2"><a href="#items">項目</a></li>
+<li class="l3"><a href="#ca-hue">色相</a></li>
+<li class="l3"><a href="#ca-saturation">彩度</a></li>
+<li class="l3"><a href="#ca-value">明度</a></li>
+<li class="l3"><a href="#ca-brightness">明るさ</a></li>
+<li class="l3"><a href="#ca-contrast">コントラスト</a></li>
+<li class="l3"><a href="#ca-black-level">黒レベル</a></li>
+<li class="l3"><a href="#ca-white-level">白レベル</a></li>
+<li class="l3"><a href="#ca-gamma">ガンマ</a></li>
+<li class="l3"><a href="#ca-confirm">確定</a></li>
+<li class="l3"><a href="#ca-cancel">キャンセル</a></li>
+<li class="l2"><a href="#color-match">色合わせ</a></li>
+<li class="l3"><a href="#match-source">元色</a></li>
+<li class="l3"><a href="#match-target">目標色</a></li>
+<li class="l3"><a href="#match-strength">強度</a></li>
+<li class="l3"><a href="#match-apply">スライダーへ反映</a></li>
+<li class="l2"><a href="#color-range-adjust">色域を指定して適用</a></li>
+<li class="l3"><a href="#range-enabled">指定した色域だけに補正を適用</a></li>
+<li class="l3"><a href="#range-reference">基準色</a></li>
+<li class="l3"><a href="#range-from-paint-color">描画色から取得</a></li>
+<li class="l3"><a href="#range-tolerance">許容値</a></li>
+<li class="l2"><a href="#rules">仕様</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<h2 id="color-adjust">使い方</h2>
+<p>選択中のレイヤーの色を、スライダーで補正します。<br>結果をビューで確認しながら値を変更し、「確定」をクリックしたときに、レイヤーの内容が書き換わります。</p>
+<ol class="steps">
+<li>
+<div class="step-main">レイヤーパネルの一覧で、補正するレイヤーを選択する。</div></li>
+<li>
+<div class="step-main">レイヤーパネルの「編集」の「色調補正」をクリックする。</div></li>
+<li>
+<div class="step-main">スライダーを動かす。</div></li>
+<li>
+<div class="step-main">「確定」をクリックする。</div>
+<div class="step-sub">レイヤーの内容が書き換わります。</div></li>
+</ol>
+<h2 id="items">項目</h2>
+<section class="item">
+<h3 id="ca-hue">色相</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>-180〜180</dd></div>
+</dl>
+<p>色合いを、色相環の上で回す角度です。<br>0 では変わりません。180 と -180 では補色になります。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">補正なし</div><img src="img/lyr_base.png?v=ebb4abbe" alt="補正なし" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">色相 120</div><img src="img/le_color_hue.png?v=445d4935" alt="色相 120" width="382" height="212" loading="lazy"></div></div>
+<figcaption>赤い波線のレイヤーの「色相」だけを変えたとき。下の青い帯のレイヤーは変わらない</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="ca-saturation">彩度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜2</dd></div>
+</dl>
+<p>色の鮮やかさの倍率です。<br>1 では変わりません。1 より大きいほど鮮やかになり、1 より小さいほどくすみます。0 では、色みの無い白黒の絵になります。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">補正なし</div><img src="img/lyr_base.png?v=ebb4abbe" alt="補正なし" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">彩度 0</div><img src="img/ca_saturation.png?v=efa0dbad" alt="彩度 0" width="382" height="212" loading="lazy"></div></div>
+<figcaption>赤い波線のレイヤーの「彩度」だけを変えたとき。下の青い帯のレイヤーは変わらない</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="ca-value">明度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>-1〜1</dd></div>
+</dl>
+<p>色合いと鮮やかさを保ったまま、色の明るさを増減します。<br>-1 では黒になります。<br>値を大きくしても、鮮やかな色は白にならず、鮮やかなまま明るくなります。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">補正なし</div><img src="img/lyr_base.png?v=ebb4abbe" alt="補正なし" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">明度 0.5</div><img src="img/ca_value.png?v=b1d679e4" alt="明度 0.5" width="382" height="212" loading="lazy"></div></div>
+<figcaption>赤い波線のレイヤーの「明度」だけを変えたとき。下の青い帯のレイヤーは変わらない</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="ca-brightness">明るさ</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>-1〜1</dd></div>
+</dl>
+<p>赤、緑、青のすべてに、同じ値を足します。<br>値が大きいほど、全体が白へ近づきます。1 では白になります。<br>値が小さいほど、全体が黒へ近づきます。-1 では黒になります。<br>「明度」と違い、値を大きくすると、鮮やかな色も白っぽくなります。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">補正なし</div><img src="img/lyr_base.png?v=ebb4abbe" alt="補正なし" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">明るさ 0.5</div><img src="img/ca_brightness.png?v=4369449a" alt="明るさ 0.5" width="382" height="212" loading="lazy"></div></div>
+<figcaption>赤い波線のレイヤーの「明るさ」だけを変えたとき。下の青い帯のレイヤーは変わらない</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="ca-contrast">コントラスト</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜2</dd></div>
+</dl>
+<p>中間の明るさを基準にした、明暗の差の倍率です。<br>1 では変わりません。1 より大きいほど、明るい部分はより明るく、暗い部分はより暗くなります。<br>1 より小さいほど明暗の差が小さくなり、0 では全体が一様な灰色になります。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">補正なし</div><img src="img/lyr_base.png?v=ebb4abbe" alt="補正なし" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">コントラスト 1.8</div><img src="img/ca_contrast.png?v=a9a2fe71" alt="コントラスト 1.8" width="382" height="212" loading="lazy"></div></div>
+<figcaption>赤い波線のレイヤーの「コントラスト」だけを変えたとき。下の青い帯のレイヤーは変わらない</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="ca-black-level">黒レベル</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜0.95</dd></div>
+</dl>
+<p>黒として扱う明るさです。指定した値より暗い部分が黒になり、指定した値から「白レベル」までの明るさが、黒から白までに引き伸ばされます。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">補正なし</div><img src="img/lyr_base.png?v=ebb4abbe" alt="補正なし" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">黒レベル 0.4</div><img src="img/ca_levelblack.png?v=a062ffca" alt="黒レベル 0.4" width="382" height="212" loading="lazy"></div></div>
+<figcaption>赤い波線のレイヤーの「黒レベル」だけを変えたとき。下の青い帯のレイヤーは変わらない</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="ca-white-level">白レベル</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0.05〜1</dd></div>
+</dl>
+<p>白として扱う明るさです。指定した値より明るい部分が白になります。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">補正なし</div><img src="img/lyr_base.png?v=ebb4abbe" alt="補正なし" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">白レベル 0.5</div><img src="img/ca_levelwhite.png?v=bcc7071f" alt="白レベル 0.5" width="382" height="212" loading="lazy"></div></div>
+<figcaption>赤い波線のレイヤーの「白レベル」だけを変えたとき。下の青い帯のレイヤーは変わらない</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="ca-gamma">ガンマ</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0.1〜3</dd></div>
+</dl>
+<p>黒と白を変えずに、中間の明るさを変える値です。<br>1 では変わりません。1 より大きいほど中間の明るさの部分が明るくなり、1 より小さいほど暗くなります。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">補正なし</div><img src="img/lyr_base.png?v=ebb4abbe" alt="補正なし" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">ガンマ 2.5</div><img src="img/ca_gamma.png?v=3d394f92" alt="ガンマ 2.5" width="382" height="212" loading="lazy"></div></div>
+<figcaption>赤い波線のレイヤーの「ガンマ」だけを変えたとき。下の青い帯のレイヤーは変わらない</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="ca-confirm">確定</h3>
+<p>現在の値の補正で、レイヤーの内容を書き換えます。<a href="history.html">取り消し</a>で、補正の前の内容に戻ります。</p>
+</section>
+<section class="item">
+<h3 id="ca-cancel">キャンセル</h3>
+<p>補正を破棄します。</p>
+</section>
+<h2 id="color-match">色合わせ</h2>
+<p>絵の中のある色を、別の色へ近づける補正の値を、2つの色から計算して、「色相」「彩度」「明度」のスライダーに入れます。</p>
+<ol class="steps">
+<li>
+<div class="step-main">「元色」に、絵の中の、変更する色を指定する。</div></li>
+<li>
+<div class="step-main">「目標色」に、変更した後の色を指定する。</div></li>
+<li>
+<div class="step-main">「スライダーへ反映」をクリックする。</div>
+<div class="step-sub">「色相」「彩度」「明度」のスライダーが、元色を目標色に変える値になります。</div></li>
+<li>
+<div class="step-main">結果を確認し、必要であればスライダーを調整して、「確定」をクリックする。</div></li>
+</ol>
+<p>補正はレイヤーの全体に掛かるため、元色と異なる色の部分も、同じ値だけ変わります。<br>元色に近い色の部分だけを変えるときは、「<a href="#color-range-adjust">色域を指定して適用</a>」を併用します。</p>
+<section class="item">
+<h3 id="match-source">元色</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>色</dd></div>
+</dl>
+<p>変更する前の色です。</p>
+<div class="gallery">
+<figure><img src="img/le-color_match_base.png?v=40eaf1c7" alt="補正なし" width="382" height="212" loading="lazy">
+<figcaption>補正なし</figcaption></figure>
+<figure><img src="img/le-color_match_target_y.png?v=8a38df33" alt="元色 赤" width="382" height="212" loading="lazy">
+<figcaption>元色 赤</figcaption></figure>
+<figure><img src="img/le-color_match_source_b.png?v=1c049cbe" alt="元色 青" width="382" height="212" loading="lazy">
+<figcaption>元色 青</figcaption></figure></div>
+<p class="gallery-cap">赤い波線と青い帯を同じレイヤーに描き、目標色を黄（242, 204, 51）、強度を 100% にして「スライダーへ反映」をクリックしたとき。元色は、赤が波線の色（230, 64, 77）、青が帯の色（51, 115, 230）</p>
+</section>
+<section class="item">
+<h3 id="match-target">目標色</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>色</dd></div>
+</dl>
+<p>変更した後の色です。</p>
+<div class="gallery">
+<figure><img src="img/le-color_match_base.png?v=40eaf1c7" alt="補正なし" width="382" height="212" loading="lazy">
+<figcaption>補正なし</figcaption></figure>
+<figure><img src="img/le-color_match_target_y.png?v=8a38df33" alt="目標色 黄" width="382" height="212" loading="lazy">
+<figcaption>目標色 黄</figcaption></figure>
+<figure><img src="img/le-color_match_target_g.png?v=278fbb05" alt="目標色 緑" width="382" height="212" loading="lazy">
+<figcaption>目標色 緑</figcaption></figure></div>
+<p class="gallery-cap">赤い波線と青い帯を同じレイヤーに描き、元色を波線の色（230, 64, 77）、強度を 100% にして「スライダーへ反映」をクリックしたとき。目標色は、黄が（242, 204, 51）、緑が（51, 191, 77）</p>
+</section>
+<section class="item">
+<h3 id="match-strength">強度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜100%（1% 刻み）</dd></div>
+</dl>
+<p>元色を目標色へ近づける度合いです。<br>100% では、元色が目標色になる補正になります。値が小さいほど、補正が弱くなり、元色に近い色のままになります。0% では、補正が掛かりません。<br>強度を変更したら、「スライダーへ反映」をクリックして、スライダーの値に反映します。</p>
+<div class="gallery">
+<figure><img src="img/le-color_match_base.png?v=40eaf1c7" alt="補正なし" width="382" height="212" loading="lazy">
+<figcaption>補正なし</figcaption></figure>
+<figure><img src="img/le-color_match_target_y.png?v=8a38df33" alt="強度 100%" width="382" height="212" loading="lazy">
+<figcaption>強度 100%</figcaption></figure>
+<figure><img src="img/le-color_match_strength50.png?v=a0e83695" alt="強度 50%" width="382" height="212" loading="lazy">
+<figcaption>強度 50%</figcaption></figure>
+<figure><img src="img/le-color_match_strength25.png?v=d8bcce8b" alt="強度 25%" width="382" height="212" loading="lazy">
+<figcaption>強度 25%</figcaption></figure></div>
+<p class="gallery-cap">赤い波線と青い帯を同じレイヤーに描き、元色を波線の色（230, 64, 77）、目標色を黄（242, 204, 51）にして「スライダーへ反映」をクリックしたとき</p>
+</section>
+<section class="item">
+<h3 id="match-apply">スライダーへ反映</h3>
+<p>「元色」を「目標色」へ、「強度」の度合いで近づける値を、「色相」「彩度」「明度」のスライダーに入れます。<br>「明るさ」「コントラスト」「黒レベル」「白レベル」「ガンマ」は、補正の無い値に戻ります。</p>
+</section>
+<h2 id="color-range-adjust">色域を指定して適用</h2>
+<p>色調補正を掛ける範囲を、指定した色に近い色の部分に限定します。</p>
+<section class="item">
+<h3 id="range-enabled">指定した色域だけに補正を適用</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+</dl>
+<p>オンにすると、「基準色」に近い色の部分だけに補正が掛かり、ほかの部分は元の色のままになります。<br>オフでは、レイヤーの全体（選択範囲があるときは選択範囲の中）に補正が掛かります。</p>
+<div class="gallery">
+<figure><img src="img/le-color_match_base.png?v=40eaf1c7" alt="補正なし" width="382" height="212" loading="lazy">
+<figcaption>補正なし</figcaption></figure>
+<figure><img src="img/le-color_range_off.png?v=84a67bdf" alt="オフ（色相 120）" width="382" height="212" loading="lazy">
+<figcaption>オフ（色相 120）</figcaption></figure>
+<figure><img src="img/le-color_range_on.png?v=2eb1e9a9" alt="オン（色相 120・基準色 赤）" width="382" height="212" loading="lazy">
+<figcaption>オン（色相 120・基準色 赤）</figcaption></figure></div>
+<p class="gallery-cap">赤い波線と青い帯を同じレイヤーに描き、色相を 120 にして、基準色を波線の色（230, 64, 77）、許容値を 12% にしたとき</p>
+<p>基準色に近いかどうかは、補正を掛ける前の、すべてのレイヤーを重ねた結果の色で判定します。</p>
+</section>
+<section class="item">
+<h3 id="range-reference">基準色</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>色</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「指定した色域だけに補正を適用」がオンのとき</dd></div>
+</dl>
+<p>補正を掛ける部分の色です。</p>
+</section>
+<section class="item">
+<h3 id="range-from-paint-color">描画色から取得</h3>
+<dl class="spec">
+<div>
+<dt>条件</dt>
+<dd>「指定した色域だけに補正を適用」がオンのとき</dd></div>
+</dl>
+<p>現在の<a href="color.html">描画色</a>が、「基準色」になります。</p>
+</section>
+<section class="item off">
+<h3 id="range-tolerance">許容値</h3>
+<details class="off-body">
+<summary><span class="off-label">v1.0.5 では、動作保証の対象外です。</span><span class="off-open">説明を表示</span></summary>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜100%（1% 刻み）</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「指定した色域だけに補正を適用」がオンのとき</dd></div>
+</dl>
+<p>基準色からどれだけ離れた色までを、補正の対象にするかの値です。<br>値が大きいほど、基準色から離れた色の部分にも補正が掛かります。値が小さいほど、基準色に近い色の部分だけに補正が掛かります。</p>
+</details>
+</section>
+<h2 id="rules">仕様</h2>
+<p><a href="selection.html">選択範囲</a>があるときは、選択範囲の中だけが補正されます。</p>
+<p>「色調補正」を選択できるのは、次のすべてに当てはまるときです。</p>
+<ul>
+<li>選択しているレイヤーが表示されていて、「参照のみ」と「編集ロック」がオフである。</li>
+<li>テキストレイヤーでもフィルターレイヤーでもない。</li>
+<li>「<a href="layer-mask.html#edit-target">編集対象</a>」が「画像」である。</li>
+</ul>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="layer-effects.html">レイヤー効果</a>：効果ごとの、レイヤーの内容を書き換えるかどうかの違い</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#color-adjust">使い方</a></li>
+<li class="l2"><a href="#items">項目</a></li>
+<li class="l3"><a href="#ca-hue">色相</a></li>
+<li class="l3"><a href="#ca-saturation">彩度</a></li>
+<li class="l3"><a href="#ca-value">明度</a></li>
+<li class="l3"><a href="#ca-brightness">明るさ</a></li>
+<li class="l3"><a href="#ca-contrast">コントラスト</a></li>
+<li class="l3"><a href="#ca-black-level">黒レベル</a></li>
+<li class="l3"><a href="#ca-white-level">白レベル</a></li>
+<li class="l3"><a href="#ca-gamma">ガンマ</a></li>
+<li class="l3"><a href="#ca-confirm">確定</a></li>
+<li class="l3"><a href="#ca-cancel">キャンセル</a></li>
+<li class="l2"><a href="#color-match">色合わせ</a></li>
+<li class="l3"><a href="#match-source">元色</a></li>
+<li class="l3"><a href="#match-target">目標色</a></li>
+<li class="l3"><a href="#match-strength">強度</a></li>
+<li class="l3"><a href="#match-apply">スライダーへ反映</a></li>
+<li class="l2"><a href="#color-range-adjust">色域を指定して適用</a></li>
+<li class="l3"><a href="#range-enabled">指定した色域だけに補正を適用</a></li>
+<li class="l3"><a href="#range-reference">基準色</a></li>
+<li class="l3"><a href="#range-from-paint-color">描画色から取得</a></li>
+<li class="l3"><a href="#range-tolerance">許容値</a></li>
+<li class="l2"><a href="#rules">仕様</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

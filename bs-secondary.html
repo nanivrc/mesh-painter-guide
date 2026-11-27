@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2ndカラー | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-3">ブラシ</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg>2ndカラー</h1>
+<dl class="facts">
+<div>
+<dt>対象</dt>
+<dd>ブラシ（「インク」の区分の「2ndカラーを使う」がオンのとき）</dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#items">項目</a></li>
+<li class="l3"><a href="#secondary-mode">適用先</a></li>
+<li class="l2"><a href="#tip-items">適用先「ペン先」</a></li>
+<li class="l3"><a href="#secondary-threshold">範囲</a></li>
+<li class="l3"><a href="#secondary-mix">濃度</a></li>
+<li class="l2"><a href="#edge-items">適用先「輪郭」</a></li>
+<li class="l3"><a href="#edge-threshold">境界検出</a></li>
+<li class="l3"><a href="#edge-width">境界幅</a></li>
+<li class="l3"><a href="#secondary-softness">境界ぼかし</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<p>この区分を使うには、「インク」の区分の「<a href="bs-ink.html#use-secondary">2ndカラーを使う</a>」をオンにします。<br>2ndカラーの色は、カラーパネルの 2ndカラーの箱で選択します（<a href="color.html">カラー</a>）。</p>
+<h2 id="items">項目</h2>
+<figure class="shot"><img src="img/bs_secondary.png?v=78b29e76" alt="「2ndカラー」の区分を開いたブラシ設定ウィンドウ" width="359" height="560" loading="lazy"></figure>
+<section class="item">
+<h3 id="secondary-mode">適用先</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>ペン先 / 輪郭</dd></div>
+</dl>
+<p>2ndカラーを付ける場所です。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>値</th><th>2ndカラーが付く場所</th><th>設定する項目</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">ペン先</th><td><a href="bs-ink.html">スタンプ</a>の中で、濃さが薄い部分。硬さを小さくしたペン先では、外周のぼけた部分です。線の中心は描画色で、外側へ向かって 2ndカラーに近づきます。外側ほど線が透明に近いため、2ndカラーは半透明で現れます。</td><td>範囲、濃度</td></tr>
+<tr><th scope="row">輪郭</th><td>1本の線の外周に沿った帯。線の内側は描画色で、縁取りのある線になります。</td><td>境界検出、境界幅、境界ぼかし</td></tr>
+</tbody>
+</table></div>
+<p>「範囲」と「境界検出」、「濃度」と「境界幅」は、それぞれ同じ設定です。適用先に合わせて呼び名が替わり、値はそのまま使われます。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>ペン先</span><span>輪郭</span></div><img src="img/fx/bs-secondary__secondary-mode.png?v=06da062c" alt="ペン先、輪郭 の線の比較" width="399" height="221" loading="lazy"></div>
+<figcaption>「2色ブラシ」で描いた線。描画色が橙、2ndカラーが黒。「ペン先」の行は「範囲」1、「濃度」1、「輪郭」の行は「境界検出」0.5、「境界幅」1 です。</figcaption></figure>
+</section>
+<h2 id="tip-items">適用先「ペン先」</h2>
+<p>スタンプの濃さが薄い部分に、2ndカラーを混ぜる場合の項目です。</p>
+<section class="item">
+<h3 id="secondary-threshold">範囲</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0.01〜1</dd></div>
+<div>
+<dt>条件</dt>
+<dd>適用先が「ペン先」のとき</dd></div>
+</dl>
+<p>スタンプの中で、2ndカラーが混ざる部分の広さです。スタンプの濃さが「範囲」の値より薄い部分に、2ndカラーが混ざります。濃さが薄い部分ほど、多く混ざります。</p>
+<ul>
+<li>値が大きいほど、2ndカラーが線の中心の近くまで入ります。1 では、濃さが最大ではない部分の全部に混ざります。</li>
+<li>値が小さいほど、2ndカラーは外周の最も薄い部分に限られます。外周の最も薄い部分は、線としてもほぼ透明なため、値が小さいと 2ndカラーは見分けにくくなります。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0.2</span><span>0.5</span><span>1</span></div><img src="img/fx/bs-secondary__secondary-threshold.png?v=0d6918be" alt="0.2、0.5、1 の線の比較" width="399" height="306" loading="lazy"></div>
+<figcaption>「2色ブラシ」で描いた線。描画色が橙、2ndカラーが黒、濃度 1</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="secondary-mix">濃度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜1</dd></div>
+<div>
+<dt>条件</dt>
+<dd>適用先が「ペン先」のとき</dd></div>
+</dl>
+<p>2ndカラーを混ぜる割合の上限です。</p>
+<ul>
+<li>0：2ndカラーは混ざらず、線は描画色になります。</li>
+<li>値が大きいほど、「範囲」の中の色が 2ndカラーに近づきます。</li>
+<li>1：スタンプの最も薄い部分が、2ndカラーそのものになります。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>0.5</span><span>1</span></div><img src="img/fx/bs-secondary__secondary-mix.png?v=d5fe8f0c" alt="0、0.5、1 の線の比較" width="399" height="306" loading="lazy"></div>
+<figcaption>「2色ブラシ」で描いた線。描画色が橙、2ndカラーが黒、範囲 1</figcaption></figure>
+</section>
+<h2 id="edge-items">適用先「輪郭」</h2>
+<p>1本の線の外周に沿って、2ndカラーの帯を付ける場合の項目です。<br>帯は、線の内側へ向かってできます。線の太さは変わりません。</p>
+<section class="item">
+<h3 id="edge-threshold">境界検出</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0.01〜1</dd></div>
+<div>
+<dt>条件</dt>
+<dd>適用先が「輪郭」のとき</dd></div>
+</dl>
+<p>帯の外側の縁になる、線の濃さです。線の濃さがこの値より薄い部分は、線の外になります。</p>
+<ul>
+<li>値が大きいほど、線のぼけた部分も線の外になり、帯が線の内側の濃い部分まで広がります。</li>
+<li>値が小さいほど、ほぼ透明な部分に限って線の外になり、帯は線の最も外側の狭い範囲になります。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0.1</span><span>0.5</span><span>1</span></div><img src="img/fx/bs-secondary__edge-threshold.png?v=39976633" alt="0.1、0.5、1 の線の比較" width="399" height="331" loading="lazy"></div>
+<figcaption>描画色が橙、2ndカラーが黒。境界幅 0.5、硬さ 0.2 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="edge-width">境界幅</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜1</dd></div>
+<div>
+<dt>条件</dt>
+<dd>適用先が「輪郭」のとき</dd></div>
+</dl>
+<p>帯の幅です。</p>
+<ul>
+<li>0：帯ができず、線は描画色になります。</li>
+<li>0 より大きい値では、値が大きいほど帯が太くなります。幅は、テクスチャのピクセルで約 1.5 px から 16 px（値 1）までです。</li>
+</ul>
+<p>帯の幅は、ブラシのサイズを替えても変わりません。細い線では、線の全体が 2ndカラーになります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0.1</span><span>0.5</span><span>1</span></div><img src="img/fx/bs-secondary__edge-width.png?v=dbcbd878" alt="0.1、0.5、1 の線の比較" width="399" height="331" loading="lazy"></div>
+<figcaption>描画色が橙、2ndカラーが黒。サイズ 80、硬さ 1 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="secondary-softness">境界ぼかし</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜1</dd></div>
+<div>
+<dt>条件</dt>
+<dd>適用先が「輪郭」のとき</dd></div>
+</dl>
+<p>帯の内側の縁の、ぼかしの量です。</p>
+<ul>
+<li>0：帯と描画色の境目が、明瞭な線になります。</li>
+<li>値が大きいほど、帯の内側が描画色へ徐々に変わります。1 では、帯の幅の全体が、外周の 2ndカラーから描画色への濃淡になります。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>0.5</span><span>1</span></div><img src="img/fx/bs-secondary__secondary-softness.png?v=e87edb2f" alt="0、0.5、1 の線の比較" width="399" height="331" loading="lazy"></div>
+<figcaption>描画色が橙、2ndカラーが黒。境界幅 1、硬さ 1 の線</figcaption></figure>
+</section>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="bs-window.html">ブラシ設定ウィンドウ</a>：区分の一覧と、ブラシ設定ウィンドウの開き方。</li>
+<li><a href="bs-ink.html">インク</a>：「2ndカラーを使う」のオン、オフは、インクの区分にあります。オンの間は、「下地混色」の選択肢が「なし」と「色重ね」になります。</li>
+<li><a href="bs-size.html">ブラシサイズ</a>：適用先が「ペン先」のときは、硬さを小さくするほど、2ndカラーが付く部分が広くなります。</li>
+<li><a href="color.html">カラー</a>：2ndカラーの色の選択と、描画色との入れ替えは、カラーパネルで行います。</li>
+<li><a href="brush-list.html">ブラシ一覧</a>：最初から入っているブラシでは、「2色ブラシ」「エッジぶらし」「ふち取りペン」が、適用先「輪郭」で 2ndカラーを使用します。</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#items">項目</a></li>
+<li class="l3"><a href="#secondary-mode">適用先</a></li>
+<li class="l2"><a href="#tip-items">適用先「ペン先」</a></li>
+<li class="l3"><a href="#secondary-threshold">範囲</a></li>
+<li class="l3"><a href="#secondary-mix">濃度</a></li>
+<li class="l2"><a href="#edge-items">適用先「輪郭」</a></li>
+<li class="l3"><a href="#edge-threshold">境界検出</a></li>
+<li class="l3"><a href="#edge-width">境界幅</a></li>
+<li class="l3"><a href="#secondary-softness">境界ぼかし</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>開始とタブ | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details open>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-1">開始と保存</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg>開始とタブ</h1>
+<dl class="facts">
+<div>
+<dt>場所</dt>
+<dd><a href="#start">初期画面</a> ＞ 編集対象、<a class="place" href="screen.html#area-6">ヘッダー</a> ＞ テクスチャのタブ</dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#open">開き方</a></li>
+<li class="l3"><a href="#open-window">Tools &gt; Mesh Painter</a></li>
+<li class="l2"><a href="#start">描き始める</a></li>
+<li class="l3"><a href="#setup-renderer">描画対象</a></li>
+<li class="l3"><a href="#setup-use-selected">選択中の「Body」を使う</a></li>
+<li class="l3"><a href="#setup-resume-recent">最近使った対象「Body」を再開</a></li>
+<li class="l3"><a href="#setup-material">マテリアル</a></li>
+<li class="l3"><a href="#setup-editable-texture">編集テクスチャ</a></li>
+<li class="l3"><a href="#setup-current-texture">現在のテクスチャ</a></li>
+<li class="l3"><a href="#setup-resolution">編集解像度</a></li>
+<li class="l3"><a href="#start-painting">ペイント開始</a></li>
+<li class="l3"><a href="#gpu-budget-recovery">GPUメモリ上限</a></li>
+<li class="l2"><a href="#tabs">タブ</a></li>
+<li class="l3"><a href="#add-texture">テクスチャを追加</a></li>
+<li class="l3"><a href="#stack-tab">テクスチャ切替</a></li>
+<li class="l3"><a href="#tab-lock">ロック</a></li>
+<li class="l3"><a href="#tab-close">タブを閉じる</a></li>
+<li class="l2"><a href="#end">編集の終了</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<h2 id="open">開き方</h2>
+<section class="item">
+<h3 id="open-window">Tools &gt; Mesh Painter</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd>Unity のメニューバーの「Tools」</dd></div>
+</dl>
+<figure class="shot"><img src="img/unity_tools_menu.png?v=04415955" alt="Unity の Tools メニュー" width="234" height="70" loading="lazy">
+<figcaption>Unity のメニューバーの「Tools」を開いたところ。</figcaption></figure>
+<p>Unity のメニューバーの「Tools」から「Mesh Painter」を選択して、「Mesh Painter」ウィンドウを開きます。</p>
+</section>
+<h2 id="start">描き始める</h2>
+<figure class="shot"><img src="img/setup_ready.png?v=008d93fe" alt="描画対象を指定した初期画面" width="640" height="300" loading="lazy">
+<figcaption>描画対象に球（Sphere）を指定した初期画面。</figcaption></figure>
+<ol class="steps">
+<li>
+<div class="step-main">初期画面の「描画対象」に、描くメッシュの Renderer を指定する。</div></li>
+<li>
+<div class="step-main">「マテリアル」で、描くマテリアルを選択する。</div></li>
+<li>
+<div class="step-main">「編集テクスチャ」で、描くテクスチャの欄を選択する。</div></li>
+<li>
+<div class="step-main">「編集解像度」を選択する。</div></li>
+<li>
+<div class="step-main">「ペイント開始」をクリックする。</div></li>
+</ol>
+<p>保存した作業を開くときは、初期画面の「<a href="import.html#load-project">プロジェクトを読み込み</a>」をクリックします。<br>初期画面の「設定」を開くと、描き始める前に<a href="prefs.html">環境設定</a>を変更できます。</p>
+<section class="item">
+<h3 id="setup-renderer">描画対象</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>シーンにある Renderer</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a href="#start">初期画面</a> ＞ 編集対象</dd></div>
+</dl>
+<p>描くメッシュを表示している Renderer（Skinned Mesh Renderer または Mesh Renderer）です。<br>Hierarchy からオブジェクトをドラッグして入れる、または欄のボタンをクリックして一覧から選択します。</p>
+<figure class="shot"><img src="img/target_setup_renderer_picker.png?v=383e356d" alt="「描画対象」の欄のボタンで開く Renderer の選択ウィンドウ" width="746" height="655" loading="lazy">
+<figcaption>「描画対象」の欄のボタンをクリックしたときに開くウィンドウ。シーンにある Renderer の一覧から選択する。</figcaption></figure>
+<p>ボタンで指定するときは、「<a href="#setup-use-selected">選択中の「Body」を使う</a>」か「<a href="#setup-resume-recent">最近使った対象「Body」を再開</a>」を使います。</p>
+</section>
+<section class="item">
+<h3 id="setup-use-selected">選択中の「Body」を使う</h3>
+<figure class="shot"><img src="img/setup_select.png?v=f44ad580" alt="描画対象を指定していない初期画面" width="640" height="190" loading="lazy">
+<figcaption>Hierarchy で球（Sphere）を選択しているときの初期画面。</figcaption></figure>
+<p>Hierarchy で選択しているオブジェクトの Renderer を、描画対象に指定します。アバターの一番上のオブジェクトを選択したときは、メッシュごとの候補から、描くメッシュを選択します。</p>
+<p>候補に無い Renderer は、Hierarchy でその Renderer のオブジェクトを選択して指定します。</p>
+</section>
+<section class="item">
+<h3 id="setup-resume-recent">最近使った対象「Body」を再開</h3>
+<p>以前に「ペイント開始」で描き始めた、またはプロジェクトを読み込んで開いた描画対象のうち、開いているシーンにあるものを、ボタンをクリックして「描画対象」に指定します。</p>
+<figure class="shot zoomable"><a href="img/target_setup_recent.png?v=3c803890" class="zoom-link" aria-label="最近使った対象のボタンがある初期画面を拡大して表示"><img src="img/target_setup_recent.png?v=3c803890" alt="最近使った対象のボタンがある初期画面" width="892" height="200" loading="lazy"></a>
+<figcaption>「描画対象」を指定していない初期画面。以前に描き始めた対象のボタンが表示されている。</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="setup-material">マテリアル</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>描画対象のマテリアル</dd></div>
+</dl>
+<p>描画対象の Renderer が持つマテリアルから、描くマテリアルを選択します。</p>
+<figure class="shot zoomable"><a href="img/target_setup_material_menu.png?v=dee4660e" class="zoom-link" aria-label="「マテリアル」を開いたところを拡大して表示"><img src="img/target_setup_material_menu.png?v=dee4660e" alt="「マテリアル」を開いたところ" width="892" height="157" loading="lazy"></a>
+<figcaption>「マテリアル」の欄をクリックして、選択肢を開いたところ。</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="setup-editable-texture">編集テクスチャ</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>マテリアルのテクスチャの欄</dd></div>
+</dl>
+<p>選択したマテリアルのテクスチャの欄から、描く欄を選択します。<br>アバターの色を描くときは、メインテクスチャを選択します。影の色、発光、マスクのテクスチャに描くときは、その欄を選択します。</p>
+<p>選択できる欄は、テクスチャが割り当てられている欄と、下の表の欄のうちマテリアルが持つ欄です。</p>
+<figure class="shot zoomable"><a href="img/target_setup_texture_menu.png?v=0981fa56" class="zoom-link" aria-label="「編集テクスチャ」を開いたところを拡大して表示"><img src="img/target_setup_texture_menu.png?v=0981fa56" alt="「編集テクスチャ」を開いたところ" width="892" height="157" loading="lazy"></a>
+<figcaption>「編集テクスチャ」の欄をクリックして、選択肢を開いたところ。メインテクスチャだけを持つマテリアルの例。</figcaption></figure>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>シェーダー</th><th>表示名（欄の名前）</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">すべて</th><td>メインテクスチャ（<code>_MainTex</code>、<code>_BaseMap</code>）</td></tr>
+<tr><th scope="row">lilToon</th><td>メインテクスチャ（<code>_MainTex</code>）<br>メインテクスチャ 2（<code>_Main2ndTex</code>）<br>メインテクスチャ 3（<code>_Main3rdTex</code>）<br>色調補正マスク（<code>_MainColorAdjustMask</code>）<br>影色 1（<code>_1st_ShadeMap</code>）<br>影色 2（<code>_2nd_ShadeMap</code>）<br>影の境界マスク（<code>_ShadowBorderMask</code>）<br>影のぼかしマスク（<code>_ShadowBlurMask</code>）<br>影の強度マスク（<code>_ShadowStrengthMask</code>）<br>発光（<code>_EmissionMap</code>）<br>発光 2（<code>_Emission2ndMap</code>）<br>ノーマルマップ（<code>_BumpMap</code>、<code>_NormalMap</code>）<br>リムライト（<code>_RimColorTex</code>）<br>MatCap（<code>_MatCapTex</code>）<br>MatCap マスク（<code>_MatCapBlendMask</code>）<br>MatCap 2（<code>_MatCap2ndTex</code>）<br>MatCap 2 マスク（<code>_MatCap2ndBlendMask</code>）<br>輪郭線（<code>_OutlineTex</code>）<br>輪郭線の太さマスク（<code>_OutlineWidthMask</code>）</td></tr>
+<tr><th scope="row">poiyomi</th><td>メインテクスチャ（<code>_MainTex</code>、<code>_BaseMap</code>）<br>発光（<code>_EmissionMap</code>、<code>_EmissiveMap</code>）</td></tr>
+</tbody>
+</table></div>
+</section>
+<section class="item">
+<h3 id="setup-current-texture">現在のテクスチャ</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#start">初期画面</a> ＞ 編集対象</dd></div>
+</dl>
+<p>「編集テクスチャ」で選択した欄に、現在割り当てられているテクスチャが表示されます。</p>
+<figure class="shot zoomable"><a href="img/target_setup_current_texture.png?v=913d436a" class="zoom-link" aria-label="現在のテクスチャが表示された初期画面を拡大して表示"><img src="img/target_setup_current_texture.png?v=913d436a" alt="現在のテクスチャが表示された初期画面" width="892" height="290" loading="lazy"></a>
+<figcaption>「編集テクスチャ」の欄に割り当てられているテクスチャが、「現在のテクスチャ」に表示された初期画面。</figcaption></figure>
+<p>テクスチャが割り当てられていない欄を選択したときは、透明なキャンバスから描き始めます。</p>
+</section>
+<section class="item">
+<h3 id="setup-resolution">編集解像度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>512 px、1024 px、2048 px、4096 px、8192 px</dd></div>
+</dl>
+<p>描くキャンバスの 1 辺の画素数です。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">編集解像度 512 px</div><img src="img/target_resolution_512.png?v=a9ceec32" alt="編集解像度 512 px" width="228" height="85" loading="lazy"></div>
+<div>
+<div class="pair-label">編集解像度 2048 px</div><img src="img/target_resolution_2048.png?v=aeddecc1" alt="編集解像度 2048 px" width="228" height="85" loading="lazy"></div></div>
+<figcaption>ブラシのサイズ 8 px の同じ波線を描き、2D ビューに同じ大きさで表示したとき</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="start-painting">ペイント開始</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#start">初期画面</a></dd></div>
+</dl>
+<p>選択した描画対象、マテリアル、編集テクスチャ、編集解像度で、編集を開始します。<br>編集を開始した描画対象は、「<a href="#setup-resume-recent">最近使った対象「Body」を再開</a>」に記録されます。</p>
+</section>
+<section class="item">
+<h3 id="gpu-budget-recovery">GPUメモリ上限</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>512〜16384 MiB（256 MiB 単位）</dd></div>
+</dl>
+<p>「ペイント開始」、「プロジェクトを読み込み」、「テクスチャを追加」で、必要な GPU メモリが<a href="prefs.html">環境設定</a>の「GPUメモリ上限 (MiB)」を超えたときに、上限を変更して操作をやり直すウィンドウです。</p>
+<figure class="shot"><img src="img/target_gpu_budget.png?v=c538aac9" alt="「GPUメモリ上限」ウィンドウ" width="440" height="219" loading="lazy">
+<figcaption>必要な GPU メモリが 3072 MiB、現在の上限が 2048 MiB のとき。</figcaption></figure>
+<ol class="steps">
+<li>
+<div class="step-main">「GPUメモリ上限 (MiB)」に、新しい上限を指定する。</div></li>
+<li>
+<div class="step-main">「上限を変更して再試行」をクリックする。</div>
+<div class="step-sub">上限が環境設定に保存され、元の操作がやり直されます。</div></li>
+</ol>
+<p>必要な量が 16384 MiB を超える操作は、上限を変更しても実行できません。</p>
+</section>
+<h2 id="tabs">タブ</h2>
+<p>タブは 3 つまで開けます。タブごとに、レイヤー、取り消しの履歴、解像度、ロックの状態を持ちます。</p>
+<section class="item">
+<h3 id="add-texture">テクスチャを追加</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-6">ヘッダー</a> ＞ テクスチャのタブ</dd></div>
+</dl>
+<figure class="shot beside"><img src="img/win_target_add.png?v=70de9339" alt="テクスチャを追加のウィンドウ" width="350" height="211" loading="lazy">
+<figcaption>「+」をクリックすると開く「テクスチャを追加」ウィンドウ。</figcaption></figure>
+<p>編集中の作業に、別のテクスチャをタブとして追加します。体と服のように、複数のテクスチャにまたがって描くときに使用します。</p>
+<ol class="steps">
+<li>
+<div class="step-main">タブの「+」をクリックする。</div></li>
+<li>
+<div class="step-main">「描画対象」「マテリアル」「編集テクスチャ」「編集解像度」を選択する。</div>
+<div class="step-sub">項目の意味と選択肢は、初期画面の同じ名前の項目と同じです。</div></li>
+<li>
+<div class="step-main">「テクスチャを追加」をクリックする。</div></li>
+</ol>
+</section>
+<section class="item">
+<h3 id="stack-tab">テクスチャ切替</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-6">ヘッダー</a> ＞ テクスチャのタブ</dd></div>
+<div>
+<dt>キー</dt>
+<dd><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Tab</kbd></span>（次へ）、<span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>Tab</kbd></span>（前へ）</dd></div>
+</dl>
+<p>タブをクリックすると、編集するテクスチャが、そのタブのテクスチャに切り替わります。</p>
+<figure class="shot"><img src="img/target_stack_tabs.png?v=1d817960" alt="2 つのテクスチャのタブ" width="325" height="30" loading="lazy">
+<figcaption>2 つのタブを開いた状態。「Crate_Texture」の名前の後ろに、未保存の変更を示す「●」が付いている。</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="tab-lock">ロック</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-6">ヘッダー</a> ＞ テクスチャのタブ、<a class="place" href="screen.html#area-6">テクスチャのタブの右クリックメニュー</a></dd></div>
+</dl>
+<p>タブのテクスチャを、描画できない状態にします。体のテクスチャに線がはみ出さないようにして服に描く、という使い方ができます。</p>
+<ul>
+<li>鍵のボタンをクリックすると、ロックされます。もう一度クリックすると、解除されます。</li>
+<li>タブを右クリックして「ロック」を選択しても、ロックされます。ロックしたタブは、メニューの「ロック解除」で解除します。</li>
+</ul>
+<figure class="shot"><img src="img/target_menu_view_tab.png?v=d407f545" alt="タブを右クリックしたときのメニュー" width="218" height="87" loading="lazy">
+<figcaption>タブを右クリックしたとき。ロックしていないタブのメニュー。</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="tab-close">タブを閉じる</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-6">ヘッダー</a> ＞ テクスチャのタブ、<a class="place" href="screen.html#area-6">テクスチャのタブの右クリックメニュー</a></dd></div>
+</dl>
+<p>タブを閉じ、そのテクスチャの編集を終了します。<br>閉じたタブのレイヤーは、プロジェクトに保存していなければ失われます。ほかのタブのレイヤーと保存の状態は変わりません。</p>
+<p>次のいずれかに当たるタブは、閉じるときに、保存するかどうかを選択します。</p>
+<ul>
+<li>そのタブに未保存の変更がある</li>
+<li>そのタブのレイヤー構成を、プロジェクトに保存していない</li>
+<li>確定前の操作が残っている</li>
+</ul>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>ボタン</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">「プロジェクトを保存して閉じる」</th><td>プロジェクトを上書き保存してから、タブを閉じます。上書きする先が無いときは、ファイル選択で保存先を指定します。保存できなかったときは、タブは閉じません。</td></tr>
+<tr><th scope="row">「破棄して閉じる」</th><td>保存せずにタブを閉じます。そのタブの未保存の内容は失われます。</td></tr>
+</tbody>
+</table></div>
+<p>複数のタブにまたがって描いた線があるときにタブを閉じると、その線は、残ったタブでも取り消せなくなります（<a href="history.html#unrecorded-notice">未記録の知らせ</a>）。</p>
+<div class="box trial"><span class="box-label">体験版</span>
+<div>
+<p>「プロジェクトを保存して閉じる」を選択すると、保存されず、タブは閉じません。保存せずに閉じるには、「破棄して閉じる」を選択します。</p></div></div>
+</section>
+<h2 id="end">編集の終了</h2>
+<p>最後のタブを閉じると、編集が終了し、初期画面に戻ります。<br>Mesh Painter のウィンドウを閉じたときも、編集が終了します。未保存の内容があるときは、保存するかどうかを選択します（<a href="save.html#window-close-confirm">保存して閉じる</a>）。</p>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="start.html#install">はじめに</a>：導入から、最初の線を描いて保存するまでの手順です。</li>
+<li><a href="save.html#kinds">保存と書き出し</a>：描いた内容をファイルに保存し、マテリアルに反映する操作です。</li>
+<li><a href="history.html#undo-redo">取り消しと履歴</a>：取り消しの履歴は、タブごとに記録されます。</li>
+<li><a href="prefs.html">環境設定</a>：「GPUメモリ上限 (MiB)」の設定があります。</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#open">開き方</a></li>
+<li class="l3"><a href="#open-window">Tools &gt; Mesh Painter</a></li>
+<li class="l2"><a href="#start">描き始める</a></li>
+<li class="l3"><a href="#setup-renderer">描画対象</a></li>
+<li class="l3"><a href="#setup-use-selected">選択中の「Body」を使う</a></li>
+<li class="l3"><a href="#setup-resume-recent">最近使った対象「Body」を再開</a></li>
+<li class="l3"><a href="#setup-material">マテリアル</a></li>
+<li class="l3"><a href="#setup-editable-texture">編集テクスチャ</a></li>
+<li class="l3"><a href="#setup-current-texture">現在のテクスチャ</a></li>
+<li class="l3"><a href="#setup-resolution">編集解像度</a></li>
+<li class="l3"><a href="#start-painting">ペイント開始</a></li>
+<li class="l3"><a href="#gpu-budget-recovery">GPUメモリ上限</a></li>
+<li class="l2"><a href="#tabs">タブ</a></li>
+<li class="l3"><a href="#add-texture">テクスチャを追加</a></li>
+<li class="l3"><a href="#stack-tab">テクスチャ切替</a></li>
+<li class="l3"><a href="#tab-lock">ロック</a></li>
+<li class="l3"><a href="#tab-close">タブを閉じる</a></li>
+<li class="l2"><a href="#end">編集の終了</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

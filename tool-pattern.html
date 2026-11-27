@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>パターン | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-2">ツール</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg>パターン</h1>
+<dl class="facts">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-1">ツール</a> ＞ 置く</dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#use">使い方</a></li>
+<li class="l2"><a href="#source">パターン選択</a></li>
+<li class="l3"><a href="#list">パターン一覧</a></li>
+<li class="l3"><a href="#open-folder">画像フォルダーを開く</a></li>
+<li class="l2"><a href="#props">配置中の設定</a></li>
+<li class="l3"><a href="#opacity">不透明度</a></li>
+<li class="l3"><a href="#tile-size">タイルサイズ (px)</a></li>
+<li class="l3"><a href="#size">配置サイズ比率</a></li>
+<li class="l3"><a href="#aspect">横比率</a></li>
+<li class="l3"><a href="#rotation">回転</a></li>
+<li class="l3"><a href="#flip">左右反転 / 上下反転</a></li>
+<li class="l3"><a href="#snap">スナップ</a></li>
+<li class="l3"><a href="#depth">深度</a></li>
+<li class="l3"><a href="#angle-limit">角度制限</a></li>
+<li class="l3"><a href="#copy-paste">コピー / 貼り付け</a></li>
+<li class="l3"><a href="#reset">リセット</a></li>
+<li class="l3"><a href="#confirm">確定</a></li>
+<li class="l3"><a href="#cancel">キャンセル</a></li>
+<li class="l2"><a href="#panel">「パターン設定」小窓</a></li>
+<li class="l2"><a href="#rules">仕様</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">配置した直後（枠とハンドル）</div><img src="img/res_pattern_before.png?v=f3ab3155" alt="配置した直後（枠とハンドル）" width="425" height="425" loading="lazy"></div>
+<div>
+<div class="pair-label">確定した後</div><img src="img/res_pattern_after.png?v=d5a71c49" alt="確定した後" width="425" height="425" loading="lazy"></div></div>
+<figcaption>一覧の先頭のパターンを、白い面の中央をクリックして配置し、「確定」した結果</figcaption></figure>
+<h2 id="use">使い方</h2>
+<ol class="steps">
+<li>
+<div class="step-main">ツール欄 ＞ 置く ＞ パターンのボタンをクリックする。</div></li>
+<li>
+<div class="step-main">「ツール設定」の一覧で、配置するパターンの行を選択する。</div></li>
+<li>
+<div class="step-main">組み込みのパターンを使用するときは、カラーパネルで描画色を選択する。</div>
+<div class="step-sub">模様は描画色で描画されます。</div></li>
+<li>
+<div class="step-main">ビューの上で、パターンを配置する。</div>
+<div class="step-sub">2Dビュー：テクスチャの上をドラッグする。ドラッグした範囲が、模様を敷く範囲になります。ドラッグせずにクリックしたときは、クリックした位置を中心に配置されます。</div>
+<div class="step-sub">3Dビュー：モデルの面をクリックする。クリックした位置を中心に、面に沿って配置されます。</div>
+<div class="step-sub">配置した時点では、模様は確定前で、レイヤーはまだ変更されていません。</div></li>
+<li>
+<div class="step-main">ハンドル、小窓、「ツール設定」で、位置、範囲の大きさ、模様の大きさを調整する。</div>
+<div class="step-sub">ハンドルの操作は<a href="tool-decal.html#adjust">デカール</a>と同じです。</div></li>
+<li>
+<div class="step-main">小窓または「ツール設定」の「確定」をクリックする。</div>
+<div class="step-sub">レイヤーパネルで選択しているレイヤーの上に、「パターン」という名前の新しいレイヤーが作られ、模様が描画されます。</div></li>
+</ol>
+<h2 id="source">パターン選択</h2>
+<section class="item">
+<h3 id="list">パターン一覧</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツール設定</a></dd></div>
+</dl>
+<p>行をクリックすると、そのパターンが選択されます。</p>
+<ul>
+<li>組み込みのパターン：「チェック」「ストライプ」「斜線」「市松」「トーン (水玉)」。描画色で描かれます。</li>
+<li>ファイル名の後ろに「 (登録)」が付いた行：画像フォルダーに入れた PNG と JPEG の画像。画像の色のまま描かれます。</li>
+</ul>
+<div class="gallery">
+<figure><img src="img/tool-pattern_list_check.png?v=893fc959" alt="チェック" width="147" height="147" loading="lazy">
+<figcaption>チェック</figcaption></figure>
+<figure><img src="img/tool-pattern_list_stripe.png?v=d83979b8" alt="ストライプ" width="147" height="147" loading="lazy">
+<figcaption>ストライプ</figcaption></figure>
+<figure><img src="img/tool-pattern_list_diag.png?v=7a7d8bb4" alt="斜線" width="147" height="147" loading="lazy">
+<figcaption>斜線</figcaption></figure>
+<figure><img src="img/tool-pattern_list_ichimatsu.png?v=21f4f01d" alt="市松" width="147" height="147" loading="lazy">
+<figcaption>市松</figcaption></figure>
+<figure><img src="img/tool-pattern_list_dots.png?v=87927fcb" alt="トーン (水玉)" width="147" height="147" loading="lazy">
+<figcaption>トーン (水玉)</figcaption></figure></div>
+<p class="gallery-cap">白い面の2Dビューに、組み込みの5つのパターンを、描画色で1つずつ敷いて確定した結果。タイルサイズと配置サイズ比率は、パターンごとの既定のまま</p>
+<p>配置中に別の行をクリックすると、配置中の模様がそのパターンに替わり、「タイルサイズ (px)」がそのパターンの既定の値になります。</p>
+</section>
+<section class="item">
+<h3 id="open-folder">画像フォルダーを開く</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツール設定</a></dd></div>
+</dl>
+<p>フォルダーのアイコンのボタンです。クリックして、パターン用の画像を置くフォルダーを開きます。<br>このフォルダーに PNG または JPEG の画像を入れると、その画像をパターンとして選択できます。</p>
+</section>
+<h2 id="props">配置中の設定</h2>
+<figure class="shot"><img src="img/tool_pattern.png?v=c59232d7" alt="パターンを選択したときのツール欄" width="321" height="649" loading="lazy">
+<figcaption>パターンを選択したときのツール欄（配置する前）</figcaption></figure>
+<p>「不透明度」を除く項目は、配置中に限り「ツール設定」で指定できます。「タイルサイズ (px)」以外の項目は、「パターン設定」の小窓でも指定できます。</p>
+<section class="item">
+<h3 id="opacity">不透明度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜100</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツールプロパティ</a>、<a href="#panel">「パターン設定」小窓</a></dd></div>
+</dl>
+<p>模様の濃さです。<br>「パターン設定」の小窓では、同じ値を 0〜1 で指定します。</p>
+<div class="gallery">
+<figure><img src="img/pat_def.png?v=bc410728" alt="不透明度 100" width="255" height="255" loading="lazy">
+<figcaption>不透明度 100</figcaption></figure>
+<figure><img src="img/pat_opacity50.png?v=79e4d8dd" alt="不透明度 50" width="255" height="255" loading="lazy">
+<figcaption>不透明度 50</figcaption></figure></div>
+<p class="gallery-cap">「斜線」を、不透明度 100 と 50 で敷いたとき</p>
+</section>
+<section class="item">
+<h3 id="tile-size">タイルサイズ (px)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>8〜512</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツール設定</a></dd></div>
+</dl>
+<p>模様の 1 回分の大きさです。テクスチャの画素数で指定します。</p>
+<div class="gallery">
+<figure><img src="img/pat_def.png?v=bc410728" alt="タイルサイズ 32" width="255" height="255" loading="lazy">
+<figcaption>タイルサイズ 32</figcaption></figure>
+<figure><img src="img/pat_tile64.png?v=6d06d55f" alt="タイルサイズ 64" width="255" height="255" loading="lazy">
+<figcaption>タイルサイズ 64</figcaption></figure></div>
+<p class="gallery-cap">「斜線」を、タイルサイズ 32 px と 64 px で敷いたとき。範囲の大きさは同じで、線の間隔が広くなる</p>
+<ul>
+<li>値を大きくすると、模様が大きくなり、同じ範囲の中の繰り返しの回数が減ります。</li>
+<li>値を小さくすると、模様が細かくなり、繰り返しの回数が増えます。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="size">配置サイズ比率</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0.005〜2</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツール設定</a>（小窓では「サイズ比率」）</dd></div>
+</dl>
+<p>模様を敷く範囲の高さです。テクスチャの高さを 1 とした比で表します。<br>値を変えると範囲の大きさが変わり、模様の 1 回分の大きさは変わりません。範囲が広がると、繰り返しの回数が増えます。<br>決まり方はデカールの「<a href="tool-decal.html#size">サイズ比率</a>」と同じです。</p>
+<div class="gallery">
+<figure><img src="img/pat_def.png?v=bc410728" alt="配置サイズ比率 0.22" width="255" height="255" loading="lazy">
+<figcaption>配置サイズ比率 0.22</figcaption></figure>
+<figure><img src="img/pat_size014.png?v=dd2974f6" alt="配置サイズ比率 0.14" width="255" height="255" loading="lazy">
+<figcaption>配置サイズ比率 0.14</figcaption></figure></div>
+<p class="gallery-cap">「斜線」を、配置サイズ比率 0.22 と 0.14 で敷いたとき。線の間隔は同じで、範囲が小さくなる</p>
+</section>
+<section class="item">
+<h3 id="aspect">横比率</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0.1〜4</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツール設定</a>、<a href="#panel">「パターン設定」小窓</a></dd></div>
+</dl>
+<p>模様を敷く範囲の幅を、高さに対する比で指定します。</p>
+<div class="gallery">
+<figure><img src="img/pat_def.png?v=bc410728" alt="横比率 1" width="255" height="255" loading="lazy">
+<figcaption>横比率 1</figcaption></figure>
+<figure><img src="img/pat_aspect14.png?v=00b8914e" alt="横比率 1.4" width="255" height="255" loading="lazy">
+<figcaption>横比率 1.4</figcaption></figure></div>
+<p class="gallery-cap">「斜線」を、横比率 1 と 1.4 で敷いたとき</p>
+</section>
+<section class="item">
+<h3 id="rotation">回転</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>-180〜180</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツール設定</a>、<a href="#panel">「パターン設定」小窓</a></dd></div>
+</dl>
+<p>範囲と模様の回転の角度（度）です。「ストライプ」を 90 にすると、線の向きが 90 度変わります。</p>
+<div class="gallery">
+<figure><img src="img/pat_def.png?v=bc410728" alt="回転 0" width="255" height="255" loading="lazy">
+<figcaption>回転 0</figcaption></figure>
+<figure><img src="img/pat_rot45.png?v=4fcc3d64" alt="回転 45" width="255" height="255" loading="lazy">
+<figcaption>回転 45</figcaption></figure></div>
+<p class="gallery-cap">「斜線」を、回転 0 と 45 で敷いたとき。範囲と線の向きが一緒に回る</p>
+</section>
+<section class="item">
+<h3 id="flip">左右反転 / 上下反転</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツール設定</a>、<a href="#panel">「パターン設定」小窓</a></dd></div>
+</dl>
+<p>模様が左右、または上下に反転します。「斜線」では、線の傾く向きが逆になります。</p>
+<div class="gallery">
+<figure><img src="img/pat_def.png?v=bc410728" alt="反転なし" width="255" height="255" loading="lazy">
+<figcaption>反転なし</figcaption></figure>
+<figure><img src="img/pat_flipx.png?v=78f67e07" alt="左右反転" width="255" height="255" loading="lazy">
+<figcaption>左右反転</figcaption></figure></div>
+<p class="gallery-cap">「斜線」を、左右反転をオンにして敷いたとき。線の傾く向きが逆になる</p>
+</section>
+<section class="item">
+<h3 id="snap">スナップ</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a href="#panel">「パターン設定」小窓</a></dd></div>
+</dl>
+<p>デカールの「<a href="tool-decal.html#snap">スナップ</a>」と同じ設定です。一方で切り替えると、もう一方も切り替わります。</p>
+</section>
+<section class="item">
+<h3 id="depth">深度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0.001〜0.5</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツール設定</a>、<a href="#panel">「パターン設定」小窓</a></dd></div>
+</dl>
+<p>3Dビューで配置したパターンが、貼る向きの前後へ届く距離です。値の効き方はデカールの「<a href="tool-decal.html#depth">深度</a>」と同じです。</p>
+<div class="gallery wide">
+<figure><img src="img/tool-pattern_depth001.png?v=94f61eba" alt="深度 0.01" width="900" height="467" loading="lazy">
+<figcaption>深度 0.01</figcaption></figure>
+<figure><img src="img/tool-pattern_depth003.png?v=08243333" alt="深度 0.03" width="900" height="467" loading="lazy">
+<figcaption>深度 0.03</figcaption></figure>
+<figure><img src="img/tool-pattern_depth008.png?v=2d11d041" alt="深度 0.08" width="900" height="467" loading="lazy">
+<figcaption>深度 0.08</figcaption></figure>
+<figure><img src="img/tool-pattern_depth05.png?v=9999adc1" alt="深度 0.5" width="900" height="467" loading="lazy">
+<figcaption>深度 0.5</figcaption></figure></div>
+<p class="gallery-cap">「斜線」を、配置サイズ比率 0.45 で顔の正面の同じ位置に3Dビューで配置して確定した結果（各画像は3Dビューと2Dビュー）。角度制限は 70。深度が小さいと中心の近くの面だけに敷かれ、0.03 以上で目玉などの奥の面にも届く</p>
+</section>
+<section class="item">
+<h3 id="angle-limit">角度制限</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜89</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツール設定</a>、<a href="#panel">「パターン設定」小窓</a></dd></div>
+</dl>
+<p>3Dビューで配置したパターンを、どの向きの面まで貼るかの角度（度）です。値の効き方はデカールの「<a href="tool-decal.html#angle-limit">角度制限</a>」と同じです。</p>
+<div class="gallery wide">
+<figure><img src="img/tool-pattern_angle30.png?v=fdf50972" alt="角度制限 30" width="900" height="467" loading="lazy">
+<figcaption>角度制限 30</figcaption></figure>
+<figure><img src="img/tool-pattern_angle50.png?v=f2f361b1" alt="角度制限 50" width="900" height="467" loading="lazy">
+<figcaption>角度制限 50</figcaption></figure>
+<figure><img src="img/tool-pattern_depth05.png?v=9999adc1" alt="角度制限 70" width="900" height="467" loading="lazy">
+<figcaption>角度制限 70</figcaption></figure>
+<figure><img src="img/tool-pattern_angle89.png?v=3a8dd079" alt="角度制限 89" width="900" height="467" loading="lazy">
+<figcaption>角度制限 89</figcaption></figure></div>
+<p class="gallery-cap">「斜線」を、配置サイズ比率 0.45 で顔の正面の同じ位置に3Dビューで配置して確定した結果（各画像は3Dビューと2Dビュー）。深度は 0.5。角度制限が小さいと、貼る向きに正対した面だけに敷かれる</p>
+</section>
+<section class="item">
+<h3 id="copy-paste">コピー / 貼り付け</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#panel">「パターン設定」小窓</a></dd></div>
+</dl>
+<p>「コピー」で現在のパターンの設定を記憶し、「貼り付け」で記憶した値を配置中のパターンに適用します。文字の無い 2 個のアイコンのボタンです。<br>記憶する値と貼り付けの動作は、デカールの「<a href="tool-decal.html#copy-settings">設定をコピー</a>」「<a href="tool-decal.html#paste-settings">設定を貼り付け</a>」と同じです。「タイルサイズ (px)」は記憶されません。</p>
+</section>
+<section class="item">
+<h3 id="reset">リセット</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#panel">「パターン設定」小窓</a></dd></div>
+</dl>
+<p>「不透明度」「サイズ比率」「横比率」「回転」「左右反転 / 上下反転」「深度」「角度制限」が既定の値に戻ります。「タイルサイズ (px)」と位置は変わりません。</p>
+</section>
+<section class="item">
+<h3 id="confirm">確定</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツール設定</a>、<a href="#panel">「パターン設定」小窓</a></dd></div>
+</dl>
+<p>選択しているレイヤーの上に「パターン」という名前の新しいレイヤーが作られ、プレビューの内容が描画されます。</p>
+</section>
+<section class="item">
+<h3 id="cancel">キャンセル</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツール設定</a>、<a href="#panel">「パターン設定」小窓</a></dd></div>
+</dl>
+<p>配置中のパターンを破棄します。</p>
+</section>
+<h2 id="panel">「パターン設定」小窓</h2>
+<p>配置中のパターンの設定を、ビューの上で調整する小窓です。<br>配置してから確定するまでの間、操作しているビュー（2Dビューまたは3Dビュー）の上で使います。</p>
+<h2 id="rules">仕様</h2>
+<ul>
+<li>パターンを使うには、編集対象にレイヤーマスク以外を選択します。</li>
+<li>3Dビューで配置したパターンは、手前のメッシュに隠れている奥の面にも貼られます。</li>
+<li>定規がオンの間は、3Dビューでは配置できません。</li>
+</ul>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="tool-decal.html">デカール</a>：同じ操作で、1 枚の画像を繰り返さずに配置します。</li>
+<li><a href="bs-grain.html">質感</a>：同じパターンを、ブラシの質感として使用する設定があります。</li>
+<li><a href="layers.html">レイヤー</a>：確定したパターンは、新しいレイヤーになります。</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#use">使い方</a></li>
+<li class="l2"><a href="#source">パターン選択</a></li>
+<li class="l3"><a href="#list">パターン一覧</a></li>
+<li class="l3"><a href="#open-folder">画像フォルダーを開く</a></li>
+<li class="l2"><a href="#props">配置中の設定</a></li>
+<li class="l3"><a href="#opacity">不透明度</a></li>
+<li class="l3"><a href="#tile-size">タイルサイズ (px)</a></li>
+<li class="l3"><a href="#size">配置サイズ比率</a></li>
+<li class="l3"><a href="#aspect">横比率</a></li>
+<li class="l3"><a href="#rotation">回転</a></li>
+<li class="l3"><a href="#flip">左右反転 / 上下反転</a></li>
+<li class="l3"><a href="#snap">スナップ</a></li>
+<li class="l3"><a href="#depth">深度</a></li>
+<li class="l3"><a href="#angle-limit">角度制限</a></li>
+<li class="l3"><a href="#copy-paste">コピー / 貼り付け</a></li>
+<li class="l3"><a href="#reset">リセット</a></li>
+<li class="l3"><a href="#confirm">確定</a></li>
+<li class="l3"><a href="#cancel">キャンセル</a></li>
+<li class="l2"><a href="#panel">「パターン設定」小窓</a></li>
+<li class="l2"><a href="#rules">仕様</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

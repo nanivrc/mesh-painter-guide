@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ブラシ設定項目一覧 | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-items">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-3">ブラシ</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg>ブラシ設定項目一覧</h1>
+<div class="flist ilist">
+<section>
+<h2><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></h2>
+<ul>
+<li><a href="bs-basic.html#name">名前</a></li>
+<li><a href="bs-basic.html#category">カテゴリ</a></li>
+</ul>
+</section>
+<section>
+<h2><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></h2>
+<ul>
+<li><a href="bs-size.html#size">サイズ (px)</a></li>
+<li><a href="bs-size.html#hardness">硬さ</a></li>
+</ul>
+</section>
+<section>
+<h2><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></h2>
+<ul>
+<li><a href="bs-ink.html#opacity">不透明度</a></li>
+<li><a href="bs-ink.html#flow">フロー</a></li>
+<li><a href="bs-ink.html#build-up">重ね塗り</a></li>
+<li><a href="bs-ink.html#stroke-composite">合成</a></li>
+<li><a href="bs-ink.html#use-secondary">2ndカラーを使う</a></li>
+<li><a href="bs-ink.html#ink-mix">下地混色</a></li>
+<li><a href="bs-ink.html#ink-pigment">絵具混色</a></li>
+<li><a href="bs-ink.html#ink-amount">絵の具量</a></li>
+<li><a href="bs-ink.html#ink-density">絵の具濃度</a></li>
+<li><a href="bs-ink.html#ink-stretch">色延び</a></li>
+<li><a href="bs-ink.html#blur-strength">ぼかし強度</a></li>
+<li><a href="bs-ink.html#blur-type">種類</a></li>
+<li><a href="bs-ink.html#blur-pigment">絵具混色</a></li>
+</ul>
+</section>
+<section>
+<h2><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></h2>
+<ul>
+<li><a href="bs-secondary.html#secondary-mode">適用先</a></li>
+<li><a href="bs-secondary.html#secondary-threshold">範囲</a></li>
+<li><a href="bs-secondary.html#secondary-mix">濃度</a></li>
+<li><a href="bs-secondary.html#edge-threshold">境界検出</a></li>
+<li><a href="bs-secondary.html#edge-width">境界幅</a></li>
+<li><a href="bs-secondary.html#secondary-softness">境界ぼかし</a></li>
+</ul>
+</section>
+<section>
+<h2><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></h2>
+<ul>
+<li><a href="bs-color-jitter.html#hue-jitter">色相</a></li>
+<li><a href="bs-color-jitter.html#saturation-jitter">彩度</a></li>
+<li><a href="bs-color-jitter.html#value-jitter">明度</a></li>
+<li><a href="bs-color-jitter.html#color-jitter-mode">変化</a></li>
+</ul>
+</section>
+<section>
+<h2><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></h2>
+<ul>
+<li><a href="bs-tip.html#tip-image">ペン先画像</a></li>
+<li><a href="bs-tip.html#angle-mode">角度制御</a></li>
+<li><a href="bs-tip.html#tip-angle">角度</a></li>
+<li><a href="bs-tip.html#roundness">真円率</a></li>
+<li><a href="bs-tip.html#tip-scale">ペン先拡大率</a></li>
+<li><a href="bs-tip.html#angle-jitter">角度ランダム</a></li>
+<li><a href="bs-tip.html#flip-x">左右反転</a></li>
+<li><a href="bs-tip.html#flip-y">上下反転</a></li>
+<li><a href="bs-tip.html#flip-x-random">左右反転ランダム</a></li>
+<li><a href="bs-tip.html#flip-y-random">上下反転ランダム</a></li>
+<li><a href="bs-tip.html#binary-tip">ペン先を2値化</a></li>
+<li><a href="bs-tip.html#smooth-tip-boundary">先端境界をなめらかに</a></li>
+<li><a href="bs-tip.html#binary-threshold">2値しきい値</a></li>
+<li><a href="bs-tip.html#tip-placement">配置</a></li>
+<li><a href="bs-tip.html#tip-texture-strength">テクスチャ濃度</a></li>
+<li><a href="bs-tip.html#tip-texture-min">最小の深さ</a></li>
+<li><a href="bs-tip.html#tip-texture-contrast">テクスチャコントラスト</a></li>
+<li><a href="bs-tip.html#tip-texture-invert">テクスチャ反転</a></li>
+<li><a href="bs-tip.html#tip-apply">適用方法</a></li>
+<li><a href="bs-tip.html#tip-size-unit">単位</a></li>
+<li><a href="bs-tip.html#tip-fixed-size">固定サイズ (px)</a></li>
+<li><a href="bs-tip.html#tip-image-scale">画像倍率</a></li>
+<li><a href="bs-tip.html#tile-rotation">タイル回転</a></li>
+<li><a href="bs-tip.html#tile-rotation-random">タイル回転ランダム</a></li>
+<li><a href="bs-tip.html#tile-scale-random">タイル倍率ランダム</a></li>
+<li><a href="bs-tip.html#tile-position-random">タイル位置ランダム</a></li>
+<li><a href="bs-tip.html#tile-cell-clip">タイルを丸ごと描く</a></li>
+<li><a href="bs-tip.html#tile-position">タイル位置</a></li>
+<li><a href="bs-tip.html#tile-phase">基準</a></li>
+</ul>
+</section>
+<section>
+<h2><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></h2>
+<ul>
+<li><a href="bs-dual.html#dual-enabled">デュアルブラシ</a></li>
+<li><a href="bs-dual.html#dual-image">デュアル先端画像</a></li>
+<li><a href="bs-dual.html#dual-blend">合成方法</a></li>
+<li><a href="bs-dual.html#dual-size">サイズ比</a></li>
+<li><a href="bs-dual.html#dual-effect">濃度</a></li>
+<li><a href="bs-dual.html#dual-hardness">硬さ</a></li>
+<li><a href="bs-dual.html#dual-angle">角度</a></li>
+<li><a href="bs-dual.html#dual-rotation-random">回転ランダム</a></li>
+<li><a href="bs-dual.html#dual-scatter">散布</a></li>
+</ul>
+</section>
+<section>
+<h2><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></h2>
+<ul>
+<li><a href="bs-grain.html#grain-image">質感画像</a></li>
+<li><a href="bs-grain.html#builtin-paper">内蔵紙質</a></li>
+<li><a href="bs-grain.html#pattern-gallery">パターンギャラリー</a></li>
+<li><a href="bs-grain.html#grain-placement">配置</a></li>
+<li><a href="bs-grain.html#grain-apply">適用方法</a></li>
+<li><a href="bs-grain.html#grain-strength">質感濃度</a></li>
+<li><a href="bs-grain.html#grain-min">最小の深さ</a></li>
+<li><a href="bs-grain.html#grain-tooth">深さ</a></li>
+<li><a href="bs-grain.html#grain-contrast">質感コントラスト</a></li>
+<li><a href="bs-grain.html#grain-invert">質感反転</a></li>
+<li><a href="bs-grain.html#grain-size-unit">単位</a></li>
+<li><a href="bs-grain.html#grain-fixed-size">固定サイズ (px)</a></li>
+<li><a href="bs-grain.html#grain-scale">質感倍率</a></li>
+<li><a href="bs-grain.html#grain-rotation">質感回転</a></li>
+<li><a href="bs-grain.html#grain-rotation-random">質感回転ランダム</a></li>
+<li><a href="bs-grain.html#grain-scale-random">質感倍率ランダム</a></li>
+<li><a href="bs-grain.html#grain-position-random">質感位置ランダム</a></li>
+<li><a href="bs-grain.html#grain-position">質感位置</a></li>
+<li><a href="bs-grain.html#grain-offset-per-stroke">ずらし</a></li>
+</ul>
+</section>
+<section>
+<h2><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></h2>
+<ul>
+<li><a href="bs-stroke.html#spacing">間隔</a></li>
+<li><a href="bs-stroke.html#interpolation">補間品質</a></li>
+<li><a href="bs-stroke.html#taper-target">入り抜き対象</a></li>
+<li><a href="bs-stroke.html#taper-in">入り</a></li>
+<li><a href="bs-stroke.html#taper-out">抜き</a></li>
+<li><a href="bs-stroke.html#ink-pool-in">入り溜まり</a></li>
+<li><a href="bs-stroke.html#ink-pool-out">抜き溜まり</a></li>
+<li><a href="bs-stroke.html#stabilization-override">手ブレ補正をこのプリセットで上書き</a></li>
+<li><a href="bs-stroke.html#stabilization">手ブレ補正 (px)</a></li>
+<li><a href="bs-stroke.html#ribbon">リボン</a></li>
+<li><a href="bs-stroke.html#ribbon-line-count">線数</a></li>
+<li><a href="bs-stroke.html#ribbon-line-width">線幅</a></li>
+<li><a href="bs-stroke.html#ribbon-line-spacing">線間隔</a></li>
+<li><a href="bs-stroke.html#antialiasing">アンチエイリアス</a></li>
+</ul>
+</section>
+<section>
+<h2><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></h2>
+<ul>
+<li><a href="bs-scatter.html#scatter-unit">単位</a></li>
+<li><a href="bs-scatter.html#scatter-width">散布幅</a></li>
+<li><a href="bs-scatter.html#particle-density">粒子密度</a></li>
+<li><a href="bs-scatter.html#scatter-distribution">分布</a></li>
+<li><a href="bs-scatter.html#scatter-min-spacing">最小間隔 (px)</a></li>
+<li><a href="bs-scatter.html#scatter-dot-min">点サイズ最小 (px)</a></li>
+<li><a href="bs-scatter.html#scatter-dot-max">点サイズ最大 (px)</a></li>
+<li><a href="bs-scatter.html#scatter-center">中心にも描画</a></li>
+</ul>
+</section>
+<section>
+<h2><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></h2>
+<ul>
+<li><a href="bs-dynamics.html#pressure-targets-override">筆圧の影響先をこのプリセットで上書き</a></li>
+<li><a href="bs-dynamics.html#speed-to-spacing">速度 -&gt; 間隔</a></li>
+<li><a href="bs-dynamics.html#pressure">筆圧</a></li>
+<li><a href="bs-dynamics.html#pressure-min">筆圧最小値</a></li>
+<li><a href="bs-dynamics.html#speed">速度</a></li>
+<li><a href="bs-dynamics.html#random">ランダム</a></li>
+<li><a href="bs-dynamics.html#fade">距離フェード</a></li>
+<li><a href="bs-dynamics.html#dyn-size">サイズ</a></li>
+<li><a href="bs-dynamics.html#dyn-opacity">不透明度/強度</a></li>
+<li><a href="bs-dynamics.html#dyn-flow">フロー</a></li>
+<li><a href="bs-dynamics.html#dyn-scatter">散布</a></li>
+<li><a href="bs-dynamics.html#dyn-texture">テクスチャ濃度</a></li>
+<li><a href="bs-dynamics.html#dyn-grain-tooth">深さ</a></li>
+<li><a href="bs-dynamics.html#dyn-ink-amount">絵の具量</a></li>
+<li><a href="bs-dynamics.html#dyn-ink-stretch">色延び</a></li>
+</ul>
+</section>
+<section>
+<h2><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></h2>
+<ul>
+<li><a href="bs-pressure.html#pressure-range-override">筆圧範囲をこのプリセットで上書き</a></li>
+<li><a href="bs-pressure.html#pressure-min">最小筆圧</a></li>
+<li><a href="bs-pressure.html#pressure-max">最大筆圧</a></li>
+<li><a href="bs-pressure.html#pressure-curve-override">筆圧カーブをこのプリセットで上書き</a></li>
+<li><a href="bs-pressure.html#pressure-curve">筆圧カーブ</a></li>
+<li><a href="bs-pressure.html#reset-pressure-curve">筆圧カーブをリセット</a></li>
+</ul>
+</section></div>
+</main>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

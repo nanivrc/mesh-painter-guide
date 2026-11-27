@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>インク | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-3">ブラシ</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg>インク</h1>
+<dl class="facts">
+<div>
+<dt>対象</dt>
+<dd>ブラシ、消しゴム、ぼかし / 指先（表示される項目は、ブラシの種類で異なります）</dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#items">濃さと重なり</a></li>
+<li class="l3"><a href="#opacity">不透明度</a></li>
+<li class="l3"><a href="#flow">フロー</a></li>
+<li class="l3"><a href="#build-up">重ね塗り</a></li>
+<li class="l3"><a href="#stroke-composite">合成</a></li>
+<li class="l2"><a href="#secondary">2ndカラー</a></li>
+<li class="l3"><a href="#use-secondary">2ndカラーを使う</a></li>
+<li class="l2"><a href="#mix-items">混色</a></li>
+<li class="l3"><a href="#ink-mix">下地混色</a></li>
+<li class="l3"><a href="#ink-pigment">絵具混色</a></li>
+<li class="l3"><a href="#ink-amount">絵の具量</a></li>
+<li class="l3"><a href="#ink-density">絵の具濃度</a></li>
+<li class="l3"><a href="#ink-stretch">色延び</a></li>
+<li class="l2"><a href="#blur-items">ぼかし / 指先</a></li>
+<li class="l3"><a href="#blur-strength">ぼかし強度</a></li>
+<li class="l3"><a href="#blur-type">種類</a></li>
+<li class="l3"><a href="#blur-pigment">絵具混色</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<p>線は、ペン先の形を、線に沿って短い間隔で並べて描画されます。並べる1個分を「スタンプ」と呼びます。<br>並べる間隔は、「ストローク」の区分の「<a href="bs-stroke.html#spacing">間隔</a>」で設定します。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>ブラシの種類</th><th>設定する項目</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">ブラシ</th><td>不透明度、フロー、重ね塗り、合成、2ndカラーを使う、下地混色、絵具混色、絵の具量、絵の具濃度、色延び</td></tr>
+<tr><th scope="row">消しゴム</th><td>不透明度、フロー、重ね塗り</td></tr>
+<tr><th scope="row">ぼかし / 指先</th><td>ぼかし強度（引きずり強度）、種類、絵具混色</td></tr>
+</tbody>
+</table></div>
+<h2 id="items">濃さと重なり</h2>
+<figure class="shot"><img src="img/bs_ink.png?v=c8864835" alt="「インク」の区分を開いたブラシ設定ウィンドウ" width="359" height="560" loading="lazy"></figure>
+<section class="item">
+<h3 id="opacity">不透明度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜100%（1% 刻み）</dd></div>
+<div>
+<dt>対象</dt>
+<dd>ブラシ、消しゴム</dd></div>
+</dl>
+<p>1本の線の濃さの上限です。値が小さいほど線が薄くなり、下の色が透けて見えます。</p>
+<ul>
+<li>1本の線の中では、線が交差しても、ゆっくり描いても、不透明度の値より濃くなりません。</li>
+<li>線を描き終えて、同じ場所にもう1本描くと、2本分が重なって濃くなります。</li>
+<li>消しゴムでは、消える量の上限です。50% では、1本の線で半分まで消えます。</li>
+</ul>
+<p>ツール欄の「ツールプロパティ」の「<a href="tool-brush.html#opacity">不透明度 (%)</a>」と同じ値です。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>25%</span><span>50%</span><span>100%</span></div><img src="img/fx/bs-ink__opacity.png?v=7077ea99" alt="25%、50%、100% の線の比較" width="399" height="217" loading="lazy"></div>
+<figcaption>サイズ 40 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="flow">フロー</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0.001〜1</dd></div>
+<div>
+<dt>対象</dt>
+<dd>ブラシ、消しゴム</dd></div>
+</dl>
+<p>スタンプ1個の濃さです。値が小さいほど、1個のスタンプが薄くなります。<br>線の濃さがどう変わるかは、「<a href="#build-up">重ね塗り</a>」の設定で異なります。</p>
+<ul>
+<li>「重ねる」「エアブラシ」のとき：スタンプが重なった場所ほど濃くなります。フローが小さいと、線は薄く始まり、同じ場所を往復すると「不透明度」の値まで濃くなります。</li>
+<li>「重ねない」のとき：スタンプが重なっても濃くなりません。線の全体が、不透明度にフローを掛けた濃さになります。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0.1</span><span>0.3</span><span>1</span></div><img src="img/fx/bs-ink__flow.png?v=e82fb284" alt="0.1、0.3、1 の線の比較" width="399" height="217" loading="lazy"></div>
+<figcaption>サイズ 60、硬さ 0.3、間隔 0.25、重ね塗り「重ねる」の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="build-up">重ね塗り</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>重ねない / 重ねる / エアブラシ</dd></div>
+<div>
+<dt>対象</dt>
+<dd>ブラシ、消しゴム</dd></div>
+</dl>
+<p>1本の線の中で、スタンプが重なった場所を濃くするかどうかです。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>値</th><th>線の変化</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">重ねない</th><td>スタンプが重なった場所も、濃くなりません。線の濃さは、線が交差しても、往復しても変わりません。</td></tr>
+<tr><th scope="row">重ねる</th><td>スタンプが重なるたびに濃くなります。ゆっくり描いた場所、往復した場所、線が交差した場所が濃くなります。</td></tr>
+<tr><th scope="row">エアブラシ</th><td>「重ねる」と同じ重なり方です。加えて、カーソルを止めている間も、同じ位置にスタンプが置かれ続け、その場所が濃くなります。フローと筆圧が小さいほど、置かれる速さが遅くなります。</td></tr>
+</tbody>
+</table></div>
+<p>「フロー」が 1 で、輪郭まで不透明なペン先（硬さ 1 の円のペン先）では、スタンプ1個で濃さが上限に達するため、3つの値で線は変わりません。<br>フローを 1 より小さくする、または硬さを 1 より小さくすると、違いが現れます。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>重ねない</span><span>重ねる</span></div><img src="img/fx/bs-ink__build-up.png?v=e7d6266d" alt="重ねない、重ねる の線の比較" width="399" height="145" loading="lazy"></div>
+<figcaption>サイズ 60、硬さ 0.3、フロー 0.3 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="stroke-composite">合成</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>標準 / ムラなし</dd></div>
+<div>
+<dt>対象</dt>
+<dd>ブラシ</dd></div>
+</dl>
+<p>スタンプが重なった場所の濃さと色の決め方です。</p>
+<ul>
+<li>標準：「重ね塗り」の設定のとおりに決まります。</li>
+<li>ムラなし：スタンプが重なった場所も、ほかのスタンプの濃さと色が加わらず、1個のスタンプの濃さと色になります。</li>
+</ul>
+<p>「ムラなし」は、次の条件を全部満たすときに働きます。満たさないときは、「標準」と同じ線になります。</p>
+<ul>
+<li>「重ね塗り」が「重ねない」</li>
+<li>「下地混色」が「なし」</li>
+<li>「<a href="bs-color-jitter.html">色変化</a>」の色相、彩度、明度が全部 0、または「変化」が「ストロークごと」</li>
+<li>「<a href="bs-scatter.html">散布</a>」の散布幅が 0 で、粒子密度が 1</li>
+<li>「<a href="bs-stroke.html">ストローク</a>」の「リボン」がオフ</li>
+</ul>
+<p>最初から入っているブラシでは、「墨」が「ムラなし」です。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>標準</span><span>ムラなし</span></div><img src="img/fx/bs-ink__stroke-composite.png?v=98cd923f" alt="標準、ムラなし の線の比較" width="399" height="255" loading="lazy"></div>
+<figcaption>「墨」のサイズ 60 の線</figcaption></figure>
+</section>
+<h2 id="secondary">2ndカラー</h2>
+<section class="item">
+<h3 id="use-secondary">2ndカラーを使う</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+<div>
+<dt>対象</dt>
+<dd>ブラシ</dd></div>
+</dl>
+<p>オンにすると、描画色に加えて、カラーパネルの 2ndカラーが線に使用されます。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>オフ</span><span>オン</span></div><img src="img/fx/bs-ink__use-secondary.png?v=e97bdc25" alt="オフ、オン の線の比較" width="399" height="221" loading="lazy"></div>
+<figcaption>ブラシの「2色ブラシ」で描いた線。描画色が橙、2ndカラーが黒。「範囲」1、「濃度」1</figcaption></figure>
+<ul>
+<li>2ndカラーを線のどの部分に、どのくらい付けるかは、「<a href="bs-secondary.html">2ndカラー</a>」の区分で設定します。</li>
+<li>「下地混色」の選択肢が「なし」と「色重ね」の2つになります。「色混ぜ」「にじみ」を選択していたときは、「なし」に替わります。</li>
+</ul>
+</section>
+<h2 id="mix-items">混色</h2>
+<section class="item">
+<h3 id="ink-mix">下地混色</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>なし / 色混ぜ / にじみ / 色重ね</dd></div>
+<div>
+<dt>対象</dt>
+<dd>ブラシ</dd></div>
+</dl>
+<p>描画色に、選択中のレイヤーにすでに描かれている色を混ぜる方式です。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>値</th><th>線の変化</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">なし</th><td>描画色で描画されます。</td></tr>
+<tr><th scope="row">色混ぜ</th><td>線が通った場所の色を拾い、描画色に混ぜて、線の進む先へ運びます。色の境目をまたいで描くと、手前の色が境目の先へ延びます。拾った色が残る長さは「色延び」で設定します。</td></tr>
+<tr><th scope="row">にじみ</th><td>スタンプごとに、スタンプの中心の真下にある色を描画色に混ぜます。拾った色を先へ運びません。</td></tr>
+<tr><th scope="row">色重ね</th><td>レイヤーにすでに色がある画素に描画されます。透明な部分には描画されず、レイヤーの絵の外形は変わりません。色の拾い方は「色混ぜ」と同じです。</td></tr>
+</tbody>
+</table></div>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>なし</span><span>色混ぜ</span><span>にじみ</span></div><img src="img/fx/bs-ink__ink-mix.png?v=f2f62249" alt="なし、色混ぜ、にじみ の線の比較" width="399" height="280" loading="lazy"></div>
+<figcaption>青と黄の帯の上を、赤の描画色、絵の具量 30% で、左から右へ描いた線</figcaption></figure>
+<ul>
+<li>混ぜる割合は「絵の具量」で設定します。</li>
+<li>「2ndカラーを使う」がオンのときは、「なし」と「色重ね」から選択します。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="ink-pigment">絵具混色</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+<div>
+<dt>条件</dt>
+<dd>ブラシで、「下地混色」が「なし」以外のとき</dd></div>
+</dl>
+<p>描画色と、拾った色の混ぜ方です。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>オフ</span><span>オン</span></div><img src="img/fx/bs-ink__ink-pigment.png?v=90354c45" alt="オフ、オン の線の比較" width="399" height="212" loading="lazy"></div>
+<figcaption>青の帯の上を、黄の描画色、下地混色「色混ぜ」、絵の具量 50% で、左から右へ描いた線</figcaption></figure>
+<ul>
+<li>オフ：2つの色の RGB の値を、割合に応じて平均します。</li>
+<li>オン：絵具を混ぜたときに近い色になります。黄と青を混ぜると、緑になります。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="ink-amount">絵の具量</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜100%</dd></div>
+<div>
+<dt>条件</dt>
+<dd>ブラシで、「下地混色」が「なし」以外のとき</dd></div>
+</dl>
+<p>線の色に占める、描画色の割合です。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>100%</span><span>50%</span><span>0%</span></div><img src="img/fx/bs-ink__ink-amount.png?v=89b37689" alt="100%、50%、0% の線の比較" width="399" height="280" loading="lazy"></div>
+<figcaption>青と黄の帯の上を、赤の描画色、下地混色「色混ぜ」で、左から右へ描いた線</figcaption></figure>
+<ul>
+<li>100%：描画色で描画され、下の色は混ざりません。</li>
+<li>値が小さいほど、拾った下の色の割合が増えます。</li>
+<li>0%：拾った色で描画されます。すでにある色を引き延ばす描き方になります。「色混ぜ」「色重ね」では、線の描き始めは描画色で、線が進むにつれて拾った色に入れ替わります。</li>
+</ul>
+<p>透明な場所から拾った分は、混ざりません。<br>筆圧や速度で絵の具量を変化させる度合いは、<a href="bs-dynamics.html">ダイナミクス</a>の区分で設定します。</p>
+</section>
+<section class="item">
+<h3 id="ink-density">絵の具濃度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜100%</dd></div>
+<div>
+<dt>条件</dt>
+<dd>ブラシで、「下地混色」が「色混ぜ」「にじみ」のとき</dd></div>
+</dl>
+<p>下の色が透明、または薄い場所での、線の濃さです。</p>
+<ul>
+<li>100%：下が透明な場所にも、色がある場所と同じ濃さで描画されます。</li>
+<li>値が小さいほど、下が透明に近い場所で線が薄くなります。</li>
+<li>0%：線の濃さが、拾った場所の不透明さと同じになります。透明な場所には、ほとんど色が付きません。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>100%</span><span>0%</span></div><img src="img/fx/bs-ink__ink-density.png?v=1a019cb4" alt="100%、0% の線の比較" width="399" height="340" loading="lazy"></div>
+<figcaption>透明なレイヤーに青と黄の塊を描き、同じレイヤーの塊をまたいで、赤の描画色、下地混色「色混ぜ」、絵の具量 50% で、左から右へ描いた線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="ink-stretch">色延び</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜1</dd></div>
+<div>
+<dt>条件</dt>
+<dd>ブラシで、「下地混色」が「色混ぜ」「色重ね」のとき</dd></div>
+</dl>
+<p>拾った色を、線の先へ運ぶ長さです。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>0.5</span><span>0.9</span></div><img src="img/fx/bs-ink__ink-stretch.png?v=d7f13fae" alt="0、0.5、0.9 の線の比較" width="399" height="280" loading="lazy"></div>
+<figcaption>青と黄の帯の上を、赤の描画色、下地混色「色混ぜ」、絵の具量 30% で、左から右へ描いた線</figcaption></figure>
+<ul>
+<li>値が大きいほど、前に拾った色が長く残り、色の境目を越えた後も、手前の色が遠くまで延びます。新しい場所の色は、ゆっくり混ざります。</li>
+<li>値が小さいほど、拾った色が、スタンプの真下の色へ早く入れ替わります。</li>
+<li>0：前に拾った色を残さず、常にスタンプの真下の色を使用します。色の拾い方が「にじみ」と同じになります。</li>
+<li>1：描き始めの描画色が最後まで保たれ、下の色は混ざりません。</li>
+</ul>
+<p>筆圧や速度で色延びを変化させる度合いは、<a href="bs-dynamics.html">ダイナミクス</a>の区分で設定します。</p>
+</section>
+<h2 id="blur-items">ぼかし / 指先</h2>
+<section class="item">
+<h3 id="blur-strength">ぼかし強度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜100%</dd></div>
+<div>
+<dt>対象</dt>
+<dd>ぼかし / 指先</dd></div>
+</dl>
+<p>ぼかし / 指先の効果の強さです。「種類」が「指先」のときは、名前が「引きずり強度」になります。<br>ツール欄の「ツールプロパティ」の強度の項目（<a href="tool-blur.html">ぼかし / 指先</a>）と同じ値です。</p>
+<p>種類が「ぼかし」のとき</p>
+<ul>
+<li>値が大きいほど、なぞった場所の色が広い範囲へ広がり、強くぼけます。</li>
+</ul>
+<p>種類が「指先」のとき</p>
+<ul>
+<li>ドラッグの向きへ、色を引きずる強さです。値が大きいほど、ドラッグを始めた場所の色が遠くまで延びます。</li>
+<li>値が小さいほど、色が少しずつ動き、延びる距離が短くなります。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="blur-type">種類</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>ぼかし / 指先</dd></div>
+<div>
+<dt>対象</dt>
+<dd>ぼかし / 指先</dd></div>
+</dl>
+<p>なぞった場所への働き方です。</p>
+<ul>
+<li>ぼかし：なぞった場所の色を、周りの色と混ぜてぼかします。</li>
+<li>指先：なぞった場所の色を、ドラッグの向きへ引きずります。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="blur-pigment">絵具混色</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+<div>
+<dt>対象</dt>
+<dd>ぼかし / 指先</dd></div>
+</dl>
+<p>ぼかしや指先で色が混ざる場所にできる、中間の色の作り方です。</p>
+<ul>
+<li>オフ：2つの色の RGB の値を平均した色になります。</li>
+<li>オン：絵具を混ぜたときに近い色になります。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>ぼかす前</span><span>オフ</span><span>オン</span></div><img src="img/fx/bs-ink__blur-pigment.png?v=846efd81" alt="ぼかす前、オフ、オン の線の比較" width="399" height="382" loading="lazy"></div>
+<figcaption>ブラシの「やわらかぼかし」で、青と黄の境目を、左から右、右から左の順になぞった結果。「絵具混色」だけを替えています。</figcaption></figure>
+<p>「種類」の「ぼかし」と「指先」で、別々にオン、オフを設定できます。「種類」を替えると、替えた先の種類で設定したオン、オフが使われます。</p>
+</section>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="bs-window.html">ブラシ設定ウィンドウ</a>：区分の一覧と、ブラシ設定ウィンドウの開き方。</li>
+<li><a href="bs-secondary.html">2ndカラー</a>：「2ndカラーを使う」をオンにしたときの、2ndカラーの付け方を設定します。</li>
+<li><a href="bs-size.html">ブラシサイズ</a>：硬さを小さくすると、スタンプの外周が薄くなり、フローと重ね塗りの違いが大きく現れます。</li>
+<li><a href="bs-stroke.html">ストローク</a>：スタンプを並べる間隔を設定します。間隔が狭いほどスタンプが多く重なり、「重ねる」の線が濃くなります。</li>
+<li><a href="bs-dynamics.html">ダイナミクス</a>：筆圧や速度で、不透明度、フローを変化させる度合いを設定します。</li>
+<li><a href="tool-blur.html">ぼかし / 指先</a>：ぼかしと指先で描画する手順です。</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#items">濃さと重なり</a></li>
+<li class="l3"><a href="#opacity">不透明度</a></li>
+<li class="l3"><a href="#flow">フロー</a></li>
+<li class="l3"><a href="#build-up">重ね塗り</a></li>
+<li class="l3"><a href="#stroke-composite">合成</a></li>
+<li class="l2"><a href="#secondary">2ndカラー</a></li>
+<li class="l3"><a href="#use-secondary">2ndカラーを使う</a></li>
+<li class="l2"><a href="#mix-items">混色</a></li>
+<li class="l3"><a href="#ink-mix">下地混色</a></li>
+<li class="l3"><a href="#ink-pigment">絵具混色</a></li>
+<li class="l3"><a href="#ink-amount">絵の具量</a></li>
+<li class="l3"><a href="#ink-density">絵の具濃度</a></li>
+<li class="l3"><a href="#ink-stretch">色延び</a></li>
+<li class="l2"><a href="#blur-items">ぼかし / 指先</a></li>
+<li class="l3"><a href="#blur-strength">ぼかし強度</a></li>
+<li class="l3"><a href="#blur-type">種類</a></li>
+<li class="l3"><a href="#blur-pigment">絵具混色</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

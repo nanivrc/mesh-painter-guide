@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>色域選択 | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-2">ツール</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg>色域選択</h1>
+<dl class="facts">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-1">ツール</a> ＞ 囲む</dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#use">使い方</a></li>
+<li class="l2"><a href="#props">ツール設定</a></li>
+<li class="l3"><a href="#reference">基準色</a></li>
+<li class="l3"><a href="#pick">基準色を取得</a></li>
+<li class="l3"><a href="#tolerance">許容値 (%)</a></li>
+<li class="l3"><a href="#confirm">選択を確定</a></li>
+<li class="l3"><a href="#cancel">キャンセル</a></li>
+<li class="l2"><a href="#color-range-panel">「色域選択」小窓</a></li>
+<li class="l2"><a href="#rules">仕様</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">青い線をクリックした後</div><img src="img/res_colorrange_before.png?v=0404965f" alt="青い線をクリックした後" width="382" height="255" loading="lazy"></div>
+<div>
+<div class="pair-label">その上をブラシで塗った結果</div><img src="img/res_colorrange_after.png?v=abd54fb5" alt="その上をブラシで塗った結果" width="382" height="255" loading="lazy"></div></div>
+<figcaption>青と黄色の線のうち、青い線をクリックして選択し、その上を縦に赤で塗った結果。青い部分だけに描かれる</figcaption></figure>
+<h2 id="use">使い方</h2>
+<ol class="steps">
+<li>
+<div class="step-main">ツール欄 ＞ 囲む ＞ 色域選択のボタンをクリックする。</div></li>
+<li>
+<div class="step-main">2Dビューのテクスチャの上、または3Dビューのモデルの上で、選択する色の場所をクリックする。</div>
+<div class="step-sub">クリックした位置の色が基準色になります。</div></li>
+<li>
+<div class="step-main">「許容値」のスライダーを動かし、選択する部分がマゼンタの面に収まるように調整する。</div>
+<div class="step-sub">選択される範囲は、マゼンタ（赤紫）の半透明の面と輪郭で確かめられます。</div></li>
+<li>
+<div class="step-main">「選択を確定」をクリックする。</div>
+<div class="step-sub">マゼンタの面の範囲が選択範囲になります。</div></li>
+</ol>
+<h2 id="props">ツール設定</h2>
+<figure class="shot"><img src="img/tool_color-range.png?v=875b4a2f" alt="色域選択を選択したときのツール欄" width="321" height="593" loading="lazy">
+<figcaption>色域選択を選択したときのツール欄</figcaption></figure>
+<p>「ツール設定」と、ビューの上の「<a href="#color-range-panel">色域選択</a>」の小窓には、同じ働きの項目があります。</p>
+<section class="item">
+<h3 id="reference">基準色</h3>
+<p>クリックした位置から取得した基準色です。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">基準色が未取得の設定欄</div><img src="img/tool-select-color_reference_before.png?v=696ff6ef" alt="基準色が未取得の設定欄" width="321" height="108" loading="lazy"></div>
+<div>
+<div class="pair-label">基準色が取得済みの設定欄</div><img src="img/tool-select-color_reference_after.png?v=c8033dd7" alt="基準色が取得済みの設定欄" width="321" height="108" loading="lazy"></div></div>
+<figcaption>青い帯をクリックする前と後</figcaption></figure>
+<p>基準色は、別のツールに切り替えるとリセットされます。</p>
+</section>
+<section class="item">
+<h3 id="pick">基準色を取得</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツール設定</a> ＞ 基準色</dd></div>
+</dl>
+<p>基準色を取得し直すときに使用します。<br>クリックしてオンにすると、次にビューをクリックした位置の色が、新しい基準色になります。</p>
+<p>基準色を取得した後にビューをクリックしても、基準色は変わりません。取得し直すには、「基準色を取得」をクリックしてからビューをクリックするか、ビューの上のピンを取得する位置までドラッグします。</p>
+</section>
+<section class="item">
+<h3 id="tolerance">許容値 (%)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜100</dd></div>
+</dl>
+<p>基準色と、どれだけ違う色までを選択範囲に含めるかの幅です。色が同じでも、不透明度が違う部分は、違う色として扱われます。</p>
+<div class="gallery">
+<figure><img src="img/tool_select_color_tol_base.png?v=5b48133c" alt="クリック前" width="382" height="340" loading="lazy">
+<figcaption>クリック前</figcaption></figure>
+<figure><img src="img/tool_select_color_tol_0.png?v=80c14e78" alt="許容値 0" width="382" height="340" loading="lazy">
+<figcaption>許容値 0</figcaption></figure>
+<figure><img src="img/tool_select_color_tol_12.png?v=d63fce8a" alt="許容値 12" width="382" height="340" loading="lazy">
+<figcaption>許容値 12</figcaption></figure>
+<figure><img src="img/tool_select_color_tol_25.png?v=31292d68" alt="許容値 25" width="382" height="340" loading="lazy">
+<figcaption>許容値 25</figcaption></figure>
+<figure><img src="img/tool_select_color_tol_60.png?v=371e8a47" alt="許容値 60" width="382" height="340" loading="lazy">
+<figcaption>許容値 60</figcaption></figure></div>
+<p class="gallery-cap">少しずつ色が違う青の帯の、一番上の濃い青をクリックしたとき。選択される範囲（輪郭と紫がかった面）が、許容値で広がる</p>
+<ul>
+<li>100 では、テクスチャの全体が選択範囲になります。</li>
+<li>0 では、基準色と同じ色の画素だけが選択範囲になります。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="confirm">選択を確定</h3>
+<p>マゼンタの面の範囲を、選択範囲にします。<br>すでにある選択範囲との重ね方は、ボタンをクリックするときに押しているキーで決まります。矩形選択の「ツール設定」の切り替えは使用されません。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>押しているキー</th><th>重ね方</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">なし</th><td>新規選択</td></tr>
+<tr><th scope="row"><span class="keys"><kbd>Shift</kbd></span></th><td>追加選択</td></tr>
+<tr><th scope="row"><span class="keys"><kbd>Ctrl</kbd></span></th><td>部分解除</td></tr>
+<tr><th scope="row"><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd></span></th><td>選択中を選択</td></tr>
+</tbody>
+</table></div>
+<p>重ね方ごとの結果は、<a href="selection.html#combine">選択範囲の重ね方</a>を参照。</p>
+</section>
+<section class="item">
+<h3 id="cancel">キャンセル</h3>
+<p>基準色をリセットし、確定前の選択を破棄します。<br>「選択を確定」をクリックした直後にクリックすると、確定した選択範囲も解除されます。<br>「選択を確定」をクリックした直後は、<span class="keys"><kbd>Esc</kbd></span>（ショートカットの「未確定操作をキャンセル」）を押しても、確定した選択範囲が解除されます。</p>
+</section>
+<h2 id="color-range-panel">「色域選択」小窓</h2>
+<p>ビューの上で、基準色の取得、許容値の調整、選択の確定とキャンセルを行う小窓です。<br>見出しの「色域選択」をドラッグすると移動でき、Mesh Painter のウィンドウの外へも出せます。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>項目</th><th>内容</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">「基準色」</th><td>取得した基準色です（<a href="#reference">基準色</a>）。</td></tr>
+<tr><th scope="row">「許容値 N%」のスライダー</th><td>ツール設定の「<a href="#tolerance">許容値 (%)</a>」と同じ値です。</td></tr>
+<tr><th scope="row">スポイトのボタン</th><td>「<a href="#pick">基準色を取得</a>」です。</td></tr>
+<tr><th scope="row">「選択を確定」</th><td>ツール設定の「<a href="#confirm">選択を確定</a>」と同じです。クリックするときのキーで重ね方が決まります。</td></tr>
+<tr><th scope="row">「キャンセル」</th><td>ツール設定の「<a href="#cancel">キャンセル</a>」と同じです。</td></tr>
+</tbody>
+</table></div>
+<h2 id="rules">仕様</h2>
+<p>基準色は、すべてのレイヤーを重ねた結果の色から取得されます。選択される範囲も、重ねた結果の色で判定されます。<br>基準色と離れた場所にある部分も、色が近ければ選択範囲に入ります。</p>
+<ul>
+<li>3Dビューでは、モデルの上をクリックしたときだけ基準色が取得されます。</li>
+<li><span class="keys"><kbd>Ctrl</kbd></span> を押しながらのクリックは、その位置の色を取得する操作（<a href="tool-eyedropper.html">スポイト</a>）になり、基準色は取得されません。2Dビューでは、<span class="keys"><kbd>Alt</kbd></span> を押しながらのクリックも同じ扱いです。</li>
+<li>キーは、<a href="shortcuts.html">ショートカット</a>の設定で「色域選択ツール」に割り当てられます。</li>
+</ul>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="selection.html">選択範囲</a>：確定した選択範囲の解除、反転、拡張、移動、塗りつぶしを行います。</li>
+<li><a href="tool-select-rect.html">矩形選択</a>：長方形で囲んで選択します。</li>
+<li><a href="tool-select-pen.html">選択ペン</a>：色域選択で入らなかった部分を、なぞって足し引きできます。</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#use">使い方</a></li>
+<li class="l2"><a href="#props">ツール設定</a></li>
+<li class="l3"><a href="#reference">基準色</a></li>
+<li class="l3"><a href="#pick">基準色を取得</a></li>
+<li class="l3"><a href="#tolerance">許容値 (%)</a></li>
+<li class="l3"><a href="#confirm">選択を確定</a></li>
+<li class="l3"><a href="#cancel">キャンセル</a></li>
+<li class="l2"><a href="#color-range-panel">「色域選択」小窓</a></li>
+<li class="l2"><a href="#rules">仕様</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

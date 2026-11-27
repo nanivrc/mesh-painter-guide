@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>歪み変形 | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-2">ツール</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg>歪み変形</h1>
+<dl class="facts">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-1">ツール</a> ＞ 描く</dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#use">使い方</a></li>
+<li class="l2"><a href="#props">ツールプロパティ</a></li>
+<li class="l3"><a href="#mode">変形方式</a></li>
+<li class="l3"><a href="#hardness">硬さ</a></li>
+<li class="l3"><a href="#smoothness">なめらかさ</a></li>
+<li class="l3"><a href="#size">サイズ (px)</a></li>
+<li class="l3"><a href="#strength">変形強度 (%)</a></li>
+<li class="l3"><a href="#size-presets">サイズ一覧</a></li>
+<li class="l2"><a href="#rules">仕様</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">使う前</div><img src="img/res_warp_before.png?v=bff7f4aa" alt="使う前" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">使った後</div><img src="img/res_warp_after.png?v=931ec8bd" alt="使った後" width="382" height="212" loading="lazy"></div></div>
+<figcaption>「押し出し」で、上の線を下へなぞった結果</figcaption></figure>
+<h2 id="use">使い方</h2>
+<ol class="steps">
+<li>
+<div class="step-main">ツール欄 ＞ 描く ＞ 歪み変形のボタンをクリックする。</div></li>
+<li>
+<div class="step-main">「ツールプロパティ」の変形方式のボタンで、使用する方式を選択する。</div></li>
+<li>
+<div class="step-main">「サイズ (px)」で変形する範囲の直径を、「変形強度 (%)」で動かす量を指定する。</div></li>
+<li>
+<div class="step-main">3Dビューのモデルの上、または2Dビューのテクスチャの上をドラッグする。</div>
+<div class="step-sub">レイヤーパネルで選択しているレイヤーの、なぞった部分の内容が動きます。</div></li>
+</ol>
+<h2 id="props">ツールプロパティ</h2>
+<figure class="shot"><img src="img/tool_warp.png?v=84c9050d" alt="歪み変形を選択したときのツール欄" width="321" height="739" loading="lazy">
+<figcaption>歪み変形を選択したときのツール欄</figcaption></figure>
+<section class="item">
+<h3 id="mode">変形方式</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>押し出し / 縮める / 膨らませる / 回転</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツールプロパティ</a></dd></div>
+</dl>
+<p>なぞった部分の内容を動かす向きです。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>方式</th><th>なぞった結果</th></tr>
+</thead>
+<tbody>
+<tr id="mode-push"><th scope="row">押し出し</th><td>ドラッグした方向へ、内容が押されて動きます。</td></tr>
+<tr id="mode-pinch"><th scope="row">縮める</th><td>カーソルの中心へ向かって、周囲の内容が集まります。</td></tr>
+<tr id="mode-inflate"><th scope="row">膨らませる</th><td>カーソルの中心から外側へ、内容が広がります。</td></tr>
+<tr id="mode-rotate"><th scope="row">回転</th><td>カーソルの中心の周りに、内容が回ります。</td></tr>
+</tbody>
+</table></div>
+<div class="gallery">
+<figure><img src="img/warp_grid.png?v=c82e3823" alt="変形の前" width="297" height="297" loading="lazy">
+<figcaption>変形の前</figcaption></figure>
+<figure><img src="img/warp_pinch.png?v=c69d8bed" alt="縮める" width="297" height="297" loading="lazy">
+<figcaption>縮める</figcaption></figure>
+<figure><img src="img/warp_bulge.png?v=8f4d818c" alt="膨らませる" width="297" height="297" loading="lazy">
+<figcaption>膨らませる</figcaption></figure>
+<figure><img src="img/warp_rotate.png?v=c8c52851" alt="回転" width="297" height="297" loading="lazy">
+<figcaption>回転</figcaption></figure></div>
+<p class="gallery-cap">格子の中央を、それぞれの方式で変形したとき（変形強度 30%）。押し出しは、このページの初めの画像</p>
+</section>
+<section class="item">
+<h3 id="hardness">硬さ</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜1</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツールプロパティ</a></dd></div>
+</dl>
+<p>変形する範囲のうち、中心から外周へ向かって、変形の量を最大に保つ範囲の割合です。</p>
+<div class="gallery">
+<figure><img src="img/tool-warp_hard0.png?v=35af9807" alt="硬さ 0" width="297" height="297" loading="lazy">
+<figcaption>硬さ 0</figcaption></figure>
+<figure><img src="img/tool-warp_hard05.png?v=cf1e5e69" alt="硬さ 0.5" width="297" height="297" loading="lazy">
+<figcaption>硬さ 0.5</figcaption></figure>
+<figure><img src="img/tool-warp_hard1.png?v=b49bc014" alt="硬さ 1" width="297" height="297" loading="lazy">
+<figcaption>硬さ 1</figcaption></figure></div>
+<p class="gallery-cap">細かい格子の中央を、「膨らませる」で1回押したとき（サイズ 400、変形強度 60、なめらかさ 0.5）。1 では、変形した円の縁で線が途切れる</p>
+<ul>
+<li>1 に近いほど、外周の近くまで同じ量で動きます。変形した部分と、変形していない部分の境が明瞭になります。</li>
+<li>0 に近いほど、中心から外周へ向かって動く量が徐々に減ります。周囲となだらかにつながります。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="smoothness">なめらかさ</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜1</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツールプロパティ</a></dd></div>
+</dl>
+<p>中心から外周へ向かって動く量が減る部分の、減り方です。<br>値が大きいほど、外周の近くでは動く量が小さくなり、中心の近くでは動く量が大きくなります。<br>値が 0 のときは、「硬さ」で決まる減り方になります。</p>
+<div class="gallery">
+<figure><img src="img/tool-warp_smooth0.png?v=3244f4f5" alt="なめらかさ 0" width="297" height="297" loading="lazy">
+<figcaption>なめらかさ 0</figcaption></figure>
+<figure><img src="img/tool-warp_smooth05.png?v=1fb589c3" alt="なめらかさ 0.5" width="297" height="297" loading="lazy">
+<figcaption>なめらかさ 0.5</figcaption></figure>
+<figure><img src="img/tool-warp_smooth1.png?v=76ec0c9a" alt="なめらかさ 1" width="297" height="297" loading="lazy">
+<figcaption>なめらかさ 1</figcaption></figure></div>
+<p class="gallery-cap">格子の中央を、「押し出し」で上から下へ短くなぞったとき（サイズ 500、硬さ 0.5、変形強度 100）。1 では、中心の近くが同じ量で動き、外周の近くで急に減る</p>
+</section>
+<section class="item">
+<h3 id="size">サイズ (px)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>1〜4096</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツールプロパティ</a></dd></div>
+</dl>
+<p>変形する範囲の直径です。<br>「縮める」「膨らませる」「回転」では、サイズが大きいほど、動く量も大きくなります。<br>キーとドラッグでの変更は、ブラシの「<a href="tool-brush.html#size">サイズ (px)</a>」と同じ操作です。</p>
+<div class="gallery">
+<figure><img src="img/tool-warp_size_60.png?v=930b7cc5" alt="サイズ 60" width="297" height="297" loading="lazy">
+<figcaption>サイズ 60</figcaption></figure>
+<figure><img src="img/tool-warp_size_300.png?v=644430d7" alt="サイズ 300" width="297" height="297" loading="lazy">
+<figcaption>サイズ 300</figcaption></figure></div>
+<p class="gallery-cap">格子の中央を、変形方式「押し出し」で、同じ線を左から右へなぞったとき</p>
+</section>
+<section class="item">
+<h3 id="strength">変形強度 (%)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜100</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツールプロパティ</a></dd></div>
+</dl>
+<p>内容を動かす量です。</p>
+<div class="gallery">
+<figure><img src="img/tool-warp_grid.png?v=c82e3823" alt="変形の前" width="297" height="297" loading="lazy">
+<figcaption>変形の前</figcaption></figure>
+<figure><img src="img/tool-warp_str30.png?v=b0f30303" alt="変形強度 30" width="297" height="297" loading="lazy">
+<figcaption>変形強度 30</figcaption></figure>
+<figure><img src="img/tool-warp_str60.png?v=931456e8" alt="変形強度 60" width="297" height="297" loading="lazy">
+<figcaption>変形強度 60</figcaption></figure>
+<figure><img src="img/tool-warp_str100.png?v=82f5cc99" alt="変形強度 100" width="297" height="297" loading="lazy">
+<figcaption>変形強度 100</figcaption></figure></div>
+<p class="gallery-cap">押し出しで、格子の中央を上から下へなぞったとき（サイズ 300、硬さ 0.5、なめらかさ 0.5）。値が大きいほど、線が大きく動く</p>
+</section>
+<section class="item">
+<h3 id="size-presets">サイズ一覧</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツール設定</a></dd></div>
+</dl>
+<p>クリックすると、歪み変形の「サイズ (px)」がボタンの数値になります。<br>ブラシの「<a href="tool-brush.html#size-presets">サイズの一覧</a>」と同じボタンです。</p>
+</section>
+<h2 id="rules">仕様</h2>
+<ul>
+<li><a href="tool-common.html#global-input">全体入力設定</a>は、歪み変形には適用されません。</li>
+<li>3Dビューでの、メッシュが重なっている場所の扱い、「UVをまたぐ」と「複数メッシュをまたぐ」の扱い、定規がオンの間の扱いは、<a href="tool-brush.html#in-3d">ブラシの3Dビューでの動作</a>と同じです。</li>
+</ul>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="tool-blur.html">ぼかし / 指先</a>：指先は、形を動かす代わりに、色を引きずって混ぜます。</li>
+<li><a href="selection.html">選択範囲</a>：囲んだ部分の全体を動かすときは、選択範囲の移動を使用します。</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#use">使い方</a></li>
+<li class="l2"><a href="#props">ツールプロパティ</a></li>
+<li class="l3"><a href="#mode">変形方式</a></li>
+<li class="l3"><a href="#hardness">硬さ</a></li>
+<li class="l3"><a href="#smoothness">なめらかさ</a></li>
+<li class="l3"><a href="#size">サイズ (px)</a></li>
+<li class="l3"><a href="#strength">変形強度 (%)</a></li>
+<li class="l3"><a href="#size-presets">サイズ一覧</a></li>
+<li class="l2"><a href="#rules">仕様</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

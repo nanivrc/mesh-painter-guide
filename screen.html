@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>画面から探す | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-find">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html" aria-current="page"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame">
+<main id="main">
+<h1>画面から探す</h1>
+<p>画像の欄か、下の欄の名前を選択して、その欄にあるボタンと設定の一覧から、説明のページへ移ります。</p>
+<div class="map" id="screen-map">
+<div class="map-img">
+<img src="img/screen_map.png?v=21e7429c" alt="Mesh Painter のウィンドウの全体。左の列にツール、サブツール、ツールプロパティ、ツール設定、カラー、試し描き、中央に3Dビューと2Dビュー、右の列にレイヤー、バリュー、参照画像、スウォッチが並ぶ。" width="1600" height="1140">
+<button type="button" class="spot" data-pop="pop-1" style="left:3.2%;top:2.3%;width:20.2%;height:15.8%" aria-label="1 ツール"><i>1</i></button>
+<button type="button" class="spot" data-pop="pop-2" style="left:3.2%;top:18.7%;width:20.2%;height:15.4%" aria-label="2 サブツール"><i>2</i></button>
+<button type="button" class="spot" data-pop="pop-3" style="left:3.2%;top:35.7%;width:20.2%;height:19.3%" aria-label="3 ツールプロパティ、ツール設定"><i>3</i></button>
+<button type="button" class="spot" data-pop="pop-4" style="left:3.2%;top:56.4%;width:20.2%;height:25.5%" aria-label="4 カラー"><i>4</i></button>
+<button type="button" class="spot" data-pop="pop-5" style="left:3.2%;top:82.8%;width:20.2%;height:16.4%" aria-label="5 試し描き"><i>5</i></button>
+<button type="button" class="spot" data-pop="pop-6" style="left:24.6%;top:1.8%;width:56.3%;height:5.8%" aria-label="6 ヘッダー"><i>6</i></button>
+<button type="button" class="spot" data-pop="pop-7" style="left:24.6%;top:7.7%;width:28.1%;height:92.3%" aria-label="7 3Dビュー"><i style="top:32px">7</i></button>
+<button type="button" class="spot" data-pop="pop-8" style="left:52.9%;top:7.7%;width:27.9%;height:92.3%" aria-label="8 2Dビュー"><i style="top:32px">8</i></button>
+<button type="button" class="spot" data-pop="pop-9" style="left:81.4%;top:2.3%;width:18.3%;height:34.9%" aria-label="9 レイヤー"><i>9</i></button>
+<button type="button" class="spot" data-pop="pop-10" style="left:81.4%;top:38%;width:18.3%;height:10.9%" aria-label="10 バリュー"><i>10</i></button>
+<button type="button" class="spot" data-pop="pop-11" style="left:81.4%;top:50.5%;width:18.3%;height:22.6%" aria-label="11 参照画像"><i>11</i></button>
+<button type="button" class="spot" data-pop="pop-12" style="left:81.4%;top:74.3%;width:18.3%;height:16.4%" aria-label="12 スウォッチ"><i>12</i></button>
+<button type="button" class="spot" data-pop="pop-13" style="left:87.5%;top:0%;width:12.5%;height:1.7%" aria-label="13 ツールバー"><i style="top:24px">13</i></button>
+</div>
+<div class="pop" id="pop-1" role="dialog" aria-label="1 ツール" hidden>
+<p class="pop-name">ツール</p>
+<p class="pop-desc">使用するツールを切り替えるボタンです。</p>
+<dl class="pop-rows">
+<dt>描く</dt>
+<dd><a href="tool-brush.html" target="_blank" rel="noopener">ブラシ</a><a href="tool-eraser.html" target="_blank" rel="noopener">消しゴム</a><a href="tool-blur.html" target="_blank" rel="noopener">ぼかし / 指先</a><a href="tool-eyedropper.html" target="_blank" rel="noopener">スポイト</a><a href="tool-warp.html" target="_blank" rel="noopener">歪み変形</a><a href="tool-curve.html" target="_blank" rel="noopener">曲線パス</a></dd>
+<dt>面を作る</dt>
+<dd><a href="tool-gradient.html" target="_blank" rel="noopener">グラデーション</a><a href="tool-fill-island.html" target="_blank" rel="noopener">塗りつぶし (UV島)</a><a href="tool-bucket.html" target="_blank" rel="noopener">バケツ塗り (色の境界)</a></dd>
+<dt>置く</dt>
+<dd><a href="tool-decal.html" target="_blank" rel="noopener">デカール</a><a href="tool-text.html" target="_blank" rel="noopener">テキスト配置</a><a href="tool-pattern.html" target="_blank" rel="noopener">パターン</a></dd>
+<dt>囲む</dt>
+<dd><a href="tool-select-rect.html" target="_blank" rel="noopener">矩形選択</a><a href="tool-select-lasso.html" target="_blank" rel="noopener">なげなわ選択</a><a href="tool-select-color.html" target="_blank" rel="noopener">色域選択</a><a href="tool-select-pen.html" target="_blank" rel="noopener">選択ペン</a></dd>
+<dt>ほか</dt>
+<dd><a href="tool-common.html#tool-buttons" target="_blank" rel="noopener">ツールボタン</a><a href="selection.html" target="_blank" rel="noopener">選択範囲</a></dd>
+</dl></div>
+<div class="pop" id="pop-2" role="dialog" aria-label="2 サブツール" hidden>
+<p class="pop-name">サブツール</p>
+<p class="pop-desc">ブラシ、消しゴム、ぼかし / 指先で使用するサブツールの一覧です。</p>
+<dl class="pop-rows">
+<dt><a href="brush-list.html" target="_blank" rel="noopener">ブラシ一覧</a></dt>
+<dd><a href="brush-list.html#gallery-select" target="_blank" rel="noopener">選択</a><a href="brush-list.html#category-filter" target="_blank" rel="noopener">カテゴリ絞り込み</a><a href="brush-list.html#gallery-reorder" target="_blank" rel="noopener">並べ替え</a><a href="brush-list.html#add" target="_blank" rel="noopener">ブラシを追加</a><a href="brush-list.html#delete" target="_blank" rel="noopener">ブラシを削除</a><a href="brush-list.html#edit-button" target="_blank" rel="noopener">ブラシを編集</a><a href="brush-list.html#gallery-double-click" target="_blank" rel="noopener">ダブルクリック</a><a href="brush-list.html#menu-duplicate" target="_blank" rel="noopener">複製</a><a href="brush-list.html#menu-revert" target="_blank" rel="noopener">変更前に戻す</a><a href="brush-list.html#menu-restore-default" target="_blank" rel="noopener">既定に戻す</a><a href="brush-list.html#menu-category" target="_blank" rel="noopener">カテゴリ</a><a href="brush-list.html#pack-format" target="_blank" rel="noopener">ブラシパック</a><a href="brush-list.html#menu-share-current" target="_blank" rel="noopener">このブラシを書き出し</a><a href="brush-list.html#menu-share-list" target="_blank" rel="noopener">ブラシ一覧を書き出し</a><a href="brush-list.html#share-export-window" target="_blank" rel="noopener">ブラシを選んで書き出し</a><a href="brush-list.html#menu-import" target="_blank" rel="noopener">読み込み</a><a href="brush-list.html#share-import-window" target="_blank" rel="noopener">ブラシを選んで読み込み</a><a href="brush-list.html#import-confirm" target="_blank" rel="noopener">読み込み時の確認</a></dd>
+<dt>ブラシ設定</dt>
+<dd><a href="bs-window.html" target="_blank" rel="noopener">ブラシ設定ウィンドウ</a><a href="bs-items.html" target="_blank" rel="noopener">ブラシ設定項目一覧</a></dd>
+</dl></div>
+<div class="pop" id="pop-3" role="dialog" aria-label="3 ツールプロパティ、ツール設定" hidden>
+<p class="pop-name">ツールプロパティ、ツール設定</p>
+<p class="pop-desc">選択中のツールの、サイズ、不透明度と、ツールごとの設定です。</p>
+<dl class="pop-rows">
+<dt><a href="tool-common.html" target="_blank" rel="noopener">ツールの共通操作</a></dt>
+<dd><a href="tool-common.html#tool-properties" target="_blank" rel="noopener">ツールプロパティ</a><a href="tool-common.html#tool-settings" target="_blank" rel="noopener">ツール設定</a><a href="tool-common.html#resize" target="_blank" rel="noopener">高さの変更</a><a href="tool-common.html#stabilization" target="_blank" rel="noopener">手ブレ補正 (px)</a><a href="tool-common.html#pressure-min" target="_blank" rel="noopener">最小筆圧</a><a href="tool-common.html#pressure-max" target="_blank" rel="noopener">最大筆圧</a><a href="tool-common.html#pressure-targets" target="_blank" rel="noopener">筆圧の影響先</a><a href="tool-common.html#pressure-curve" target="_blank" rel="noopener">筆圧カーブ</a><a href="tool-common.html#snap" target="_blank" rel="noopener">スナップ</a></dd>
+<dt>ツールごとの設定</dt>
+<dd><a href="tool-brush.html#props" target="_blank" rel="noopener">ブラシ</a><a href="tool-eraser.html#props" target="_blank" rel="noopener">消しゴム</a><a href="tool-blur.html#props" target="_blank" rel="noopener">ぼかし / 指先</a><a href="tool-eyedropper.html#props" target="_blank" rel="noopener">スポイト</a><a href="tool-warp.html#props" target="_blank" rel="noopener">歪み変形</a><a href="tool-curve.html#props" target="_blank" rel="noopener">曲線パス</a><a href="tool-gradient.html#props" target="_blank" rel="noopener">グラデーション</a><a href="tool-fill-island.html#props" target="_blank" rel="noopener">塗りつぶし (UV島)</a><a href="tool-bucket.html#props" target="_blank" rel="noopener">バケツ塗り (色の境界)</a><a href="tool-decal.html#props" target="_blank" rel="noopener">デカール</a><a href="tool-text.html#props" target="_blank" rel="noopener">テキスト配置</a><a href="tool-pattern.html#props" target="_blank" rel="noopener">パターン</a><a href="tool-select-rect.html#props" target="_blank" rel="noopener">矩形選択</a><a href="tool-select-lasso.html#props" target="_blank" rel="noopener">なげなわ選択</a><a href="tool-select-color.html#props" target="_blank" rel="noopener">色域選択</a><a href="tool-select-pen.html#props" target="_blank" rel="noopener">選択ペン</a></dd>
+</dl></div>
+<div class="pop" id="pop-4" role="dialog" aria-label="4 カラー" hidden>
+<p class="pop-name">カラー</p>
+<p class="pop-desc">描画色と 2ndカラーを選択します。</p>
+<dl class="pop-rows">
+<dt><a href="color.html" target="_blank" rel="noopener">カラー</a></dt>
+<dd><a href="color.html#color-panel" target="_blank" rel="noopener">カラー</a><a href="color.html#primary-color" target="_blank" rel="noopener">描画色</a><a href="color.html#secondary-color" target="_blank" rel="noopener">2ndカラー</a><a href="color.html#transparent-color" target="_blank" rel="noopener">透明色</a><a href="color.html#swap-colors" target="_blank" rel="noopener">カラー入れ替え</a><a href="color.html#reset-colors" target="_blank" rel="noopener">白黒に戻す</a><a href="color.html#color-circle" target="_blank" rel="noopener">カラーサークル</a><a href="color.html#color-bar" target="_blank" rel="noopener">カラーバー</a><a href="color.html#color-bridge" target="_blank" rel="noopener">グラデ</a></dd>
+</dl></div>
+<div class="pop" id="pop-5" role="dialog" aria-label="5 試し描き" hidden>
+<p class="pop-name">試し描き</p>
+<p class="pop-desc">レイヤーへ描画せずに、ブラシの線を確認します。</p>
+<dl class="pop-rows">
+<dt><a href="assist.html" target="_blank" rel="noopener">補助パネル</a></dt>
+<dd><a href="assist.html#scratch" target="_blank" rel="noopener">試し描き</a></dd>
+</dl></div>
+<div class="pop" id="pop-6" role="dialog" aria-label="6 ヘッダー" hidden>
+<p class="pop-name">ヘッダー</p>
+<p class="pop-desc">ビューの切り替え、テクスチャのタブ、ビューに働くボタンです。</p>
+<dl class="pop-rows">
+<dt>ビューの切り替え</dt>
+<dd><a href="view.html#view-mode-3d" target="_blank" rel="noopener">3D</a><a href="view.html#view-mode-2d" target="_blank" rel="noopener">2D</a><a href="view.html#view-mode-side" target="_blank" rel="noopener">並べて表示</a></dd>
+<dt>テクスチャのタブ</dt>
+<dd><a href="target.html#stack-tab" target="_blank" rel="noopener">テクスチャ切替</a><a href="target.html#add-texture" target="_blank" rel="noopener">テクスチャを追加</a><a href="target.html#tab-lock" target="_blank" rel="noopener">ロック</a><a href="target.html#tab-close" target="_blank" rel="noopener">タブを閉じる</a></dd>
+<dt>ボタン</dt>
+<dd><a href="view.html#mirror" target="_blank" rel="noopener">ミラー</a><a href="view.html#before-after" target="_blank" rel="noopener">前/後比較</a><a href="view.html#light" target="_blank" rel="noopener">ライト</a><a href="view.html#model-reflect" target="_blank" rel="noopener">モデル反映</a><a href="view.html#uv-wire-3d" target="_blank" rel="noopener">UVワイヤ 3D</a><a href="view.html#uv-wire-2d" target="_blank" rel="noopener">UVワイヤ 2D</a><a href="view.html#hide-geometry" target="_blank" rel="noopener">なぞって隠す</a><a href="view.html#view-display" target="_blank" rel="noopener">メッシュ・テクスチャの表示</a><a href="view.html#other-scene-meshes" target="_blank" rel="noopener">他のメッシュを表示</a><a href="view.html#other-edited-textures" target="_blank" rel="noopener">他のテクスチャを表示</a><a href="view.html#show-all-hidden" target="_blank" rel="noopener">すべて表示</a><a href="view.html#stroke-options" target="_blank" rel="noopener">UVまたぎ</a><a href="view.html#paint-across-meshes" target="_blank" rel="noopener">複数メッシュをまたぐ</a><a href="view.html#paint-across-uv" target="_blank" rel="noopener">UVをまたぐ</a></dd>
+<dt>表示するボタンの選択</dt>
+<dd><a href="panels.html#header-visibility" target="_blank" rel="noopener">ヘッダーの表示</a></dd>
+</dl></div>
+<div class="pop" id="pop-7" role="dialog" aria-label="7 3Dビュー" hidden>
+<p class="pop-name">3Dビュー</p>
+<p class="pop-desc">モデルの上をドラッグして描画します。</p>
+<dl class="pop-rows">
+<dt><a href="view.html#view3d" target="_blank" rel="noopener">3Dビュー</a></dt>
+<dd><a href="view.html#navigate-3d" target="_blank" rel="noopener">視点</a><a href="view.html#pan" target="_blank" rel="noopener">一時パン</a><a href="view.html#reset-3d" target="_blank" rel="noopener">3Dビューリセット</a><a href="view.html#preset-front" target="_blank" rel="noopener">正面 / 背面 / 左 / 右</a><a href="view.html#focus-cursor" target="_blank" rel="noopener">3D カーソル位置へフォーカス</a><a href="view.html#reset-view" target="_blank" rel="noopener">ビュー表示をリセット</a></dd>
+</dl></div>
+<div class="pop" id="pop-8" role="dialog" aria-label="8 2Dビュー" hidden>
+<p class="pop-name">2Dビュー</p>
+<p class="pop-desc">テクスチャの上をドラッグして描画します。</p>
+<dl class="pop-rows">
+<dt><a href="view.html#view2d" target="_blank" rel="noopener">2Dビュー</a></dt>
+<dd><a href="view.html#zoom-2d" target="_blank" rel="noopener">拡大と縮小</a><a href="view.html#pan" target="_blank" rel="noopener">一時パン</a><a href="view.html#reset-2d" target="_blank" rel="noopener">2Dビューリセット</a><a href="view.html#rotate-left" target="_blank" rel="noopener">左回転 / 右回転</a><a href="view.html#reset-display" target="_blank" rel="noopener">表示リセット</a><a href="view.html#flip-h" target="_blank" rel="noopener">左右反転 / 上下反転</a><a href="view.html#reset-view" target="_blank" rel="noopener">ビュー表示をリセット</a></dd>
+<dt><a href="assist.html#ruler" target="_blank" rel="noopener">定規</a></dt>
+<dd><a href="assist.html#ruler-symmetry" target="_blank" rel="noopener">対称</a><a href="assist.html#ruler-straight" target="_blank" rel="noopener">直線</a><a href="assist.html#ruler-concentric" target="_blank" rel="noopener">同心円</a><a href="assist.html#ruler-enabled" target="_blank" rel="noopener">対称定規 (2D) / 直線定規 (2D) / 同心円定規 (2D)</a><a href="assist.html#place-ruler" target="_blank" rel="noopener">定規を配置</a></dd>
+</dl></div>
+<div class="pop" id="pop-9" role="dialog" aria-label="9 レイヤー" hidden>
+<p class="pop-name">レイヤー</p>
+<p class="pop-desc">レイヤーの一覧と、選択中のレイヤーの設定です。</p>
+<dl class="pop-rows">
+<dt><a href="layers.html" target="_blank" rel="noopener">レイヤー</a></dt>
+<dd><a href="layers.html#panel-list" target="_blank" rel="noopener">行</a><a href="layers.html#select" target="_blank" rel="noopener">選択</a><a href="layers.html#list-height" target="_blank" rel="noopener">高さ</a><a href="layers.html#add" target="_blank" rel="noopener">レイヤー追加</a><a href="layers.html#image-add" target="_blank" rel="noopener">画像レイヤーを追加</a><a href="layers.html#image-replace" target="_blank" rel="noopener">画像でレイヤー内容を置換</a><a href="layers.html#duplicate" target="_blank" rel="noopener">複製</a><a href="layers.html#flip-copy-horizontal" target="_blank" rel="noopener">レイヤー全体を反転コピー (左右)</a><a href="layers.html#flip-copy-vertical" target="_blank" rel="noopener">レイヤー全体を反転コピー (上下)</a><a href="layers.html#fill" target="_blank" rel="noopener">レイヤー全体を描画色で塗りつぶし</a><a href="layers.html#delete" target="_blank" rel="noopener">レイヤー削除</a><a href="layers.html#rename" target="_blank" rel="noopener">名前を変更</a><a href="layers.html#list-drag" target="_blank" rel="noopener">ドラッグ</a><a href="layers.html#move-up" target="_blank" rel="noopener">上へ移動</a><a href="layers.html#move-down" target="_blank" rel="noopener">下へ移動</a><a href="layers.html#merge-down" target="_blank" rel="noopener">下のレイヤーと結合</a><a href="layers.html#merge-selected" target="_blank" rel="noopener">選択したレイヤーを結合</a></dd>
+<dt><a href="layer-folders.html" target="_blank" rel="noopener">フォルダー</a></dt>
+<dd><a href="layer-folders.html#folder-create" target="_blank" rel="noopener">フォルダー作成</a><a href="layer-folders.html#group-into-folder" target="_blank" rel="noopener">フォルダーにまとめる</a><a href="layer-folders.html#folder-expand" target="_blank" rel="noopener">フォルダーを展開</a><a href="layer-folders.html#folder-settings" target="_blank" rel="noopener">設定欄</a><a href="layer-folders.html#folder-opacity" target="_blank" rel="noopener">不透明度（フォルダー）</a><a href="layer-folders.html#folder-blend-mode" target="_blank" rel="noopener">合成モード（フォルダー）</a><a href="layer-folders.html#folder-ungroup" target="_blank" rel="noopener">フォルダーを解除</a><a href="layer-folders.html#folder-merge" target="_blank" rel="noopener">フォルダーを結合</a></dd>
+<dt><a href="layer-appearance.html" target="_blank" rel="noopener">表示と重ね方</a></dt>
+<dd><a href="layer-appearance.html#visibility" target="_blank" rel="noopener">表示</a><a href="layer-appearance.html#opacity" target="_blank" rel="noopener">不透明度</a><a href="layer-appearance.html#blend-mode" target="_blank" rel="noopener">合成モード</a><a href="layer-appearance.html#clipping" target="_blank" rel="noopener">クリッピング</a><a href="layer-appearance.html#reference-only" target="_blank" rel="noopener">参照のみ</a></dd>
+<dt><a href="layer-locks.html" target="_blank" rel="noopener">ロック</a></dt>
+<dd><a href="layer-locks.html#alpha-lock" target="_blank" rel="noopener">透明度ロック</a><a href="layer-locks.html#edit-lock" target="_blank" rel="noopener">編集ロック</a></dd>
+<dt><a href="layer-mask.html" target="_blank" rel="noopener">レイヤーマスク</a></dt>
+<dd><a href="layer-mask.html#mask-add" target="_blank" rel="noopener">マスクを追加</a><a href="layer-mask.html#edit-target" target="_blank" rel="noopener">編集対象</a><a href="layer-mask.html#mask-enable" target="_blank" rel="noopener">マスク</a><a href="layer-mask.html#mask-delete" target="_blank" rel="noopener">マスクを削除</a></dd>
+<dt><a href="layer-text.html" target="_blank" rel="noopener">テキストレイヤー</a></dt>
+<dd><a href="layer-text.html#text-string" target="_blank" rel="noopener">文字列</a><a href="layer-text.html#text-font" target="_blank" rel="noopener">フォント</a><a href="layer-text.html#text-size" target="_blank" rel="noopener">サイズ (px)</a><a href="layer-text.html#text-color" target="_blank" rel="noopener">文字色</a><a href="layer-text.html#text-outline" target="_blank" rel="noopener">縁取り</a><a href="layer-text.html#text-outline-color" target="_blank" rel="noopener">縁取り色</a><a href="layer-text.html#text-outline-width" target="_blank" rel="noopener">縁取り幅 (px)</a><a href="layer-text.html#text-x" target="_blank" rel="noopener">位置X</a><a href="layer-text.html#text-y" target="_blank" rel="noopener">位置Y</a><a href="layer-text.html#text-rotation" target="_blank" rel="noopener">回転 (度)</a></dd>
+<dt>レイヤー効果</dt>
+<dd><a href="layer-effects.html" target="_blank" rel="noopener">レイヤー効果</a><a href="le-edge.html" target="_blank" rel="noopener">縁取り・縁ぼかし</a><a href="le-color.html" target="_blank" rel="noopener">色調補正</a><a href="le-blur.html" target="_blank" rel="noopener">一括ぼかし</a><a href="le-filter.html" target="_blank" rel="noopener">フィルターレイヤー</a><a href="le-gradient-map.html" target="_blank" rel="noopener">グラデーションマップ</a></dd>
+</dl></div>
+<div class="pop" id="pop-10" role="dialog" aria-label="10 バリュー" hidden>
+<p class="pop-name">バリュー</p>
+<p class="pop-desc">3Dビューと2Dビューを、明るさだけの濃淡で表示する設定です。</p>
+<dl class="pop-rows">
+<dt><a href="assist.html#value" target="_blank" rel="noopener">バリュー</a></dt>
+<dd><a href="assist.html#value-view" target="_blank" rel="noopener">バリュー表示</a><a href="assist.html#value-pin" target="_blank" rel="noopener">ピン配置</a><a href="assist.html#value-circle" target="_blank" rel="noopener">バリューサークル</a></dd>
+</dl></div>
+<div class="pop" id="pop-11" role="dialog" aria-label="11 参照画像" hidden>
+<p class="pop-name">参照画像</p>
+<p class="pop-desc">手本にする画像を読み込んで、パネルの中に表示します。</p>
+<dl class="pop-rows">
+<dt><a href="assist.html#reference" target="_blank" rel="noopener">参照画像</a></dt>
+<dd><a href="import.html#reference-add" target="_blank" rel="noopener">画像を追加</a><a href="assist.html#reference-clear" target="_blank" rel="noopener">解除</a><a href="assist.html#reference-eyedropper" target="_blank" rel="noopener">スポイト</a><a href="assist.html#reference-overlay" target="_blank" rel="noopener">半透明で重ねる</a></dd>
+</dl></div>
+<div class="pop" id="pop-12" role="dialog" aria-label="12 スウォッチ" hidden>
+<p class="pop-name">スウォッチ</p>
+<p class="pop-desc">登録した色と、使用した色の履歴です。</p>
+<dl class="pop-rows">
+<dt><a href="color.html#swatch-panel" target="_blank" rel="noopener">スウォッチ</a></dt>
+<dd><a href="color.html#swatches" target="_blank" rel="noopener">スウォッチ</a><a href="color.html#color-history" target="_blank" rel="noopener">履歴</a></dd>
+</dl></div>
+<div class="pop" id="pop-13" role="dialog" aria-label="13 ツールバー" hidden>
+<p class="pop-name">ツールバー</p>
+<p class="pop-desc">元に戻す、やり直す、保存、パネル管理、設定のボタンです。</p>
+<dl class="pop-rows">
+<dt><a href="history.html" target="_blank" rel="noopener">取り消しと履歴</a></dt>
+<dd><a href="history.html#undo" target="_blank" rel="noopener">元に戻す</a><a href="history.html#redo" target="_blank" rel="noopener">やり直す</a><a href="history.html#undo-history" target="_blank" rel="noopener">履歴</a></dd>
+<dt><a href="save.html" target="_blank" rel="noopener">保存と書き出し</a></dt>
+<dd><a href="save.html#save-menu" target="_blank" rel="noopener">保存 / 読み込み</a><a href="save.html#toolbar-unsaved" target="_blank" rel="noopener">●未保存</a></dd>
+<dt><a href="panels.html" target="_blank" rel="noopener">パネル配置</a></dt>
+<dd><a href="panels.html#panel-menu" target="_blank" rel="noopener">パネル管理</a></dd>
+<dt><a href="prefs.html" target="_blank" rel="noopener">環境設定</a></dt>
+<dd><a href="prefs.html#profile-copy" target="_blank" rel="noopener">プロファイルをコピー</a><a href="prefs.html#profile-paste" target="_blank" rel="noopener">プロファイルを貼り付け</a><a href="prefs.html#initialize-ui" target="_blank" rel="noopener">UIを初期化</a><a href="prefs.html#language" target="_blank" rel="noopener">言語</a><a href="prefs.html#first-language-choice" target="_blank" rel="noopener">初回の言語選択ウィンドウ</a><a href="prefs.html#ui-scale" target="_blank" rel="noopener">UIサイズ</a><a href="prefs.html#confirm-layer-delete" target="_blank" rel="noopener">レイヤー削除の確認</a><a href="prefs.html#confirm-pending-undo" target="_blank" rel="noopener">取り消し・やり直しの確認</a><a href="prefs.html#undo-memory" target="_blank" rel="noopener">取り消し履歴メモリ (MiB)</a><a href="prefs.html#gpu-limit" target="_blank" rel="noopener">GPUメモリ上限 (MiB)</a><a href="prefs.html#tool-descriptions" target="_blank" rel="noopener">ツール説明を表示</a><a href="prefs.html#pen-press-hold" target="_blank" rel="noopener">長押し右クリック無効</a><a href="prefs.html#transparency-checker" target="_blank" rel="noopener">透過部: チェッカー</a><a href="prefs.html#show-grid" target="_blank" rel="noopener">グリッド線を表示</a><a href="prefs.html#grid-spacing" target="_blank" rel="noopener">グリッド間隔 (px)</a><a href="prefs.html#maintenance-initialize-all" target="_blank" rel="noopener">すべての設定を初期化</a><a href="prefs.html#maintenance-restore-paint" target="_blank" rel="noopener">ペイントブラシをバックアップから復元</a><a href="prefs.html#maintenance-restore-eraser" target="_blank" rel="noopener">消しゴムをバックアップから復元</a><a href="prefs.html#maintenance-restore-blur" target="_blank" rel="noopener">ぼかしをバックアップから復元</a><a href="prefs.html#support-copy-info" target="_blank" rel="noopener">サポート用情報をコピー</a><a href="prefs.html#support-open-page" target="_blank" rel="noopener">サポートページを開く</a><a href="prefs.html#version-label" target="_blank" rel="noopener">版の表示</a><a href="prefs.html#error-copy-details" target="_blank" rel="noopener">詳細をコピー</a><a href="prefs.html#shortcut-assign" target="_blank" rel="noopener">割り当ての変更</a><a href="prefs.html#shortcut-search" target="_blank" rel="noopener">検索</a><a href="prefs.html#shortcut-unassign" target="_blank" rel="noopener">割り当ての解除</a><a href="prefs.html#shortcut-restore-default" target="_blank" rel="noopener">既定に戻す</a><a href="prefs.html#shortcut-keys" target="_blank" rel="noopener">割り当てられるキー</a><a href="prefs.html#shortcut-conflict" target="_blank" rel="noopener">重複</a></dd>
+</dl></div>
+</div>
+<ol class="map-list">
+<li><button type="button" class="map-pick" data-pop="pop-1"><i>1</i><span>ツール</span></button></li>
+<li><button type="button" class="map-pick" data-pop="pop-2"><i>2</i><span>サブツール</span></button></li>
+<li><button type="button" class="map-pick" data-pop="pop-3"><i>3</i><span>ツールプロパティ、ツール設定</span></button></li>
+<li><button type="button" class="map-pick" data-pop="pop-4"><i>4</i><span>カラー</span></button></li>
+<li><button type="button" class="map-pick" data-pop="pop-5"><i>5</i><span>試し描き</span></button></li>
+<li><button type="button" class="map-pick" data-pop="pop-6"><i>6</i><span>ヘッダー</span></button></li>
+<li><button type="button" class="map-pick" data-pop="pop-7"><i>7</i><span>3Dビュー</span></button></li>
+<li><button type="button" class="map-pick" data-pop="pop-8"><i>8</i><span>2Dビュー</span></button></li>
+<li><button type="button" class="map-pick" data-pop="pop-9"><i>9</i><span>レイヤー</span></button></li>
+<li><button type="button" class="map-pick" data-pop="pop-10"><i>10</i><span>バリュー</span></button></li>
+<li><button type="button" class="map-pick" data-pop="pop-11"><i>11</i><span>参照画像</span></button></li>
+<li><button type="button" class="map-pick" data-pop="pop-12"><i>12</i><span>スウォッチ</span></button></li>
+<li><button type="button" class="map-pick" data-pop="pop-13"><i>13</i><span>ツールバー</span></button></li>
+</ol>
+</main>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

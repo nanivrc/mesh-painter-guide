@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ブラシ一覧 | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-3">ブラシ</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg>ブラシ一覧</h1>
+<dl class="facts">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-2">サブツール</a></dd></div>
+<div>
+<dt>対象</dt>
+<dd>ブラシ、消しゴム、ぼかし / 指先、曲線パス</dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#list">操作</a></li>
+<li class="l3"><a href="#gallery-select">選択</a></li>
+<li class="l3"><a href="#category-filter">カテゴリ絞り込み</a></li>
+<li class="l3"><a href="#gallery-reorder">並べ替え</a></li>
+<li class="l3"><a href="#add">ブラシを追加</a></li>
+<li class="l3"><a href="#delete">ブラシを削除</a></li>
+<li class="l3"><a href="#edit-button">ブラシを編集</a></li>
+<li class="l3"><a href="#gallery-double-click">ダブルクリック</a></li>
+<li class="l2"><a href="#menu">右クリックメニュー</a></li>
+<li class="l3"><a href="#menu-duplicate">複製</a></li>
+<li class="l3"><a href="#menu-revert">変更前に戻す</a></li>
+<li class="l3"><a href="#menu-restore-default">既定に戻す</a></li>
+<li class="l3"><a href="#menu-category">カテゴリ</a></li>
+<li class="l2"><a href="#share">書き出しと読み込み</a></li>
+<li class="l3"><a href="#pack-format">ブラシパック</a></li>
+<li class="l3"><a href="#menu-share-current">このブラシを書き出し</a></li>
+<li class="l3"><a href="#menu-share-list">ブラシ一覧を書き出し</a></li>
+<li class="l3"><a href="#share-export-window">ブラシを選んで書き出し</a></li>
+<li class="l3"><a href="#menu-import">読み込み</a></li>
+<li class="l3"><a href="#share-import-window">ブラシを選んで読み込み</a></li>
+<li class="l3"><a href="#import-confirm">読み込み時の確認</a></li>
+<li class="l2"><a href="#defaults">最初から入っているブラシ</a></li>
+<li class="l3"><a href="#defaults-paint">ブラシ</a></li>
+<li class="l3"><a href="#defaults-eraser">消しゴム</a></li>
+<li class="l3"><a href="#defaults-blur">ぼかし / 指先</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<h2 id="list">操作</h2>
+<figure class="shot"><img src="img/tool_brush.png?v=24dd80aa" alt="ブラシを選択したときのツール欄" width="321" height="699" loading="lazy"></figure>
+<p>消しゴムは消しゴムの一覧、ぼかし / 指先はぼかしと指先の一覧から、ブラシを選択します。<br>曲線パスは、ブラシの一覧から選択します。</p>
+<section class="item">
+<h3 id="gallery-select">選択</h3>
+<p>一覧の行をクリックすると、その行のブラシが選択されます。<br>選択したブラシの設定が、ツールプロパティの「サイズ (px)」「不透明度 (%)」を含むツールの設定に入ります。</p>
+<div class="gallery">
+<figure><img src="img/brush-list_list_base.png?v=9a365a2f" alt="「ペン」を選択" width="321" height="287" loading="lazy">
+<figcaption>「ペン」を選択</figcaption></figure>
+<figure><img src="img/brush-list_select_after.png?v=e5c126a0" alt="「やわらかエア」を選択" width="321" height="287" loading="lazy">
+<figcaption>「やわらかエア」を選択</figcaption></figure></div>
+<p class="gallery-cap">行をクリックしたときの一覧</p>
+<p>曲線パスの使用中にブラシを選択しても、ツールは曲線パスのままです。</p>
+</section>
+<section class="item">
+<h3 id="category-filter">カテゴリ絞り込み</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>標準 / 質感 / ペン / 特殊</dd></div>
+<div>
+<dt>条件</dt>
+<dd>ツールがブラシのとき</dd></div>
+</dl>
+<p>分類のボタンをクリックして、一覧に出すブラシの分類を絞り込みます。</p>
+<div class="gallery">
+<figure><img src="img/brush-list_list_base.png?v=9a365a2f" alt="標準" width="321" height="287" loading="lazy">
+<figcaption>標準</figcaption></figure>
+<figure><img src="img/brush-list_category_texture.png?v=ec142271" alt="質感" width="321" height="287" loading="lazy">
+<figcaption>質感</figcaption></figure>
+<figure><img src="img/brush-list_category_pen.png?v=6c7b7c3d" alt="ペン" width="321" height="287" loading="lazy">
+<figcaption>ペン</figcaption></figure>
+<figure><img src="img/brush-list_category_special.png?v=c799fdf6" alt="特殊" width="321" height="287" loading="lazy">
+<figcaption>特殊</figcaption></figure></div>
+<p class="gallery-cap">分類のボタンをクリックしたときの一覧</p>
+<p>各ブラシの分類は、行の右クリックメニューの「<a href="#menu-category">カテゴリ</a>」、またはブラシ設定の「<a href="bs-basic.html#category">カテゴリ</a>」で変更します。</p>
+</section>
+<section class="item">
+<h3 id="gallery-reorder">並べ替え</h3>
+<p>行を上下へドラッグし、移動先の行の上でボタンを離すと、ドラッグした行がその位置へ移動します。</p>
+<div class="gallery">
+<figure><img src="img/brush-list_list_base.png?v=9a365a2f" alt="移動前" width="321" height="287" loading="lazy">
+<figcaption>移動前</figcaption></figure>
+<figure><img src="img/brush-list_reorder_after.png?v=59c9391b" alt="移動後" width="321" height="287" loading="lazy">
+<figcaption>移動後</figcaption></figure></div>
+<p class="gallery-cap">「ペン」の行を、ドラッグして移動した結果</p>
+</section>
+<section class="item">
+<h3 id="add">ブラシを追加</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-2">サブツール</a></dd></div>
+</dl>
+<p>クリックすると、現在のツールの設定を写した新しいブラシが、一覧の末尾に追加されます。<br>ツールプロパティで変更したサイズと不透明度も、新しいブラシに入ります。</p>
+<div class="gallery">
+<figure><img src="img/brush-list_add_before.png?v=59e96d25" alt="追加前" width="321" height="287" loading="lazy">
+<figcaption>追加前</figcaption></figure>
+<figure><img src="img/brush-list_add_after.png?v=8e617b0f" alt="追加後" width="321" height="287" loading="lazy">
+<figcaption>追加後</figcaption></figure></div>
+<p class="gallery-cap">「標準」の一覧の末尾。追加したブラシが選択されます</p>
+<ul>
+<li>名前は「新しいブラシ」（消しゴムでは「新しい消しゴム」、ぼかし / 指先では「新しいぼかし」）です。</li>
+<li>追加したブラシが選択されます。名前は、<a href="bs-window.html">ブラシ設定ウィンドウ</a>の「<a href="bs-basic.html#name">名前</a>」で変更します。</li>
+<li>ブラシの分類は「標準」です。</li>
+<li>ブラシ設定の「手ブレ補正をこのプリセットで上書き」「筆圧の影響先をこのプリセットで上書き」「筆圧範囲をこのプリセットで上書き」「筆圧カーブをこのプリセットで上書き」がオンになり、追加した時点のツールの値が入ります。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="delete">ブラシを削除</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-2">サブツール</a></dd></div>
+</dl>
+<p>クリックすると、選択中のブラシが一覧から削除されます。</p>
+<div class="gallery">
+<figure><img src="img/brush-list_add_after.png?v=8e617b0f" alt="削除前" width="321" height="287" loading="lazy">
+<figcaption>削除前</figcaption></figure>
+<figure><img src="img/brush-list_delete_dialog.png?v=83c8715f" alt="確認のウィンドウ" width="440" height="87" loading="lazy">
+<figcaption>確認のウィンドウ</figcaption></figure>
+<figure><img src="img/brush-list_delete_after.png?v=59e96d25" alt="削除後" width="321" height="287" loading="lazy">
+<figcaption>削除後</figcaption></figure></div>
+<p class="gallery-cap">選択中の「新しいブラシ」を削除したときの一覧</p>
+<div class="box warn"><span class="box-label">注意</span>
+<div>
+<p>削除したブラシは、<span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd></span> で戻せません。残しておきたいブラシは、削除の前に<a href="#menu-share-current">書き出し</a>でファイルにします。</p></div></div>
+</section>
+<section class="item">
+<h3 id="edit-button">ブラシを編集</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-2">サブツール</a></dd></div>
+</dl>
+<p>選択中のブラシの設定を、<a href="bs-window.html">ブラシ設定ウィンドウ</a>で編集します。</p>
+<div class="gallery">
+<figure><img src="img/bs_window.png?v=9b806fcd" alt="ブラシ設定ウィンドウ" width="240" height="373" loading="lazy">
+<figcaption>ブラシ設定ウィンドウ</figcaption></figure></div>
+<p class="gallery-cap">「ペン」を選択して、ボタンをクリックした結果</p>
+</section>
+<section class="item">
+<h3 id="gallery-double-click">ダブルクリック</h3>
+<p>行をダブルクリックすると、その行のブラシの設定を、<a href="bs-window.html">ブラシ設定ウィンドウ</a>で編集します。<br>ダブルクリックでは、ブラシの選択は替わりません。選択中ではない行をダブルクリックすると、描画に使用しているブラシとは別のブラシの設定を編集できます。</p>
+<div class="gallery">
+<figure><img src="img/brush-list_doubleclick_list.png?v=9a365a2f" alt="一覧" width="321" height="287" loading="lazy">
+<figcaption>一覧</figcaption></figure>
+<figure><img src="img/brush-list_doubleclick_window.png?v=a162ef70" alt="開いたウィンドウ" width="240" height="373" loading="lazy">
+<figcaption>開いたウィンドウ</figcaption></figure></div>
+<p class="gallery-cap">選択中の「ペン」ではなく、「やわらかエア」の行をダブルクリックした結果</p>
+</section>
+<h2 id="menu">右クリックメニュー</h2>
+<p>一覧の行を右クリックすると開く、その行のブラシに対するメニューです。</p>
+<figure class="shot"><img src="img/brush-list_menu_row.png?v=1c7cec6c" alt="ブラシの行を右クリックしたときのメニュー" width="161" height="205" loading="lazy"></figure>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>項目</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr id="menu-use"><th scope="row">このブラシを使う</th><td>その行のブラシを選択します。行のクリックと同じです。</td></tr>
+<tr id="menu-edit"><th scope="row">編集</th><td>その行のブラシの設定を、<a href="bs-window.html">ブラシ設定ウィンドウ</a>で編集します。</td></tr>
+<tr><th scope="row"><a href="#menu-duplicate">複製</a></th><td>その行のブラシの写しを、すぐ下に追加します。</td></tr>
+<tr><th scope="row"><a href="#menu-revert">変更前に戻す</a></th><td>その行のブラシの設定を、選択した時点、またはブラシ設定ウィンドウを開いた時点の状態へ戻します。</td></tr>
+<tr><th scope="row"><a href="#menu-restore-default">既定に戻す</a></th><td>その行のブラシの設定を、最初から入っているブラシの値へ戻します。</td></tr>
+<tr><th scope="row"><a href="#menu-category">カテゴリ</a></th><td>ブラシの分類を変更します。</td></tr>
+<tr><th scope="row"><a href="#share">プリセット共有</a></th><td>ブラシをファイルへ書き出し、ファイルから読み込みます。</td></tr>
+<tr id="menu-delete"><th scope="row">削除</th><td>その行のブラシを削除します。<br><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd></span> では戻せません。</td></tr>
+</tbody>
+</table></div>
+<section class="item">
+<h3 id="menu-duplicate">複製</h3>
+<p>その行のブラシと同じ設定のブラシを、名前「（元の名前） コピー」で、元の行のすぐ下に追加します。<br>追加した写しが選択されます。</p>
+<div class="gallery">
+<figure><img src="img/brush-list_list_base.png?v=9a365a2f" alt="複製前" width="321" height="287" loading="lazy">
+<figcaption>複製前</figcaption></figure>
+<figure><img src="img/brush-list_duplicate_after.png?v=6fc90afd" alt="複製後" width="321" height="287" loading="lazy">
+<figcaption>複製後</figcaption></figure></div>
+<p class="gallery-cap">「ペン」を複製した結果</p>
+</section>
+<section class="item">
+<h3 id="menu-revert">変更前に戻す</h3>
+<p>その行のブラシの設定と名前を、直前に一覧でそのブラシを選択した時点、またはそのブラシのブラシ設定ウィンドウを開いた時点の状態へ戻します。</p>
+<div class="gallery">
+<figure><img src="img/brush-list_revert_before.png?v=0c21703d" alt="変更後" width="321" height="380" loading="lazy">
+<figcaption>変更後</figcaption></figure>
+<figure><img src="img/brush-list_revert_after.png?v=6decd55b" alt="戻した後" width="321" height="380" loading="lazy">
+<figcaption>戻した後</figcaption></figure></div>
+<p class="gallery-cap">選択した時点でサイズ 40 の「ペン」を、サイズ 200 に変更してから戻した結果</p>
+</section>
+<section class="item">
+<h3 id="menu-restore-default">既定に戻す</h3>
+<p>その行のブラシの設定を、<a href="#defaults">最初から入っているブラシ</a>の値へ戻します。</p>
+<div class="gallery">
+<figure><img src="img/brush-list_revert_after.png?v=6decd55b" alt="戻す前" width="321" height="380" loading="lazy">
+<figcaption>戻す前</figcaption></figure>
+<figure><img src="img/brush-list_restore_dialog.png?v=dd55a4ac" alt="確認のウィンドウ" width="440" height="87" loading="lazy">
+<figcaption>確認のウィンドウ</figcaption></figure>
+<figure><img src="img/brush-list_restore_after.png?v=d58cb767" alt="戻した後" width="321" height="380" loading="lazy">
+<figcaption>戻した後</figcaption></figure></div>
+<p class="gallery-cap">サイズ 40 に変更した「ペン」を、既定に戻した結果</p>
+<ul>
+<li>名前は変わりません。</li>
+<li>名前が、最初から入っているブラシのどれとも違うブラシは、一覧の種類ごとの基本のブラシの値になります。ブラシは「ペン」、消しゴムは「硬め消しゴム」、ぼかし / 指先は「やわらかぼかし」です。名前を書き換えた、最初から入っているブラシも同じです。</li>
+<li>分類も、戻した先のブラシの分類になります。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="menu-category">カテゴリ</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>標準 / 質感 / ペン / 特殊</dd></div>
+</dl>
+<p>「カテゴリ」の4つの分類から1つを選択すると、ブラシがその分類へ移ります。</p>
+<div class="gallery">
+<figure><img src="img/brush-list_list_base.png?v=9a365a2f" alt="移動前の「標準」" width="321" height="287" loading="lazy">
+<figcaption>移動前の「標準」</figcaption></figure>
+<figure><img src="img/brush-list_menucategory_standard.png?v=bd266596" alt="移動後の「標準」" width="321" height="287" loading="lazy">
+<figcaption>移動後の「標準」</figcaption></figure>
+<figure><img src="img/brush-list_menucategory_texture.png?v=88f94701" alt="移動後の「質感」" width="321" height="287" loading="lazy">
+<figcaption>移動後の「質感」</figcaption></figure></div>
+<p class="gallery-cap">「ペン」の分類を「質感」へ変更した結果</p>
+</section>
+<h2 id="share">書き出しと読み込み</h2>
+<p>ブラシを、ブラシパックというファイル（拡張子 .json）へ書き出し、別のプロジェクトや別の利用者の Mesh Painter で読み込めます。<br>操作は、行の右クリックメニューの「プリセット共有」にあります。ブラシ設定ウィンドウの「<a href="bs-window.html#editor-export-current">プリセット共有</a>」からも行えます。</p>
+<div class="box trial"><span class="box-label">体験版</span>
+<div>
+<p>体験版では、書き出しの項目を選択できません。<br>読み込みは体験版でも行えます。ただし、ペン先画像、デュアル先端画像、質感画像が入っているブラシパックは読み込まれません。</p></div></div>
+<section class="item">
+<h3 id="pack-format">ブラシパック</h3>
+<p>1つのブラシパックに、ブラシ、消しゴム、ぼかし / 指先のどれか1種類のブラシが、1個以上入ります。<br>ブラシがペン先画像、デュアル先端画像、質感画像を使用しているときは、その画像もブラシパックの中に入ります。</p>
+<ul>
+<li>v1.0.0 から v1.0.3 までの Mesh Painter で書き出したファイルも読み込めます。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="menu-share-current">このブラシを書き出し</h3>
+<p>右クリックした行のブラシ1個を書き出します。</p>
+</section>
+<section class="item">
+<h3 id="menu-share-list">ブラシ一覧を書き出し</h3>
+<p>右クリックした一覧にあるブラシを、全部まとめて1つのブラシパックに書き出します。分類で絞り込んでいても、全部の分類のブラシが入ります。</p>
+</section>
+<section class="item">
+<h3 id="share-export-window">ブラシを選んで書き出し</h3>
+<p>ウィンドウ「ブラシを選んで書き出し」で、書き出すブラシを選択します。</p>
+<div class="gallery">
+<figure><img src="img/brush-list_export_window.png?v=a30f39b9" alt="ブラシを選んで書き出し" width="280" height="307" loading="lazy">
+<figcaption>ブラシを選んで書き出し</figcaption></figure></div>
+<p class="gallery-cap">開いた時点では、全部の行にチェックが入っています</p>
+<ol class="steps">
+<li>
+<div class="step-main">書き出さないブラシのチェックを外す。</div></li>
+<li>
+<div class="step-main">「選択した（件数）件を書き出し」をクリックする。</div></li>
+<li>
+<div class="step-main">保存先を選択する。</div></li>
+</ol>
+</section>
+<section class="item">
+<h3 id="menu-import">読み込み</h3>
+<p>ブラシパックのファイルから、ブラシを一覧へ追加します。</p>
+<ol class="steps">
+<li>
+<div class="step-main">行を右クリックし、「プリセット共有」の「読み込み」を選択する。</div></li>
+<li>
+<div class="step-main">ブラシパックのファイルを選択する。</div></li>
+<li>
+<div class="step-main">ブラシパックの中のブラシが1個のときは、<a href="#import-confirm">確認のウィンドウ</a>で「読み込む」をクリックする。2個以上のときは、<a href="#share-import-window">読み込むブラシを選ぶウィンドウ</a>で読み込むブラシを選択する。</div></li>
+</ol>
+<ul>
+<li>読み込んだブラシは、ブラシパックのブラシの種類の一覧の末尾に追加されます。ブラシの一覧から消しゴムのブラシパックを読み込むと、消しゴムの一覧に追加されます。</li>
+<li>一覧に同じ名前のブラシがあるときは、読み込んだブラシの名前の後ろに「 (2)」のように番号が付きます。一覧にあったブラシは変わりません。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="share-import-window">ブラシを選んで読み込み</h3>
+<p>2個以上のブラシが入っているブラシパックから、読み込むブラシを選択するウィンドウです。</p>
+<div class="gallery">
+<figure><img src="img/brush-list_import_window.png?v=dc3d253a" alt="ブラシを選んで読み込み" width="280" height="307" loading="lazy">
+<figcaption>ブラシを選んで読み込み</figcaption></figure></div>
+<p class="gallery-cap">3個のブラシが入ったブラシパックを選択したとき</p>
+<ol class="steps">
+<li>
+<div class="step-main">読み込まないブラシのチェックを外す。</div></li>
+<li>
+<div class="step-main">「選択した（件数）件を読み込み」をクリックする。</div></li>
+</ol>
+<p>ブラシ設定ウィンドウの「<a href="bs-window.html#editor-import">プリセットを読み込み</a>」では、このウィンドウは開かず、ブラシパックの中のブラシが全部読み込まれます。</p>
+</section>
+<section class="item">
+<h3 id="import-confirm">読み込み時の確認</h3>
+<p>ブラシパックの中のブラシが1個のときの、確認のウィンドウ「ブラシプリセットを読み込み」です。<br>「読み込む」をクリックして、ブラシを読み込みます。</p>
+<div class="gallery">
+<figure><img src="img/brush-list_import_confirm.png?v=8ebdef58" alt="確認のウィンドウ" width="440" height="117" loading="lazy">
+<figcaption>確認のウィンドウ</figcaption></figure></div>
+<p class="gallery-cap">1個のブラシが入ったブラシパックを選択したとき</p>
+</section>
+<h2 id="defaults">最初から入っているブラシ</h2>
+<section class="item">
+<h3 id="defaults-paint">ブラシ</h3>
+<p>48 個のブラシが、4つの分類に分かれて入っています。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>分類</th><th>ブラシ</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">標準</th><td>ペン、やわらかエア、エアブラシ、マーカー、鉛筆、平筆、デザイン筆、5本線平筆、透明感ブラシ、ふわマーカー、かさねブラシ、太マーカー</td></tr>
+<tr><th scope="row">質感</th><td>トーンブラシ、密トーンブラシ、彩色ブラシ、粒混色ブラシ、布目ブラシ、ごま筆、粒油彩、かすれ油彩、わた筆、角木炭、オイルパステル、コンテ、ガッシュ、クレヨン、チョーク、墨、油彩</td></tr>
+<tr><th scope="row">ペン</th><td>強弱ペン、墨だまりペン、かすれペン、Gペン、丸ペン、スクールペン、がさペン、こいうすペン、とろペン</td></tr>
+<tr><th scope="row">特殊</th><td>2色ブラシ、エッジぶらし、×ブラシ、そばかすスプレー、ふち取りペン、ドットペン、ハートランダムスタンプ、スプレー、斜線ブラシ、スプレー(飛沫)</td></tr>
+</tbody>
+</table></div>
+<div class="gallery">
+<figure><img src="img/brush-list_defaults_paint_01.png?v=4a559442" alt="ペン" width="212" height="136" loading="lazy">
+<figcaption>ペン</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_02.png?v=d6cf89e3" alt="やわらかエア" width="212" height="136" loading="lazy">
+<figcaption>やわらかエア</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_03.png?v=9b292a9e" alt="エアブラシ" width="212" height="136" loading="lazy">
+<figcaption>エアブラシ</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_04.png?v=f0b4c2b4" alt="マーカー" width="212" height="136" loading="lazy">
+<figcaption>マーカー</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_05.png?v=6e681b1b" alt="鉛筆" width="212" height="136" loading="lazy">
+<figcaption>鉛筆</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_06.png?v=191247fc" alt="平筆" width="212" height="136" loading="lazy">
+<figcaption>平筆</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_07.png?v=1efa5a47" alt="デザイン筆" width="212" height="136" loading="lazy">
+<figcaption>デザイン筆</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_08.png?v=8d23669d" alt="5本線平筆" width="212" height="136" loading="lazy">
+<figcaption>5本線平筆</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_09.png?v=f8873a25" alt="透明感ブラシ" width="212" height="136" loading="lazy">
+<figcaption>透明感ブラシ</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_10.png?v=c86f80d7" alt="ふわマーカー" width="212" height="136" loading="lazy">
+<figcaption>ふわマーカー</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_11.png?v=26c618a7" alt="かさねブラシ" width="212" height="136" loading="lazy">
+<figcaption>かさねブラシ</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_12.png?v=8b06e010" alt="太マーカー" width="212" height="136" loading="lazy">
+<figcaption>太マーカー</figcaption></figure></div>
+<p class="gallery-cap">分類「標準」のブラシ。各ブラシの既定の設定で、同じ直線を左から右へ描いた線</p>
+<div class="gallery">
+<figure><img src="img/brush-list_defaults_paint_13.png?v=7d552447" alt="トーンブラシ" width="212" height="136" loading="lazy">
+<figcaption>トーンブラシ</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_14.png?v=65aa29ae" alt="密トーンブラシ" width="212" height="136" loading="lazy">
+<figcaption>密トーンブラシ</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_15.png?v=af86a689" alt="彩色ブラシ" width="212" height="136" loading="lazy">
+<figcaption>彩色ブラシ</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_16.png?v=cc617957" alt="粒混色ブラシ" width="212" height="136" loading="lazy">
+<figcaption>粒混色ブラシ</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_17.png?v=e4352f16" alt="布目ブラシ" width="212" height="136" loading="lazy">
+<figcaption>布目ブラシ</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_18.png?v=8a402de2" alt="ごま筆" width="212" height="136" loading="lazy">
+<figcaption>ごま筆</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_19.png?v=e25c6a15" alt="粒油彩" width="212" height="136" loading="lazy">
+<figcaption>粒油彩</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_20.png?v=1c8452ba" alt="かすれ油彩" width="212" height="136" loading="lazy">
+<figcaption>かすれ油彩</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_21.png?v=799147ba" alt="わた筆" width="212" height="136" loading="lazy">
+<figcaption>わた筆</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_22.png?v=720a848c" alt="角木炭" width="212" height="136" loading="lazy">
+<figcaption>角木炭</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_23.png?v=8383925b" alt="オイルパステル" width="212" height="136" loading="lazy">
+<figcaption>オイルパステル</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_24.png?v=2963ee84" alt="コンテ" width="212" height="136" loading="lazy">
+<figcaption>コンテ</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_25.png?v=588c4d9e" alt="ガッシュ" width="212" height="136" loading="lazy">
+<figcaption>ガッシュ</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_26.png?v=ade47586" alt="クレヨン" width="212" height="136" loading="lazy">
+<figcaption>クレヨン</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_27.png?v=ac7d5b82" alt="チョーク" width="212" height="136" loading="lazy">
+<figcaption>チョーク</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_28.png?v=e0c5f7ba" alt="墨" width="212" height="136" loading="lazy">
+<figcaption>墨</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_29.png?v=daaaa0a2" alt="油彩" width="212" height="136" loading="lazy">
+<figcaption>油彩</figcaption></figure></div>
+<p class="gallery-cap">分類「質感」のブラシ。各ブラシの既定の設定で、同じ直線を左から右へ描いた線</p>
+<div class="gallery">
+<figure><img src="img/brush-list_defaults_paint_30.png?v=11bde6e3" alt="強弱ペン" width="212" height="136" loading="lazy">
+<figcaption>強弱ペン</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_31.png?v=17757721" alt="墨だまりペン" width="212" height="136" loading="lazy">
+<figcaption>墨だまりペン</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_32.png?v=703836ea" alt="かすれペン" width="212" height="136" loading="lazy">
+<figcaption>かすれペン</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_33.png?v=ab4c0af8" alt="Gペン" width="212" height="136" loading="lazy">
+<figcaption>Gペン</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_34.png?v=d1b4a0a6" alt="丸ペン" width="212" height="136" loading="lazy">
+<figcaption>丸ペン</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_35.png?v=88c3dedc" alt="スクールペン" width="212" height="136" loading="lazy">
+<figcaption>スクールペン</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_36.png?v=de2aa6a2" alt="がさペン" width="212" height="136" loading="lazy">
+<figcaption>がさペン</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_37.png?v=b106153b" alt="こいうすペン" width="212" height="136" loading="lazy">
+<figcaption>こいうすペン</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_38.png?v=605e0f41" alt="とろペン" width="212" height="136" loading="lazy">
+<figcaption>とろペン</figcaption></figure></div>
+<p class="gallery-cap">分類「ペン」のブラシ。各ブラシの既定の設定で、同じ直線を左から右へ描いた線</p>
+<div class="gallery">
+<figure><img src="img/brush-list_defaults_paint_39.png?v=a2c2af1c" alt="2色ブラシ" width="212" height="136" loading="lazy">
+<figcaption>2色ブラシ</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_40.png?v=383496bd" alt="エッジぶらし" width="212" height="136" loading="lazy">
+<figcaption>エッジぶらし</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_41.png?v=8f886800" alt="×ブラシ" width="212" height="136" loading="lazy">
+<figcaption>×ブラシ</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_42.png?v=fcdb2908" alt="そばかすスプレー" width="212" height="136" loading="lazy">
+<figcaption>そばかすスプレー</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_43.png?v=72e47ca4" alt="ふち取りペン" width="212" height="136" loading="lazy">
+<figcaption>ふち取りペン</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_44.png?v=53262414" alt="ドットペン" width="212" height="136" loading="lazy">
+<figcaption>ドットペン</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_45.png?v=8e67fa02" alt="ハートランダムスタンプ" width="212" height="136" loading="lazy">
+<figcaption>ハートランダムスタンプ</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_46.png?v=cf2b00cc" alt="スプレー" width="212" height="136" loading="lazy">
+<figcaption>スプレー</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_47.png?v=6d7ccebb" alt="斜線ブラシ" width="212" height="136" loading="lazy">
+<figcaption>斜線ブラシ</figcaption></figure>
+<figure><img src="img/brush-list_defaults_paint_48.png?v=5f61b015" alt="スプレー(飛沫)" width="212" height="136" loading="lazy">
+<figcaption>スプレー(飛沫)</figcaption></figure></div>
+<p class="gallery-cap">分類「特殊」のブラシ。各ブラシの既定の設定で、同じ直線を左から右へ描いた線</p>
+</section>
+<section class="item">
+<h3 id="defaults-eraser">消しゴム</h3>
+<p>硬め消しゴム、やわらか消しゴム、薄消し、トーン消し、密トーン消し、ざら消し、散布消し、布目消しの 8 個です。</p>
+<div class="gallery">
+<figure><img src="img/brush-list_defaults_eraser_base.png?v=8e89035b" alt="なぞる前" width="212" height="102" loading="lazy">
+<figcaption>なぞる前</figcaption></figure>
+<figure><img src="img/brush-list_defaults_eraser_01.png?v=6d32f4d3" alt="硬め消しゴム" width="212" height="102" loading="lazy">
+<figcaption>硬め消しゴム</figcaption></figure>
+<figure><img src="img/brush-list_defaults_eraser_02.png?v=59d81b04" alt="やわらか消しゴム" width="212" height="102" loading="lazy">
+<figcaption>やわらか消しゴム</figcaption></figure>
+<figure><img src="img/brush-list_defaults_eraser_03.png?v=deadf1b1" alt="薄消し" width="212" height="102" loading="lazy">
+<figcaption>薄消し</figcaption></figure>
+<figure><img src="img/brush-list_defaults_eraser_04.png?v=51c6e2ac" alt="トーン消し" width="212" height="102" loading="lazy">
+<figcaption>トーン消し</figcaption></figure>
+<figure><img src="img/brush-list_defaults_eraser_05.png?v=0d8cffc8" alt="密トーン消し" width="212" height="102" loading="lazy">
+<figcaption>密トーン消し</figcaption></figure>
+<figure><img src="img/brush-list_defaults_eraser_06.png?v=503d379f" alt="ざら消し" width="212" height="102" loading="lazy">
+<figcaption>ざら消し</figcaption></figure>
+<figure><img src="img/brush-list_defaults_eraser_07.png?v=6503fc3e" alt="散布消し" width="212" height="102" loading="lazy">
+<figcaption>散布消し</figcaption></figure>
+<figure><img src="img/brush-list_defaults_eraser_08.png?v=20d6f1a6" alt="布目消し" width="212" height="102" loading="lazy">
+<figcaption>布目消し</figcaption></figure></div>
+<p class="gallery-cap">青い帯の上を、各消しゴムの既定の設定で、同じ直線を左から右へなぞった結果</p>
+</section>
+<section class="item">
+<h3 id="defaults-blur">ぼかし / 指先</h3>
+<p>8 個のブラシが入っています。ブラシごとに「<a href="bs-ink.html#blur-type">種類</a>」が決まっていて、選択すると、その種類で描画されます。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>ブラシ</th><th>種類</th><th>絵具混色</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">やわらかぼかし</th><td>ぼかし</td><td>オフ</td></tr>
+<tr><th scope="row">細部ぼかし</th><td>ぼかし</td><td>オフ</td></tr>
+<tr><th scope="row">広いぼかし</th><td>ぼかし</td><td>オフ</td></tr>
+<tr><th scope="row">指先</th><td>指先</td><td>オフ</td></tr>
+<tr><th scope="row">細部なじませ指先</th><td>指先</td><td>オフ</td></tr>
+<tr><th scope="row">広い肌ぼかし</th><td>ぼかし</td><td>オフ</td></tr>
+<tr id="preset-vivid-blur"><th scope="row">絵具ぼかし</th><td>ぼかし</td><td>オン</td></tr>
+<tr id="preset-vivid-smudge"><th scope="row">絵具指先</th><td>指先</td><td>オン</td></tr>
+</tbody>
+</table></div>
+<div class="gallery">
+<figure><img src="img/brush-list_defaults_blur_base.png?v=8716fe21" alt="ぼかす前" width="212" height="127" loading="lazy">
+<figcaption>ぼかす前</figcaption></figure>
+<figure><img src="img/brush-list_defaults_blur_01.png?v=f2150b18" alt="やわらかぼかし" width="212" height="127" loading="lazy">
+<figcaption>やわらかぼかし</figcaption></figure>
+<figure><img src="img/brush-list_defaults_blur_02.png?v=b9e0f064" alt="細部ぼかし" width="212" height="127" loading="lazy">
+<figcaption>細部ぼかし</figcaption></figure>
+<figure><img src="img/brush-list_defaults_blur_03.png?v=5ff0fd98" alt="広いぼかし" width="212" height="127" loading="lazy">
+<figcaption>広いぼかし</figcaption></figure>
+<figure><img src="img/brush-list_defaults_blur_04.png?v=14f6df97" alt="指先" width="212" height="127" loading="lazy">
+<figcaption>指先</figcaption></figure>
+<figure><img src="img/brush-list_defaults_blur_05.png?v=5e629c23" alt="細部なじませ指先" width="212" height="127" loading="lazy">
+<figcaption>細部なじませ指先</figcaption></figure>
+<figure><img src="img/brush-list_defaults_blur_06.png?v=4ebd8519" alt="広い肌ぼかし" width="212" height="127" loading="lazy">
+<figcaption>広い肌ぼかし</figcaption></figure>
+<figure><img src="img/brush-list_defaults_blur_07.png?v=c12fcadd" alt="絵具ぼかし" width="212" height="127" loading="lazy">
+<figcaption>絵具ぼかし</figcaption></figure>
+<figure><img src="img/brush-list_defaults_blur_08.png?v=0e32c555" alt="絵具指先" width="212" height="127" loading="lazy">
+<figcaption>絵具指先</figcaption></figure></div>
+<p class="gallery-cap">色の縦棒4本を、各ブラシの既定の設定で、同じ直線を左から右へなぞった結果</p>
+<p>「絵具ぼかし」は、「やわらかぼかし」と同じサイズ 96、硬さ 0.2 で、「<a href="bs-ink.html#blur-pigment">絵具混色</a>」をオンにしたブラシです。<br>「絵具指先」は、「指先」の「絵具混色」をオンにしたブラシです。</p>
+</section>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="bs-window.html">ブラシ設定ウィンドウ</a>：ブラシごとの設定を変更するウィンドウの使い方。</li>
+<li><a href="tool-brush.html">ブラシ</a>：選択したブラシで描画する手順。</li>
+<li><a href="bs-basic.html">基本</a>：ブラシの名前と分類は、ブラシ設定の「基本」の区分で変更します。</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#list">操作</a></li>
+<li class="l3"><a href="#gallery-select">選択</a></li>
+<li class="l3"><a href="#category-filter">カテゴリ絞り込み</a></li>
+<li class="l3"><a href="#gallery-reorder">並べ替え</a></li>
+<li class="l3"><a href="#add">ブラシを追加</a></li>
+<li class="l3"><a href="#delete">ブラシを削除</a></li>
+<li class="l3"><a href="#edit-button">ブラシを編集</a></li>
+<li class="l3"><a href="#gallery-double-click">ダブルクリック</a></li>
+<li class="l2"><a href="#menu">右クリックメニュー</a></li>
+<li class="l3"><a href="#menu-duplicate">複製</a></li>
+<li class="l3"><a href="#menu-revert">変更前に戻す</a></li>
+<li class="l3"><a href="#menu-restore-default">既定に戻す</a></li>
+<li class="l3"><a href="#menu-category">カテゴリ</a></li>
+<li class="l2"><a href="#share">書き出しと読み込み</a></li>
+<li class="l3"><a href="#pack-format">ブラシパック</a></li>
+<li class="l3"><a href="#menu-share-current">このブラシを書き出し</a></li>
+<li class="l3"><a href="#menu-share-list">ブラシ一覧を書き出し</a></li>
+<li class="l3"><a href="#share-export-window">ブラシを選んで書き出し</a></li>
+<li class="l3"><a href="#menu-import">読み込み</a></li>
+<li class="l3"><a href="#share-import-window">ブラシを選んで読み込み</a></li>
+<li class="l3"><a href="#import-confirm">読み込み時の確認</a></li>
+<li class="l2"><a href="#defaults">最初から入っているブラシ</a></li>
+<li class="l3"><a href="#defaults-paint">ブラシ</a></li>
+<li class="l3"><a href="#defaults-eraser">消しゴム</a></li>
+<li class="l3"><a href="#defaults-blur">ぼかし / 指先</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

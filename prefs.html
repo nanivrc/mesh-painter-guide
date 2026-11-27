@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>環境設定 | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-7">設定とキー</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg>環境設定</h1>
+<dl class="facts">
+<div>
+<dt>開き方</dt>
+<dd>ツールバーの「設定」をクリックします。</dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#settings-window">設定ウィンドウ</a></li>
+<li class="l3"><a href="#setup-settings">描画開始前の「設定」</a></li>
+<li class="l2"><a href="#profile">設定プロファイル</a></li>
+<li class="l3"><a href="#profile-copy">プロファイルをコピー</a></li>
+<li class="l3"><a href="#profile-paste">プロファイルを貼り付け</a></li>
+<li class="l3"><a href="#initialize-ui">UIを初期化</a></li>
+<li class="l2"><a href="#general">表示と動作</a></li>
+<li class="l3"><a href="#language">言語</a></li>
+<li class="l3"><a href="#first-language-choice">初回の言語選択ウィンドウ</a></li>
+<li class="l3"><a href="#ui-scale">UIサイズ</a></li>
+<li class="l3"><a href="#confirm-layer-delete">レイヤー削除の確認</a></li>
+<li class="l3"><a href="#confirm-pending-undo">取り消し・やり直しの確認</a></li>
+<li class="l3"><a href="#undo-memory">取り消し履歴メモリ (MiB)</a></li>
+<li class="l3"><a href="#gpu-limit">GPUメモリ上限 (MiB)</a></li>
+<li class="l3"><a href="#tool-descriptions">ツール説明を表示</a></li>
+<li class="l3"><a href="#pen-press-hold">長押し右クリック無効</a></li>
+<li class="l3"><a href="#transparency-checker">透過部: チェッカー</a></li>
+<li class="l3"><a href="#show-grid">グリッド線を表示</a></li>
+<li class="l3"><a href="#grid-spacing">グリッド間隔 (px)</a></li>
+<li class="l2"><a href="#maintenance">メンテナンス</a></li>
+<li class="l3"><a href="#maintenance-initialize-all">すべての設定を初期化</a></li>
+<li class="l3"><a href="#maintenance-restore-paint">ペイントブラシをバックアップから復元</a></li>
+<li class="l3"><a href="#maintenance-restore-eraser">消しゴムをバックアップから復元</a></li>
+<li class="l3"><a href="#maintenance-restore-blur">ぼかしをバックアップから復元</a></li>
+<li class="l2"><a href="#support">サポート</a></li>
+<li class="l3"><a href="#support-copy-info">サポート用情報をコピー</a></li>
+<li class="l3"><a href="#support-open-page">サポートページを開く</a></li>
+<li class="l3"><a href="#version-label">版の表示</a></li>
+<li class="l3"><a href="#error-copy-details">詳細をコピー</a></li>
+<li class="l2"><a href="#shortcut-editor">ショートカット</a></li>
+<li class="l3"><a href="#shortcut-assign">割り当ての変更</a></li>
+<li class="l3"><a href="#shortcut-search">検索</a></li>
+<li class="l3"><a href="#shortcut-unassign">割り当ての解除</a></li>
+<li class="l3"><a href="#shortcut-restore-default">既定に戻す</a></li>
+<li class="l3"><a href="#shortcut-keys">割り当てられるキー</a></li>
+<li class="l3"><a href="#shortcut-conflict">重複</a></li>
+<li class="l2"><a href="#unity">Unity の Preferences</a></li>
+<li class="l3"><a href="#unity-preferences">プロジェクト読み込み</a></li>
+</ul>
+</nav>
+</details>
+<h2 id="settings-window">設定ウィンドウ</h2>
+<figure class="shot"><img src="img/toolbar_right.png?v=d31d0637" alt="ツールバーのボタン" width="450" height="33" loading="lazy">
+<figcaption>ツールバーのボタン（元に戻す、やり直す、保存、パネル管理、設定）。</figcaption></figure>
+<figure class="shot"><img src="img/win_settings.png?v=dc488a8d" alt="「設定」ウィンドウ" width="341" height="521" loading="lazy">
+<figcaption>「設定」ウィンドウ。</figcaption></figure>
+<p>Mesh Painter の設定を変更するウィンドウです。描画を開始した後、ツールバーの「設定」をクリックすると開きます。</p>
+<p>「ウィンドウを閉じる」に割り当てたキーを押すと、「設定」ウィンドウが閉じます（<a href="shortcuts.html#sc-close-window">ショートカット</a>）。</p>
+<p>「設定」ウィンドウの「<a href="panels.html#pin-to-front">最前面に固定</a>」と、「設定」ウィンドウを開いたままにする「<a href="panels.html#detached-settings-panel">MP 設定</a>」は、パネル配置にあります。</p>
+<section class="item">
+<h3 id="setup-settings">描画開始前の「設定」</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="target.html#start">初期画面</a> ＞ 設定</dd></div>
+</dl>
+<p>描画を開始する前の画面では、「設定」の見出しをクリックして使用できる項目は、次のものだけです。</p>
+<ul>
+<li><a href="#profile">設定プロファイル</a></li>
+<li><a href="#language">言語</a></li>
+<li><a href="#ui-scale">UIサイズ</a></li>
+<li><a href="#maintenance">メンテナンス</a></li>
+</ul>
+<figure class="shot zoomable"><a href="img/prefs_setup_settings.png?v=bcbd825c" class="zoom-link" aria-label="「設定」を開いた初期画面を拡大して表示"><img src="img/prefs_setup_settings.png?v=bcbd825c" alt="「設定」を開いた初期画面" width="892" height="520" loading="lazy"></a>
+<figcaption>初期画面の「設定」の見出しをクリックして開いた状態。</figcaption></figure>
+<p>「レイヤー削除の確認」から「グリッド間隔 (px)」までの項目、サポート、ショートカットは、描画を開始した後の「設定」ウィンドウにだけあります。</p>
+</section>
+<h2 id="profile">設定プロファイル</h2>
+<p>Mesh Painter の設定をまとめて文字列にし、クリップボードを通して別のプロジェクトへ移します。</p>
+<section class="item">
+<h3 id="profile-copy">プロファイルをコピー</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#">「設定」ウィンドウ</a> ＞ 設定プロファイル</dd></div>
+</dl>
+<p>現在の設定を文字列にして、クリップボードへコピーします。</p>
+<ul>
+<li>「設定」ウィンドウの項目：言語、UIサイズ、レイヤー削除の確認、取り消し・やり直しの確認、取り消し履歴メモリ、GPUメモリ上限、ツール説明を表示、長押し右クリック無効、透過部: チェッカー、グリッド線の表示と間隔</li>
+<li>ショートカットの割り当て</li>
+<li>パネルの配置、表示しないようにしたツールとヘッダーの項目、「最前面に固定」の状態</li>
+<li>カラーパネルの色の作り方のタブ、カラーバーの方式（RGB / HSV）、カラーサークルの内側の形とバリュー表示との連動、スウォッチ、カラー履歴</li>
+<li>「複数メッシュをまたぐ」「UVをまたぐ」、変形スナップ、全体入力設定（手ブレ補正と筆圧）、3Dビューのライトの水平の角度</li>
+<li>JPEG で書き出すときの品質と背景色</li>
+</ul>
+<p>ブラシの一覧は含まれません。</p>
+</section>
+<section class="item">
+<h3 id="profile-paste">プロファイルを貼り付け</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#">「設定」ウィンドウ</a> ＞ 設定プロファイル</dd></div>
+</dl>
+<p>クリップボードにある設定プロファイルの文字列を読み込み、現在の設定を置き換えます。</p>
+</section>
+<section class="item">
+<h3 id="initialize-ui">UIを初期化</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#">「設定」ウィンドウ</a> ＞ 設定プロファイル</dd></div>
+</dl>
+<p>クリックして確認のウィンドウで「初期化」をクリックすると、次の設定が既定の値に戻ります。</p>
+<ul>
+<li>「設定」ウィンドウの項目のうち、UIサイズ、レイヤー削除の確認、取り消し・やり直しの確認、取り消し履歴メモリ、GPUメモリ上限、ツール説明を表示、長押し右クリック無効、透過部: チェッカー、グリッド線の表示と間隔</li>
+<li>パネルの配置、ツールとヘッダーの項目の表示、「最前面に固定」の状態</li>
+<li>カラーパネルの色の作り方のタブ、カラーバーの方式（RGB / HSV）、カラーサークルの内側の形とバリュー表示との連動</li>
+<li>「複数メッシュをまたぐ」「UVをまたぐ」、変形スナップ、3Dビューのライトの水平の角度</li>
+<li>JPEG で書き出すときの品質と背景色</li>
+</ul>
+<p>別ウィンドウに出していたパネルとビュー、開いていた小窓は、すべて閉じます。</p>
+<p>言語、ブラシ、スウォッチ、カラー履歴、ショートカットの割り当て、全体入力設定、最近使った描画対象は変更されません。<br>これらも含めて戻すときは「<a href="#maintenance-initialize-all">すべての設定を初期化</a>」を使用します。</p>
+<p>確認のウィンドウで <span class="keys"><kbd>Enter</kbd></span> を押すと「キャンセル」になります（<a href="shortcuts.html#fixed-confirm-dialog-keys">確認のウィンドウのキー</a>）。</p>
+</section>
+<h2 id="general">表示と動作</h2>
+<section class="item">
+<h3 id="language">言語</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>日本語 / English / 한국어 / 简体中文</dd></div>
+</dl>
+<p>Mesh Painter の画面の文言と、ウィンドウの題名の言語です。</p>
+</section>
+<section class="item">
+<h3 id="first-language-choice">初回の言語選択ウィンドウ</h3>
+<figure class="shot"><img src="img/prefs_first_language.png?v=c0e4e64f" alt="初回の言語選択ウィンドウ" width="220" height="152" loading="lazy">
+<figcaption>言語のボタンが 4 つあるウィンドウ。</figcaption></figure>
+<p>Mesh Painter のウィンドウを初めて開いたときに、言語を選択するウィンドウです。<br>「日本語」「English」「한국어」「简体中文」のボタンのうち、クリックした言語を、Mesh Painter の言語にします。</p>
+<p>言語は、後から「設定」ウィンドウの「言語」で変更できます。</p>
+</section>
+<section class="item">
+<h3 id="ui-scale">UIサイズ</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>小 / 中 / 大</dd></div>
+</dl>
+<p>Mesh Painter のウィンドウの中の、文字とボタンの大きさです。Mesh Painter のすべてのウィンドウに反映されます。</p>
+<p>小にすると、同じ広さのウィンドウに、より多くの項目が入ります。</p>
+<div class="gallery natural">
+<figure><img src="img/prefs_ui_scale_small.png?v=fe887225" alt="小" width="238" height="380" loading="lazy">
+<figcaption>小</figcaption></figure>
+<figure><img src="img/prefs_ui_scale_medium.png?v=b77fb88a" alt="中" width="280" height="450" loading="lazy">
+<figcaption>中</figcaption></figure>
+<figure><img src="img/prefs_ui_scale_large.png?v=9a572045" alt="大" width="336" height="540" loading="lazy">
+<figcaption>大</figcaption></figure></div>
+<p class="gallery-cap">各サイズで開いた「保存 / 読み込み」ウィンドウ</p>
+</section>
+<section class="item">
+<h3 id="confirm-layer-delete">レイヤー削除の確認</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+</dl>
+<p>オンにすると、レイヤーを削除する前に、削除するかどうかを確認します。</p>
+</section>
+<section class="item">
+<h3 id="confirm-pending-undo">取り消し・やり直しの確認</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+</dl>
+<p>確定前の操作が残っている状態で、元に戻す、またはやり直すを実行したときの動作です。対象の操作は、<a href="tool-common.html#pending-leave">ツールを切り替えるときの確認</a>と同じです。</p>
+<ul>
+<li>オン：確認して選択します。元に戻すときは、ツールを切り替えるときと同じボタンで、確定前の操作の確定と破棄のどちらかを選択します。やり直すときは、「破棄して続行」と「キャンセル」から選択します。</li>
+<li>オフ：確認せずに、確定前の操作は破棄されます。</li>
+</ul>
+<p>選択ペンの編集は、オンでもオフでも確認せず、元に戻すときは編集が確定されてから、やり直すときは編集が破棄されてから、実行されます。</p>
+<p>確認の「今後は確認せず未確定の操作を破棄する」にチェックを入れて進めると、この設定がオフになります。</p>
+</section>
+<section class="item">
+<h3 id="undo-memory">取り消し履歴メモリ (MiB)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>256〜8192（整数）</dd></div>
+</dl>
+<p><a href="history.html">元に戻す</a>ための履歴に使用するメモリの上限です。</p>
+<ul>
+<li>大きくするほど、多くの操作を履歴に残せます。</li>
+<li>履歴が上限を超えると、古い操作から順に履歴から外れ、その操作までは戻れなくなります。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="gpu-limit">GPUメモリ上限 (MiB)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>512〜16384（整数）</dd></div>
+</dl>
+<p>Mesh Painter が使用する GPU メモリの上限です。この値は、すべての Unity プロジェクトで共通です。<br>操作に必要な GPU メモリが上限を超えるときは、その操作は実行されません。「<a href="target.html#gpu-budget-recovery">GPUメモリ上限</a>」で上限を変更して、操作をやり直します。</p>
+</section>
+<section class="item">
+<h3 id="tool-descriptions">ツール説明を表示</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+</dl>
+<p>オンにすると、ツール欄で、選択中のツールの名前の下に、そのツールの説明の文が表示されます。<br>オフにすると、ツールの名前だけが表示されます。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">オン</div><img src="img/prefs_tool_description_on.png?v=00257683" alt="オン" width="321" height="320" loading="lazy"></div>
+<div>
+<div class="pair-label">オフ</div><img src="img/prefs_tool_description_off.png?v=a0eb9d67" alt="オフ" width="321" height="320" loading="lazy"></div></div>
+<figcaption>「塗りつぶし (UV島)」のツールを選択したときのツール欄</figcaption></figure>
+<p>「複数メッシュをまたぐ」と「UVをまたぐ」にカーソルを重ねたときの説明も、オンのときだけ表示されます。</p>
+</section>
+<section class="item">
+<h3 id="pen-press-hold">長押し右クリック無効</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+</dl>
+<p>Windows では、ペンの先を画面に当てたまま動かさずにいると、右クリックとして扱われます。<br>オンにすると、Mesh Painter のウィンドウ、または別ウィンドウに出した2Dビューと3Dビューが手前にある間だけ、この右クリックが起きなくなります。</p>
+</section>
+<section class="item">
+<h3 id="transparency-checker">透過部: チェッカー</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+</dl>
+<p>透明な部分の見せ方です。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">チェッカー オン</div><img src="img/prefs_checker_on.png?v=8bb4049b" alt="チェッカー オン" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">チェッカー オフ</div><img src="img/prefs_checker_off.png?v=856aac52" alt="チェッカー オフ" width="382" height="212" loading="lazy"></div></div>
+<figcaption>下のレイヤーを非表示にして、何も描かれていない部分を2Dビューで見たとき</figcaption></figure>
+<p>オンにすると、2Dビューではテクスチャの透明な部分に、3Dビューではモデルの背後に、市松模様が表示されます。何も描かれていない部分を見分けられます。</p>
+</section>
+<section class="item">
+<h3 id="show-grid">グリッド線を表示</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+</dl>
+<p>オンにすると、2Dビューのテクスチャの上と、3Dビューのモデルの上に、等間隔の線が重ねて表示されます。<br>線の間隔は「<a href="#grid-spacing">グリッド間隔 (px)</a>」で指定します。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">グリッド線を表示 オフ</div><img src="img/prefs_grid_off.png?v=40eaf1c7" alt="グリッド線を表示 オフ" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">オン（間隔 32）</div><img src="img/prefs_grid_32.png?v=237a631f" alt="オン（間隔 32）" width="382" height="212" loading="lazy"></div></div>
+<figcaption>2Dビューのテクスチャ（1024 × 1024）に、赤い波線と青い帯が描かれているとき</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="grid-spacing">グリッド間隔 (px)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>4〜1024（小数可）</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「グリッド線を表示」がオンのとき</dd></div>
+</dl>
+<p>グリッド線の間隔を、テクスチャのピクセル数で指定します。<br>値を大きくすると線の間隔が広くなり、小さくすると狭くなります。</p>
+<div class="gallery">
+<figure><img src="img/prefs_grid_32.png?v=237a631f" alt="間隔 32" width="382" height="212" loading="lazy">
+<figcaption>間隔 32</figcaption></figure>
+<figure><img src="img/prefs_grid_64.png?v=91284769" alt="間隔 64" width="382" height="212" loading="lazy">
+<figcaption>間隔 64</figcaption></figure>
+<figure><img src="img/prefs_grid_128.png?v=d0e6e1cd" alt="間隔 128" width="382" height="212" loading="lazy">
+<figcaption>間隔 128</figcaption></figure></div>
+<p class="gallery-cap">「グリッド線を表示」をオンにして、間隔だけを変えたとき。テクスチャは 1024 × 1024</p>
+<p>変形スナップがオンのとき、デカールや選択範囲を動かす位置は、この間隔の位置に吸着します。<br>吸着は、「グリッド線を表示」がオフで線が見えていないときにも、この値の間隔で働きます。<br>変形スナップの切り替えは、<a href="shortcuts.html#sc-toggle-transform-snap">ショートカット</a>にあります。</p>
+</section>
+<h2 id="maintenance">メンテナンス</h2>
+<p>設定とブラシの一覧を、既定の状態または控えの状態に戻すボタンです。描画を開始する前の「設定」にもあります。</p>
+<section class="item">
+<h3 id="maintenance-initialize-all">すべての設定を初期化</h3>
+<p>クリックして確認のウィンドウで「初期化」をクリックすると、次のものが既定の状態に戻ります。</p>
+<ul>
+<li>ブラシ、消しゴム、ぼかしの一覧</li>
+<li>「<a href="#initialize-ui">UIを初期化</a>」で戻る設定のすべて</li>
+<li>スウォッチとカラー履歴</li>
+<li>ショートカットの割り当て</li>
+<li>最近使った描画対象の一覧</li>
+</ul>
+<p>サブツールの一覧では、先頭のブラシが選択された状態になります。</p>
+<p>言語、全体入力設定（手ブレ補正と筆圧）、自分で保存したグラデーション、パターン画像は変更されません。</p>
+<p>確認のウィンドウで <span class="keys"><kbd>Enter</kbd></span> を押すと「キャンセル」になります。</p>
+<div class="box warn"><span class="box-label">注意</span>
+<div>
+<p>追加したブラシと、変更したブラシの設定は失われます。<br>ブラシの書き出しは、<a href="brush-list.html">ブラシ一覧</a>にあります。</p></div></div>
+</section>
+<section class="item">
+<h3 id="maintenance-restore-paint">ペイントブラシをバックアップから復元</h3>
+<p>ブラシツールのブラシの一覧を、控え（バックアップ）の内容に置き換えます。</p>
+<ol class="steps">
+<li>
+<div class="step-main">ボタンをクリックする。</div>
+<div class="step-sub">「ブラシライブラリの復元」の確認で、控えが作成された日時を確かめます。</div></li>
+<li>
+<div class="step-main">「復元」をクリックする。</div>
+<div class="step-sub">ブラシの一覧が、控えの内容に置き換わります。</div></li>
+</ol>
+</section>
+<section class="item">
+<h3 id="maintenance-restore-eraser">消しゴムをバックアップから復元</h3>
+<p>消しゴムツールのブラシの一覧を、控えの内容に置き換えます。<br>手順は「<a href="#maintenance-restore-paint">ペイントブラシをバックアップから復元</a>」と同じです。</p>
+</section>
+<section class="item">
+<h3 id="maintenance-restore-blur">ぼかしをバックアップから復元</h3>
+<p>ぼかし / 指先ツールのブラシの一覧を、控えの内容に置き換えます。<br>手順は「<a href="#maintenance-restore-paint">ペイントブラシをバックアップから復元</a>」と同じです。</p>
+</section>
+<h2 id="support">サポート</h2>
+<section class="item">
+<h3 id="support-copy-info">サポート用情報をコピー</h3>
+<p>問い合わせのときに伝える、使用環境の情報をクリップボードへコピーします。<br>情報はコピーされるだけで、どこにも送信されません。問い合わせの文に貼り付けて使用します。</p>
+<ul>
+<li>Mesh Painter の版</li>
+<li>Unity の版、OS、GPU</li>
+<li>レンダーパイプライン、プロジェクトの色空間、入力の方式</li>
+<li>編集中のテクスチャの解像度、レイヤーの数</li>
+<li>コピーした日時</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="support-open-page">サポートページを開く</h3>
+<p>ブラウザで、Mesh Painter の配布ページ（https://ncat.booth.pm/items/8571545）を開きます。</p>
+</section>
+<section class="item">
+<h3 id="version-label">版の表示</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#">「設定」ウィンドウ</a></dd></div>
+</dl>
+<p>使用中の版を、「Mesh Painter 1.0.5」の形で確認します。</p>
+</section>
+<section class="item">
+<h3 id="error-copy-details">詳細をコピー</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd>エラーのウィンドウ（題名「Mesh Painter」）</dd></div>
+</dl>
+<p>エラーのウィンドウにある、問い合わせ用の情報をコピーするボタンです。<br>クリックすると、サポート用情報に、エラーが起きた操作の名前、エラーの内容、日時を加えたものが、クリップボードへコピーされます。<br>問い合わせのときは、この内容を貼り付けます。</p>
+</section>
+<h2 id="shortcut-editor">ショートカット</h2>
+<p>「設定」ウィンドウの「ショートカット」で、キーの割り当てを変更します。<br>既定のキーの一覧は、<a href="shortcuts.html">ショートカット</a>にあります。</p>
+<section class="item">
+<h3 id="shortcut-assign">割り当ての変更</h3>
+<ol class="steps">
+<li>
+<div class="step-main">「ショートカット」の分類（「ツール」「カラー」「ビュー・キャンバス」「レイヤー・選択」「生成・スタック」「保存・システム」）のうち、変更する操作がある分類の名前をクリックする。</div></li>
+<li>
+<div class="step-main">操作の行の、現在のキーが書かれたボタン（割り当てが無い操作では「未割当」）をクリックする。</div>
+<div class="step-sub">キーの入力待ちになります。</div></li>
+<li>
+<div class="step-main">割り当てるキーを押す。<span class="keys"><kbd>Ctrl</kbd></span>、<span class="keys"><kbd>Alt</kbd></span>、<span class="keys"><kbd>Shift</kbd></span> と組み合わせるときは、それらを押しながらキーを押す。</div>
+<div class="step-sub">押したキーが、その操作に割り当てられます。</div></li>
+</ol>
+<figure class="shot"><img src="img/prefs_shortcut_assign.png?v=7af01e10" alt="割り当て待ちのショートカット" width="341" height="191" loading="lazy">
+<figcaption>「ペイント」のキーのボタンをクリックした後。ボタンの表示が「入力待ち」になっている。</figcaption></figure>
+<p>「入力待ち」をやめるときは、<span class="keys"><kbd>Esc</kbd></span> を押す、または「入力待ち」のボタンをもう一度クリックします。「設定」ウィンドウを閉じても、やめたことになります。<br>「入力待ち」の間は、ほかのショートカットは働きません。</p>
+</section>
+<section class="item">
+<h3 id="shortcut-search">検索</h3>
+<p>「検索」の欄に操作の名前の一部を入力して、その文字を含む操作を探します。<br>英字の大文字と小文字、ひらがなとカタカナは区別されます。</p>
+</section>
+<section class="item">
+<h3 id="shortcut-unassign">割り当ての解除</h3>
+<p>× のボタンをクリックすると、その操作のキーが無くなり、「未割当」になります。</p>
+</section>
+<section class="item">
+<h3 id="shortcut-restore-default">既定に戻す</h3>
+<p>その行の操作だけを、既定のキーに戻します。<br>すべての操作をまとめて既定に戻すには、「<a href="#maintenance-initialize-all">すべての設定を初期化</a>」を実行します。ほかの設定も既定に戻ります。</p>
+</section>
+<section class="item">
+<h3 id="shortcut-keys">割り当てられるキー</h3>
+<ul>
+<li>1つの操作に割り当てられるのは、キー1つ、またはキー1つと <span class="keys"><kbd>Ctrl</kbd></span>、<span class="keys"><kbd>Alt</kbd></span>、<span class="keys"><kbd>Shift</kbd></span> の組み合わせです。</li>
+<li><span class="keys"><kbd>Esc</kbd></span> を割り当てられる操作は「ウィンドウを閉じる」だけです。ほかの操作の「入力待ち」では、<span class="keys"><kbd>Esc</kbd></span> は「入力待ち」をやめる操作になります。</li>
+</ul>
+<div class="box note"><span class="box-label">補足</span>
+<div>
+<p>「未確定操作をキャンセル」の既定のキーは <span class="keys"><kbd>Esc</kbd></span> です。別のキーに変更した後は、「入力待ち」で <span class="keys"><kbd>Esc</kbd></span> を押しても割り当てにならないため、<span class="keys"><kbd>Esc</kbd></span> へ戻すときは「既定に戻す」をクリックします。</p></div></div>
+</section>
+<section class="item">
+<h3 id="shortcut-conflict">重複</h3>
+<p>同じキーを2つ以上の操作に割り当てることができます。</p>
+<figure class="shot"><img src="img/prefs_shortcut_conflict.png?v=5753a141" alt="キーが重複したショートカット" width="341" height="191" loading="lazy">
+<figcaption>「消しゴム」に、「ペイント」と同じキー「B」を割り当てた後。</figcaption></figure>
+<p>重複したままでも保存されます。</p>
+</section>
+<h2 id="unity">Unity の Preferences</h2>
+<section class="item">
+<h3 id="unity-preferences">プロジェクト読み込み</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd>Unity の Edit ＞ Preferences ＞ Mesh Painter</dd></div>
+</dl>
+<p>Unity の Preferences で、Mesh Painter の GPU メモリの上限を変更する項目です。</p>
+<figure class="shot"><img src="img/prefs_unity_preferences.png?v=f1e8520c" alt="Unity の Preferences の Mesh Painter のページ" width="527" height="751" loading="lazy">
+<figcaption>Unity の Preferences で「Mesh Painter」を選択したところ。</figcaption></figure>
+<p>「プロジェクト読み込み」の見出しの下の「GPUメモリ上限 (MiB)」のスライダーで変更します。<br>「設定」ウィンドウの「<a href="#gpu-limit">GPUメモリ上限 (MiB)</a>」と同じ値で、一方を変更すると、もう一方も同じ値になります。<br>Mesh Painter のウィンドウを開いていないときにも変更できます。</p>
+</section>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#settings-window">設定ウィンドウ</a></li>
+<li class="l3"><a href="#setup-settings">描画開始前の「設定」</a></li>
+<li class="l2"><a href="#profile">設定プロファイル</a></li>
+<li class="l3"><a href="#profile-copy">プロファイルをコピー</a></li>
+<li class="l3"><a href="#profile-paste">プロファイルを貼り付け</a></li>
+<li class="l3"><a href="#initialize-ui">UIを初期化</a></li>
+<li class="l2"><a href="#general">表示と動作</a></li>
+<li class="l3"><a href="#language">言語</a></li>
+<li class="l3"><a href="#first-language-choice">初回の言語選択ウィンドウ</a></li>
+<li class="l3"><a href="#ui-scale">UIサイズ</a></li>
+<li class="l3"><a href="#confirm-layer-delete">レイヤー削除の確認</a></li>
+<li class="l3"><a href="#confirm-pending-undo">取り消し・やり直しの確認</a></li>
+<li class="l3"><a href="#undo-memory">取り消し履歴メモリ (MiB)</a></li>
+<li class="l3"><a href="#gpu-limit">GPUメモリ上限 (MiB)</a></li>
+<li class="l3"><a href="#tool-descriptions">ツール説明を表示</a></li>
+<li class="l3"><a href="#pen-press-hold">長押し右クリック無効</a></li>
+<li class="l3"><a href="#transparency-checker">透過部: チェッカー</a></li>
+<li class="l3"><a href="#show-grid">グリッド線を表示</a></li>
+<li class="l3"><a href="#grid-spacing">グリッド間隔 (px)</a></li>
+<li class="l2"><a href="#maintenance">メンテナンス</a></li>
+<li class="l3"><a href="#maintenance-initialize-all">すべての設定を初期化</a></li>
+<li class="l3"><a href="#maintenance-restore-paint">ペイントブラシをバックアップから復元</a></li>
+<li class="l3"><a href="#maintenance-restore-eraser">消しゴムをバックアップから復元</a></li>
+<li class="l3"><a href="#maintenance-restore-blur">ぼかしをバックアップから復元</a></li>
+<li class="l2"><a href="#support">サポート</a></li>
+<li class="l3"><a href="#support-copy-info">サポート用情報をコピー</a></li>
+<li class="l3"><a href="#support-open-page">サポートページを開く</a></li>
+<li class="l3"><a href="#version-label">版の表示</a></li>
+<li class="l3"><a href="#error-copy-details">詳細をコピー</a></li>
+<li class="l2"><a href="#shortcut-editor">ショートカット</a></li>
+<li class="l3"><a href="#shortcut-assign">割り当ての変更</a></li>
+<li class="l3"><a href="#shortcut-search">検索</a></li>
+<li class="l3"><a href="#shortcut-unassign">割り当ての解除</a></li>
+<li class="l3"><a href="#shortcut-restore-default">既定に戻す</a></li>
+<li class="l3"><a href="#shortcut-keys">割り当てられるキー</a></li>
+<li class="l3"><a href="#shortcut-conflict">重複</a></li>
+<li class="l2"><a href="#unity">Unity の Preferences</a></li>
+<li class="l3"><a href="#unity-preferences">プロジェクト読み込み</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

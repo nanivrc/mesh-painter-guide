@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>表示と重ね方 | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-4">レイヤー</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg>表示と重ね方</h1>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#items">項目</a></li>
+<li class="l3"><a href="#visibility">表示</a></li>
+<li class="l3"><a href="#opacity">不透明度</a></li>
+<li class="l3"><a href="#blend-mode">合成モード</a></li>
+<li class="l3"><a href="#clipping">クリッピング</a></li>
+<li class="l3"><a href="#reference-only">参照のみ</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<h2 id="items">項目</h2>
+<section class="item">
+<h3 id="visibility">表示</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>表示 / 非表示</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-9">レイヤー</a> ＞ 一覧</dd></div>
+</dl>
+<p>目のアイコンをクリックすると、レイヤーの表示と非表示が切り替わります。<br>フォルダーの目のアイコンをクリックすると、中のレイヤーのすべてが、まとめて表示または非表示になります。<br>複数の行を選択しているときは、右クリックメニューの「表示」「非表示」で、選択したレイヤーとフォルダーをまとめて切り替えられます。</p>
+</section>
+<section class="item">
+<h3 id="opacity">不透明度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜100%（1% 刻み）</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-9">レイヤー</a> ＞ 設定欄</dd></div>
+</dl>
+<p>レイヤーの全体の濃さです。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">不透明度 100%</div><img src="img/lyr_base.png?v=ebb4abbe" alt="不透明度 100%" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">不透明度 50%</div><img src="img/lyr_opacity_50.png?v=901ad830" alt="不透明度 50%" width="382" height="212" loading="lazy"></div></div>
+<figcaption>上の赤い波線のレイヤーの不透明度を変えたとき</figcaption></figure>
+<p>フィルターレイヤー（グラデーションマップを除く）では、「不透明度」の代わりに「<a href="le-filter.html#filter-strength">強度</a>」を設定します。</p>
+</section>
+<section class="item">
+<h3 id="blend-mode">合成モード</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>20 種</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-9">レイヤー</a> ＞ 設定欄</dd></div>
+<div>
+<dt>対象</dt>
+<dd>テキストレイヤー以外</dd></div>
+</dl>
+<p>このレイヤーより下のレイヤーをすべて重ねた色（下の色）へ、レイヤーの色を重ねる方法です。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">合成モード「通常」</div><img src="img/lyr_base.png?v=ebb4abbe" alt="合成モード「通常」" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">合成モード「乗算」</div><img src="img/lyr_blend_multiply.png?v=180af335" alt="合成モード「乗算」" width="382" height="212" loading="lazy"></div></div>
+<figcaption>青い帯のレイヤーの上に、赤い波線のレイヤーを重ねたとき</figcaption></figure>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>合成モード</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr id="blend-normal"><th scope="row">通常</th><td>レイヤーの色が、そのまま下の色の上に重なります。</td></tr>
+<tr id="blend-multiply"><th scope="row">乗算</th><td>下の色とレイヤーの色を掛け合わせます。重ねるほど暗くなります。レイヤーの白い部分は下の色のまま、黒い部分は黒になります。</td></tr>
+<tr id="blend-screen"><th scope="row">スクリーン</th><td>下の色とレイヤーの色を、それぞれ反転して掛け合わせ、反転します。重ねるほど明るくなります。レイヤーの黒い部分は下の色のまま、白い部分は白になります。</td></tr>
+<tr id="blend-add"><th scope="row">加算</th><td>下の色に、レイヤーの色を足します。スクリーンより強く明るくなり、明るい部分は白になります。レイヤーの黒い部分は下の色のままです。</td></tr>
+<tr id="blend-overlay"><th scope="row">オーバーレイ</th><td>下の色が暗い部分では乗算、明るい部分ではスクリーンの結果になります。下の色の明暗を保ったまま、明るい部分はより明るく、暗い部分はより暗くなります。レイヤーの 50% の灰色の部分は下の色のままです。</td></tr>
+<tr id="blend-divide"><th scope="row">除算</th><td>下の色を、レイヤーの色で割ります。レイヤーの色が暗いほど、明るくなります。レイヤーの白い部分は下の色のままです。</td></tr>
+<tr id="blend-darken"><th scope="row">比較(暗)</th><td>赤、緑、青のそれぞれで、下の色とレイヤーの色のうち、暗い方の値になります。</td></tr>
+<tr id="blend-lighten"><th scope="row">比較(明)</th><td>赤、緑、青のそれぞれで、下の色とレイヤーの色のうち、明るい方の値になります。</td></tr>
+<tr id="blend-subtract"><th scope="row">減算</th><td>下の色から、レイヤーの色を引きます。レイヤーの色が明るいほど、暗くなります。レイヤーの黒い部分は下の色のままです。</td></tr>
+<tr id="blend-difference"><th scope="row">差の絶対値</th><td>下の色とレイヤーの色の差になります。同じ色の部分は黒になります。レイヤーの黒い部分は下の色のまま、白い部分は下の色を反転した色になります。</td></tr>
+<tr id="blend-soft-light"><th scope="row">ソフトライト</th><td>レイヤーの色が 50% の灰色より明るい部分では下の色が明るく、暗い部分では下の色が暗くなります。変化はハードライトより弱く、レイヤーの白や黒の部分でも、下の色は白や黒になりません。</td></tr>
+<tr id="blend-hard-light"><th scope="row">ハードライト</th><td>レイヤーの色が暗い部分では乗算、明るい部分ではスクリーンの結果になります。レイヤーの 50% の灰色の部分は下の色のままです。</td></tr>
+<tr id="blend-hue"><th scope="row">色相</th><td>レイヤーの色相と、下の色の彩度と輝度を合わせた色になります。</td></tr>
+<tr id="blend-saturation"><th scope="row">彩度</th><td>レイヤーの彩度と、下の色の色相と輝度を合わせた色になります。</td></tr>
+<tr id="blend-color"><th scope="row">カラー</th><td>レイヤーの色相と彩度と、下の色の輝度を合わせた色になります。下の色の明暗を保ったまま、色合いを替えます。</td></tr>
+<tr id="blend-luminosity"><th scope="row">輝度</th><td>レイヤーの輝度と、下の色の色相と彩度を合わせた色になります。</td></tr>
+<tr id="blend-color-burn"><th scope="row">焼き込みカラー</th><td>レイヤーの色が暗いほど、下の色が暗くなり、明暗の差が強くなります。レイヤーの白い部分は下の色のままです。</td></tr>
+<tr id="blend-color-dodge"><th scope="row">覆い焼きカラー</th><td>レイヤーの色が明るいほど、下の色が明るくなり、明暗の差が強くなります。レイヤーの黒い部分は下の色のままです。</td></tr>
+<tr id="blend-exclusion"><th scope="row">除外</th><td>差の絶対値に近い結果で、明暗の差が弱くなります。レイヤーの黒い部分は下の色のまま、白い部分は下の色を反転した色、50% の灰色の部分は灰色になります。</td></tr>
+<tr id="blend-linear-burn"><th scope="row">リニアバーン</th><td>下の色とレイヤーの色を足して、白の分を引きます。乗算より強く暗くなります。レイヤーの白い部分は下の色のままです。</td></tr>
+</tbody>
+</table></div>
+<div class="gallery">
+<figure><img src="img/blend_normal.png?v=f73aa383" alt="合成モード「通常」" width="340" height="161" loading="lazy">
+<figcaption>通常</figcaption></figure>
+<figure><img src="img/blend_multiply.png?v=43b577f8" alt="合成モード「乗算」" width="340" height="161" loading="lazy">
+<figcaption>乗算</figcaption></figure>
+<figure><img src="img/blend_screen.png?v=2f491301" alt="合成モード「スクリーン」" width="340" height="161" loading="lazy">
+<figcaption>スクリーン</figcaption></figure>
+<figure><img src="img/blend_add.png?v=89d50938" alt="合成モード「加算」" width="340" height="161" loading="lazy">
+<figcaption>加算</figcaption></figure>
+<figure><img src="img/blend_overlay.png?v=1b56d477" alt="合成モード「オーバーレイ」" width="340" height="161" loading="lazy">
+<figcaption>オーバーレイ</figcaption></figure>
+<figure><img src="img/blend_divide.png?v=172cc39b" alt="合成モード「除算」" width="340" height="161" loading="lazy">
+<figcaption>除算</figcaption></figure>
+<figure><img src="img/blend_darken.png?v=f94c3c0e" alt="合成モード「比較(暗)」" width="340" height="161" loading="lazy">
+<figcaption>比較(暗)</figcaption></figure>
+<figure><img src="img/blend_lighten.png?v=0240d47d" alt="合成モード「比較(明)」" width="340" height="161" loading="lazy">
+<figcaption>比較(明)</figcaption></figure>
+<figure><img src="img/blend_subtract.png?v=fa23f594" alt="合成モード「減算」" width="340" height="161" loading="lazy">
+<figcaption>減算</figcaption></figure>
+<figure><img src="img/blend_difference.png?v=82814386" alt="合成モード「差の絶対値」" width="340" height="161" loading="lazy">
+<figcaption>差の絶対値</figcaption></figure>
+<figure><img src="img/blend_softlight.png?v=a02a181b" alt="合成モード「ソフトライト」" width="340" height="161" loading="lazy">
+<figcaption>ソフトライト</figcaption></figure>
+<figure><img src="img/blend_hardlight.png?v=47c60338" alt="合成モード「ハードライト」" width="340" height="161" loading="lazy">
+<figcaption>ハードライト</figcaption></figure>
+<figure><img src="img/blend_hue.png?v=fc77074e" alt="合成モード「色相」" width="340" height="161" loading="lazy">
+<figcaption>色相</figcaption></figure>
+<figure><img src="img/blend_saturation.png?v=2e813fb4" alt="合成モード「彩度」" width="340" height="161" loading="lazy">
+<figcaption>彩度</figcaption></figure>
+<figure><img src="img/blend_color.png?v=8632de0a" alt="合成モード「カラー」" width="340" height="161" loading="lazy">
+<figcaption>カラー</figcaption></figure>
+<figure><img src="img/blend_luminosity.png?v=50d81476" alt="合成モード「輝度」" width="340" height="161" loading="lazy">
+<figcaption>輝度</figcaption></figure>
+<figure><img src="img/blend_colorburn.png?v=b961204d" alt="合成モード「焼き込みカラー」" width="340" height="161" loading="lazy">
+<figcaption>焼き込みカラー</figcaption></figure>
+<figure><img src="img/blend_colordodge.png?v=da9fd608" alt="合成モード「覆い焼きカラー」" width="340" height="161" loading="lazy">
+<figcaption>覆い焼きカラー</figcaption></figure>
+<figure><img src="img/blend_exclusion.png?v=f5e78c16" alt="合成モード「除外」" width="340" height="161" loading="lazy">
+<figcaption>除外</figcaption></figure>
+<figure><img src="img/blend_linearburn.png?v=430e1a10" alt="合成モード「リニアバーン」" width="340" height="161" loading="lazy">
+<figcaption>リニアバーン</figcaption></figure></div>
+<p class="gallery-cap">下はアバターの顔のテクスチャ、上は橙と青緑の帯のレイヤー。上のレイヤーの合成モードだけを変えたとき</p>
+<p>フォルダーの合成モードには、この 20 種に「<a href="layer-folders.html#folder-blend-mode">通過</a>」が加わります。</p>
+</section>
+<section class="item">
+<h3 id="clipping">クリッピング</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-9">レイヤー</a></dd></div>
+</dl>
+<p>オンにすると、レイヤーが、すぐ下のレイヤーに描かれている範囲の中にだけ表示されます。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">クリッピング オフ</div><img src="img/lyr_clip_off.png?v=37855e6b" alt="クリッピング オフ" width="382" height="127" loading="lazy"></div>
+<div>
+<div class="pair-label">クリッピング オン</div><img src="img/lyr_clip_on.png?v=db60cfa5" alt="クリッピング オン" width="382" height="127" loading="lazy"></div></div>
+<figcaption>細い青い帯のレイヤーの上に、はみ出す赤い波線のレイヤーを重ね、上のレイヤーをクリッピングにしたとき。下の青い帯の範囲だけに表示される</figcaption></figure>
+<ul>
+<li>クリッピングがオンのレイヤーを続けて重ねると、そのすべてが、並びのすぐ下にある、クリッピングがオフのレイヤーの範囲の中に表示されます。</li>
+<li>フォルダーのすぐ上のレイヤーでオンにすると、フォルダーの中のレイヤーをまとめた範囲の中に表示されます。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="reference-only">参照のみ</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-9">レイヤー</a></dd></div>
+</dl>
+<p>下絵や見本として表示するだけのレイヤーにする設定です。オンにすると、次のようになります。</p>
+<ul>
+<li>3Dビューと2Dビューでは、不透明度を半分にして表示されます。</li>
+<li>PNG の保存、PSD の書き出し、RGBA 分解 PNG の出力には含まれません（<a href="save.html">保存</a>）。</li>
+<li>描画、塗りつぶし、色調補正、一括ぼかし、結合の対象になりません。</li>
+<li>「<a href="layer-locks.html#edit-lock">編集ロック</a>」も、同時にオンになります。</li>
+</ul>
+</section>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="layers.html">レイヤー</a>：追加、削除、並べ替え、結合</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#items">項目</a></li>
+<li class="l3"><a href="#visibility">表示</a></li>
+<li class="l3"><a href="#opacity">不透明度</a></li>
+<li class="l3"><a href="#blend-mode">合成モード</a></li>
+<li class="l3"><a href="#clipping">クリッピング</a></li>
+<li class="l3"><a href="#reference-only">参照のみ</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

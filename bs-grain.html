@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>質感 | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-3">ブラシ</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg>質感</h1>
+<dl class="facts">
+<div>
+<dt>対象</dt>
+<dd>ブラシ、消しゴム、ぼかし / 指先</dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#image">質感画像</a></li>
+<li class="l3"><a href="#grain-image">質感画像</a></li>
+<li class="l3"><a href="#builtin-paper">内蔵紙質</a></li>
+<li class="l3"><a href="#pattern-gallery">パターンギャラリー</a></li>
+<li class="l2"><a href="#texture">配置と濃淡</a></li>
+<li class="l3"><a href="#grain-placement">配置</a></li>
+<li class="l3"><a href="#grain-apply">適用方法</a></li>
+<li class="l3"><a href="#grain-strength">質感濃度</a></li>
+<li class="l3"><a href="#grain-min">最小の深さ</a></li>
+<li class="l3"><a href="#grain-tooth">深さ</a></li>
+<li class="l3"><a href="#grain-contrast">質感コントラスト</a></li>
+<li class="l3"><a href="#grain-invert">質感反転</a></li>
+<li class="l2"><a href="#tile">タイル</a></li>
+<li class="l3"><a href="#grain-size-unit">単位</a></li>
+<li class="l3"><a href="#grain-fixed-size">固定サイズ (px)</a></li>
+<li class="l3"><a href="#grain-scale">質感倍率</a></li>
+<li class="l3"><a href="#grain-rotation">質感回転</a></li>
+<li class="l3"><a href="#grain-rotation-random">質感回転ランダム</a></li>
+<li class="l3"><a href="#grain-scale-random">質感倍率ランダム</a></li>
+<li class="l3"><a href="#grain-position-random">質感位置ランダム</a></li>
+<li class="l3"><a href="#grain-position">質感位置</a></li>
+<li class="l3"><a href="#grain-offset-per-stroke">ずらし</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<h2 id="image">質感画像</h2>
+<figure class="shot"><img src="img/bs_grain.png?v=89e063c0" alt="「質感」の区分を開いたブラシ設定ウィンドウ" width="359" height="560" loading="lazy"></figure>
+<section class="item">
+<h3 id="grain-image">質感画像</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>画像</dd></div>
+</dl>
+<p>線に重ねる濃淡の画像です。欄をクリックして、プロジェクトの中の画像を選択します。<br>画像の不透明度（アルファ）が濃淡として使用され、不透明な部分ほど線が濃く、透明な部分ほど線が薄くなります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>空</span><span>斜線</span><span>市松</span></div><img src="img/fx/bs-grain__grain-image.png?v=f5e2753b" alt="空、斜線、市松 の線の比較" width="399" height="319" loading="lazy"></div>
+<figcaption>ペン、サイズ 100、「配置」が「固定配置」、固定サイズ 128 の線。「質感画像」だけを替えています。</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="builtin-paper">内蔵紙質</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>使わない(画像指定) / 細目 / 水彩紙 / 中目 / 荒目 / キャンバス / 和紙</dd></div>
+</dl>
+<p>内蔵の紙の目の画像を、質感画像に指定します。<br>紙を選択すると、質感画像がその紙の画像になり、あわせて次の項目が変更されます。<br>「使わない(画像指定)」を選択すると、質感画像が空になります。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>項目</th><th>変更後の値</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">配置</th><td>固定配置</td></tr>
+<tr><th scope="row">単位</th><td>px</td></tr>
+<tr><th scope="row">固定サイズ (px)</th><td>細目 24、水彩紙 32、中目 40、荒目 64、キャンバス 48、和紙 96</td></tr>
+<tr><th scope="row">適用方法</th><td>透明度</td></tr>
+<tr><th scope="row">深さ</th><td>0 のときだけ、0.3 になります。</td></tr>
+</tbody>
+</table></div>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>使わない(画像指定)</span><span>細目</span><span>水彩紙</span><span>中目</span><span>荒目</span><span>キャンバス</span><span>和紙</span></div><img src="img/fx/bs-grain__builtin-paper.png?v=7eb58764" alt="使わない(画像指定)、細目、水彩紙、中目、荒目、キャンバス、和紙 の線の比較" width="399" height="381" loading="lazy"></div>
+<figcaption>ペン、サイズ 100、硬さ 1 の線。紙を選択したときと同じ設定（固定配置、px、固定サイズ、透明度、深さ 0.3）にしています。</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="pattern-gallery">パターンギャラリー</h3>
+<p>柄の画像の一覧です。<br>内蔵の「チェック」「ストライプ」「斜線」「市松」「トーン (水玉)」と、<a href="tool-pattern.html">パターン</a>のツールで使用するパターン画像のフォルダーにある画像から、柄を選択します。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">質感画像が ClothTip のパターンギャラリー</div><img src="img/bs-grain_pattern_before.png?v=7af72740" alt="質感画像が ClothTip のパターンギャラリー" width="240" height="373" loading="lazy"></div>
+<div>
+<div class="pair-label">「斜線」の行を選択した後のパターンギャラリー</div><img src="img/bs-grain_pattern_after.png?v=c402a4bd" alt="「斜線」の行を選択した後のパターンギャラリー" width="240" height="373" loading="lazy"></div></div>
+<figcaption>質感画像が ClothTip のブラシで、「斜線」の行をクリックしたとき。質感画像が PatternDiagonal に替わり、「斜線」の行が強調される</figcaption></figure>
+<p>一覧の行をクリックすると、その画像が質感画像になります。行を右クリックして「質感へ適用」を選択したときも、同じ結果になります。</p>
+<p>適用すると、あわせて次の項目が変更されます。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>項目</th><th>変更後の値</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">配置</th><td>固定配置</td></tr>
+<tr><th scope="row">単位</th><td>px</td></tr>
+<tr><th scope="row">固定サイズ (px)</th><td>その柄に設定されている大きさ</td></tr>
+<tr><th scope="row">適用方法</th><td>透明度</td></tr>
+<tr><th scope="row">質感濃度</th><td>1</td></tr>
+<tr><th scope="row">最小の深さ、深さ、質感コントラスト</th><td>0</td></tr>
+<tr><th scope="row">質感反転</th><td>オフ</td></tr>
+</tbody>
+</table></div>
+</section>
+<h2 id="texture">配置と濃淡</h2>
+<figure class="shot"><img src="img/bs_grain_2.png?v=5f50e598" alt="「質感」の区分の、配置、濃淡、タイルの項目" width="359" height="560" loading="lazy"></figure>
+<p>質感画像を、線のどこへ、どのように重ねるかの項目です。この章と次の章の項目は、質感画像を指定しているときに操作できます。</p>
+<section class="item">
+<h3 id="grain-placement">配置</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>スタンプ / 固定配置 / テクスチャ / ストローク</dd></div>
+</dl>
+<p>質感画像を、線のどこを基準にして重ねるかを選択します。<br>「スタンプ」以外では、質感画像をタイルとして敷き詰めます。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>選択肢</th><th>質感の重なり方</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">スタンプ</th><td><a href="bs-ink.html">スタンプ</a>1個ごとに、ペン先の大きさに合わせた質感画像1枚を重ねます。質感はペン先と一緒に移動するため、スタンプの間隔が狭いブラシでは、質感がずれながら重なります。</td></tr>
+<tr><th scope="row">固定配置</th><td>質感画像を、テクスチャの上の決まった位置に敷き詰めます。紙の上に描いたように、線を描いた場所に、その位置の質感が現れます。タイルより広い範囲で、濃さにゆるやかなむらが加わります。</td></tr>
+<tr><th scope="row">テクスチャ</th><td>「固定配置」と同じく、テクスチャの上に敷き詰めます。濃さのむらは加わりません。「タイル」のランダムの項目は、タイルごとではなく、スタンプ1個ごとに変わります。</td></tr>
+<tr><th scope="row">ストローク</th><td>タイルを、ペン先の向き（「ペン先」の区分の「<a href="bs-tip.html#tip-angle">角度</a>」と「<a href="bs-tip.html#angle-mode">角度制御</a>」）に合わせて回転させて敷き詰めます。「角度制御」が「ストローク方向」のブラシでは、質感の向きが線の向きに沿います。</td></tr>
+</tbody>
+</table></div>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>スタンプ</span><span>固定配置</span></div><img src="img/fx/bs-grain__grain-placement.png?v=8174a22e" alt="スタンプ、固定配置 の線の比較" width="399" height="255" loading="lazy"></div>
+<figcaption>布目の画像を質感画像にしたブラシ（布目ブラシ）。サイズ 200、硬さ 0.9、固定サイズ 192</figcaption></figure>
+<div class="box note"><span class="box-label">補足</span>
+<div>
+<p>3Dビューでの描画では、「スタンプ」と「テクスチャ」も、「固定配置」と同じ方法で、テクスチャの上に敷き詰めたタイルとして重なります。</p></div></div>
+</section>
+<section class="item">
+<h3 id="grain-apply">適用方法</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>透明度 / 濃度 / 減算 / 輪郭（ぼかし / 指先の設定では、透明度 / 減算 / 輪郭）</dd></div>
+</dl>
+<p>質感の濃淡を、線の濃さにどう反映するかを選択します。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>選択肢</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">透明度</th><td>線の濃さに、質感の濃さを掛けます。質感の薄い部分は、線の中央でも縁でも、同じ割合で薄くなります。</td></tr>
+<tr><th scope="row">減算</th><td>線の濃さから、質感の薄さの分を引きます。最も濃く塗られた部分では「透明度」と同じ結果になります。線の縁や、筆圧で薄くなった部分のように、もともと薄い部分ほど、質感の薄い場所が大きく抜け、完全に抜ける範囲が広がります。</td></tr>
+<tr><th scope="row">輪郭</th><td>線の、半透明になっている縁の帯にだけ、質感を掛けます。濃く塗られた線の中央には、質感が現れません。「硬さ」が 1 に近く、縁の帯が狭いブラシでは、質感はほとんど現れません。</td></tr>
+</tbody>
+</table></div>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>透明度</span><span>減算</span><span>輪郭</span></div><img src="img/fx/bs-grain__grain-apply.png?v=26147931" alt="透明度、減算、輪郭 の線の比較" width="399" height="319" loading="lazy"></div>
+<figcaption>硬さ 0.2 の、縁がぼやけたブラシ（布目ブラシ）</figcaption></figure>
+<details class="off">
+<summary><span class="off-label">v1.0.5 では、動作保証の対象外です。</span><span class="off-open">説明を表示</span></summary>
+<p>「濃度」：「透明度」と同じ結果になります。</p>
+</details>
+</section>
+<section class="item">
+<h3 id="grain-strength">質感濃度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜1</dd></div>
+</dl>
+<p>質感を線に反映する度合いです。<br>1 で、質感の濃淡がそのまま線に重なります。値が小さいほど、質感の薄い部分にも色が付いて、質感が目立たなくなります。0 では、質感は線に現れません。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>0.5</span><span>1</span></div><img src="img/fx/bs-grain__grain-strength.png?v=1ea28259" alt="0、0.5、1 の線の比較" width="399" height="319" loading="lazy"></div></figure>
+</section>
+<section class="item">
+<h3 id="grain-min">最小の深さ</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜1</dd></div>
+</dl>
+<p>質感の最も薄い部分に与える濃さの下限です。<br>0 では、質感画像の透明な部分で、線が完全に抜けます。値が大きいほど、薄い部分が底上げされて、質感の濃淡の差が小さくなります。1 では、質感の目は線に現れません。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>0.5</span><span>1</span></div><img src="img/fx/bs-grain__grain-min.png?v=786b184d" alt="0、0.5、1 の線の比較" width="399" height="319" loading="lazy"></div></figure>
+</section>
+<section class="item">
+<h3 id="grain-tooth">深さ</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜1</dd></div>
+</dl>
+<p>質感の濃淡を、塗られる部分と抜ける部分の2つに分ける境目の濃さです。紙の目の谷に、色が乗らない様子を作ります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>0.4</span><span>0.7</span></div><img src="img/fx/bs-grain__grain-tooth.png?v=835ef053" alt="0、0.4、0.7 の線の比較" width="399" height="357" loading="lazy"></div>
+<figcaption>ブラシの「布目ブラシ」。サイズ 200、硬さ 0.9、固定サイズ 192 の線</figcaption></figure>
+<ul>
+<li>0 では、分けません。質感画像の濃淡がそのまま使用されます。</li>
+<li>0 より大きい値では、質感画像の濃さが「深さ」の値より濃い部分は塗られ、薄い部分は抜けます。</li>
+<li>値が大きいほど、抜ける部分が広くなり、線がかすれます。</li>
+</ul>
+<p>筆圧や速度で「深さ」を変化させる設定は、<a href="bs-dynamics.html">ダイナミクス</a>の区分にあります。</p>
+</section>
+<section class="item">
+<h3 id="grain-contrast">質感コントラスト</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>-1〜1</dd></div>
+</dl>
+<p>質感画像の濃淡の差の強さです。<br>値が大きいほど、濃い部分はより濃く、薄い部分はより薄くなり、質感の目が明瞭になります。値が小さいほど、濃淡の差が小さくなり、質感が平らになります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>-1</span><span>-0.5</span><span>0</span></div><img src="img/fx/bs-grain__grain-contrast.png?v=450e3217" alt="-1、-0.5、0 の線の比較" width="399" height="357" loading="lazy"></div>
+<figcaption>ブラシの「布目ブラシ」。サイズ 200、硬さ 0.9、固定サイズ 192 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="grain-invert">質感反転</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+</dl>
+<p>オンにすると、質感画像の濃い部分と薄い部分が入れ替わります。画像の不透明な部分で線が抜け、透明な部分が塗られます。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>オフ</span><span>オン</span></div><img src="img/fx/bs-grain__grain-invert.png?v=1dbf5106" alt="オフ、オン の線の比較" width="399" height="212" loading="lazy"></div></figure>
+</section>
+<h2 id="tile">タイル</h2>
+<p>質感画像の1枚（タイル）の大きさと並べ方を設定する項目です。「配置」が「スタンプ」以外のときに使います。</p>
+<section class="item">
+<h3 id="grain-size-unit">単位</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>ブラシ比 / px</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「配置」が「スタンプ」以外のとき</dd></div>
+</dl>
+<p>タイルの大きさの指定の方法です。</p>
+<ul>
+<li>ブラシ比：タイルの1辺が、「<a href="bs-size.html#size">サイズ (px)</a>」に「<a href="#grain-scale">質感倍率</a>」を掛けた長さになります。ブラシのサイズを変更すると、質感の目の大きさも変わります。</li>
+<li>px：タイルの1辺が「<a href="#grain-fixed-size">固定サイズ (px)</a>」の長さになります。ブラシのサイズを変更しても、質感の目の大きさは変わりません。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>ブラシ比 1、サイズ 60</span><span>ブラシ比 1、サイズ 120</span><span>px 128、サイズ 60</span><span>px 128、サイズ 120</span></div><img src="img/fx/bs-grain__grain-size-unit.png?v=22fc23a1" alt="ブラシ比 1、サイズ 60、ブラシ比 1、サイズ 120、px 128、サイズ 60、px 128、サイズ 120 の線の比較" width="399" height="382" loading="lazy"></div>
+<figcaption>斜線の画像を質感画像にしたブラシ（ペン）、硬さ 1、「配置」が「固定配置」の線。「単位」とサイズだけを替えています。</figcaption></figure>
+<div class="box note"><span class="box-label">補足</span>
+<div>
+<p>3Dビューで、「配置」が「ストローク」のブラシで描画するとき、単位が「px」でも、タイルの1辺はペン先の直径と同じ長さになります。</p></div></div>
+</section>
+<section class="item">
+<h3 id="grain-fixed-size">固定サイズ (px)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>1〜512</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「単位」が「px」のとき</dd></div>
+</dl>
+<p>タイルの1辺の長さです。テクスチャのピクセル数で指定します。値が大きいほど、質感の目が大きくなります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>64</span><span>128</span><span>256</span></div><img src="img/fx/bs-grain__grain-fixed-size.png?v=4156e6ca" alt="64、128、256 の線の比較" width="399" height="357" loading="lazy"></div>
+<figcaption>ブラシの「布目ブラシ」。サイズ 200、硬さ 0.9 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="grain-scale">質感倍率</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0.05〜8</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「単位」が「ブラシ比」のとき</dd></div>
+</dl>
+<p>タイルの1辺の長さを、「サイズ (px)」に対する倍率で指定します。<br>1 で、タイルの1辺が「サイズ (px)」と同じ長さになります。値が小さいほど、質感の目が細かくなります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0.25</span><span>0.5</span><span>1</span></div><img src="img/fx/bs-grain__grain-scale.png?v=1f9dc717" alt="0.25、0.5、1 の線の比較" width="399" height="357" loading="lazy"></div>
+<figcaption>ブラシの「布目ブラシ」。サイズ 200、硬さ 0.9、単位「ブラシ比」の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="grain-rotation">質感回転</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>-180〜180（度）</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「配置」が「スタンプ」以外のとき</dd></div>
+</dl>
+<p>敷き詰めたタイル全体を回転させる角度です。質感の目の向きが変わります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>35</span><span>90</span></div><img src="img/fx/bs-grain__grain-rotation.png?v=bf78c670" alt="0、35、90 の線の比較" width="399" height="357" loading="lazy"></div>
+<figcaption>ブラシの「布目ブラシ」。サイズ 200、硬さ 0.9、固定サイズ 192 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="grain-rotation-random">質感回転ランダム</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜180（度）</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「配置」が「スタンプ」以外のとき</dd></div>
+</dl>
+<p>タイルの回転を、「質感回転」からずらす範囲です。プラスとマイナスの両側へ、指定した度数までの範囲でずれます。<br>「配置」が「固定配置」「ストローク」のときは、タイルの1枚ごとに、異なる角度になります。同じ画像の繰り返しが目立たなくなります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>20</span><span>90</span></div><img src="img/fx/bs-grain__grain-rotation-random.png?v=d690e14f" alt="0、20、90 の線の比較" width="399" height="357" loading="lazy"></div>
+<figcaption>ブラシの「布目ブラシ」。「配置」が「固定配置」、サイズ 200、硬さ 0.9、固定サイズ 192 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="grain-scale-random">質感倍率ランダム</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜1</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「配置」が「スタンプ」以外のとき</dd></div>
+</dl>
+<p>タイルの中の質感画像の大きさを変える範囲です。<br>0.3 を指定すると、質感画像の大きさが、0.7 倍から 1.3 倍の範囲で変わります。<br>「配置」が「固定配置」「ストローク」のときは、タイルの1枚ごとに、異なる大きさになります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>0.3</span><span>0.6</span></div><img src="img/fx/bs-grain__grain-scale-random.png?v=abe123d8" alt="0、0.3、0.6 の線の比較" width="399" height="357" loading="lazy"></div>
+<figcaption>ブラシの「布目ブラシ」。「配置」が「固定配置」、サイズ 200、硬さ 0.9、固定サイズ 192 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="grain-position-random">質感位置ランダム</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜1</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「配置」が「スタンプ」以外のとき</dd></div>
+</dl>
+<p>タイルの中の質感画像の位置を、縦と横へずらす範囲です。タイル1枚の大きさを 1 とした割合で指定します。<br>「配置」が「固定配置」「ストローク」のときは、タイルの1枚ごとに、異なる量でずれます。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>0.3</span><span>1</span></div><img src="img/fx/bs-grain__grain-position-random.png?v=d09375a3" alt="0、0.3、1 の線の比較" width="399" height="319" loading="lazy"></div>
+<figcaption>斜線の画像を質感画像にしたブラシ（ペン）。「配置」が「固定配置」、サイズ 100、硬さ 1、固定サイズ 128 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="grain-position">質感位置</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>横、縦それぞれ 0〜1</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「配置」が「スタンプ」以外のとき</dd></div>
+</dl>
+<p>敷き詰めたタイル全体を、横と縦へずらす量です。<br>タイル1枚の大きさを 1 とした割合で指定します。0.5 でタイルの半分だけずれ、1 は 0 と同じ位置になります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>横 0、縦 0</span><span>横 0.1、縦 0</span><span>横 0.2、縦 0</span></div><img src="img/fx/bs-grain__grain-position.png?v=afb2a633" alt="横 0、縦 0、横 0.1、縦 0、横 0.2、縦 0 の線の比較" width="399" height="319" loading="lazy"></div>
+<figcaption>斜線の画像を質感画像にしたブラシ（ペン）。「配置」が「固定配置」、サイズ 100、硬さ 1、固定サイズ 256 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="grain-offset-per-stroke">ずらし</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「配置」が「固定配置」のとき</dd></div>
+</dl>
+<p>線を1本描くごとに、質感の位置をずらすかどうかを切り替えます。</p>
+<ul>
+<li>オフ：質感はテクスチャの上の同じ位置に固定されます。線を重ねても、質感の目は同じ場所に現れます。</li>
+<li>オン：線を1本描くごとに、タイル全体の位置が、縦と横へランダムにずれます。同じ場所に線を重ねると、質感の目が線ごとにずれて重なり、塗り重ねた部分の目が埋まっていきます。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>オフ、1本</span><span>オフ、2本重ね</span><span>オン、2本重ね</span></div><img src="img/fx/bs-grain__grain-offset-per-stroke.png?v=2bfbcb60" alt="オフ、1本、オフ、2本重ね、オン、2本重ね の線の比較" width="399" height="319" loading="lazy"></div>
+<figcaption>荒目の紙の画像を質感画像にしたブラシ（ペン）、サイズ 70、硬さ 1 の線。「2本重ね」は、同じ位置に同じ線を2回描いたものです。</figcaption></figure>
+</section>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="bs-window.html">ブラシ設定ウィンドウ</a>：区分の一覧と、ブラシ設定ウィンドウの開き方。</li>
+<li><a href="bs-tip.html">ペン先</a>：ペン先画像にも、同じ「配置」とタイルの設定があります。ペン先画像は線の形を、質感画像は線の中の濃淡を決めます。</li>
+<li><a href="bs-dynamics.html">ダイナミクス</a>：筆圧や速度で、質感の現れ方を変化させます。</li>
+<li><a href="tool-pattern.html">パターン</a>：パターンギャラリーに並ぶ画像は、パターンのツールと共通です。</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#image">質感画像</a></li>
+<li class="l3"><a href="#grain-image">質感画像</a></li>
+<li class="l3"><a href="#builtin-paper">内蔵紙質</a></li>
+<li class="l3"><a href="#pattern-gallery">パターンギャラリー</a></li>
+<li class="l2"><a href="#texture">配置と濃淡</a></li>
+<li class="l3"><a href="#grain-placement">配置</a></li>
+<li class="l3"><a href="#grain-apply">適用方法</a></li>
+<li class="l3"><a href="#grain-strength">質感濃度</a></li>
+<li class="l3"><a href="#grain-min">最小の深さ</a></li>
+<li class="l3"><a href="#grain-tooth">深さ</a></li>
+<li class="l3"><a href="#grain-contrast">質感コントラスト</a></li>
+<li class="l3"><a href="#grain-invert">質感反転</a></li>
+<li class="l2"><a href="#tile">タイル</a></li>
+<li class="l3"><a href="#grain-size-unit">単位</a></li>
+<li class="l3"><a href="#grain-fixed-size">固定サイズ (px)</a></li>
+<li class="l3"><a href="#grain-scale">質感倍率</a></li>
+<li class="l3"><a href="#grain-rotation">質感回転</a></li>
+<li class="l3"><a href="#grain-rotation-random">質感回転ランダム</a></li>
+<li class="l3"><a href="#grain-scale-random">質感倍率ランダム</a></li>
+<li class="l3"><a href="#grain-position-random">質感位置ランダム</a></li>
+<li class="l3"><a href="#grain-position">質感位置</a></li>
+<li class="l3"><a href="#grain-offset-per-stroke">ずらし</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ペン先 | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-3">ブラシ</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg>ペン先</h1>
+<dl class="facts">
+<div>
+<dt>対象</dt>
+<dd>ブラシ、消しゴム、ぼかし / 指先</dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#shape">形と角度</a></li>
+<li class="l3"><a href="#tip-image">ペン先画像</a></li>
+<li class="l3"><a href="#angle-mode">角度制御</a></li>
+<li class="l3"><a href="#tip-angle">角度</a></li>
+<li class="l3"><a href="#roundness">真円率</a></li>
+<li class="l3"><a href="#tip-scale">ペン先拡大率</a></li>
+<li class="l3"><a href="#angle-jitter">角度ランダム</a></li>
+<li class="l2"><a href="#image">反転と2値化</a></li>
+<li class="l3"><a href="#flip-x">左右反転</a></li>
+<li class="l3"><a href="#flip-y">上下反転</a></li>
+<li class="l3"><a href="#flip-x-random">左右反転ランダム</a></li>
+<li class="l3"><a href="#flip-y-random">上下反転ランダム</a></li>
+<li class="l3"><a href="#binary-tip">ペン先を2値化</a></li>
+<li class="l3"><a href="#smooth-tip-boundary">先端境界をなめらかに</a></li>
+<li class="l3"><a href="#binary-threshold">2値しきい値</a></li>
+<li class="l2"><a href="#texture">配置と濃淡</a></li>
+<li class="l3"><a href="#tip-placement">配置</a></li>
+<li class="l3"><a href="#tip-texture-strength">テクスチャ濃度</a></li>
+<li class="l3"><a href="#tip-texture-min">最小の深さ</a></li>
+<li class="l3"><a href="#tip-texture-contrast">テクスチャコントラスト</a></li>
+<li class="l3"><a href="#tip-texture-invert">テクスチャ反転</a></li>
+<li class="l3"><a href="#tip-apply">適用方法</a></li>
+<li class="l2"><a href="#tile">タイル</a></li>
+<li class="l3"><a href="#tip-size-unit">単位</a></li>
+<li class="l3"><a href="#tip-fixed-size">固定サイズ (px)</a></li>
+<li class="l3"><a href="#tip-image-scale">画像倍率</a></li>
+<li class="l3"><a href="#tile-rotation">タイル回転</a></li>
+<li class="l3"><a href="#tile-rotation-random">タイル回転ランダム</a></li>
+<li class="l3"><a href="#tile-scale-random">タイル倍率ランダム</a></li>
+<li class="l3"><a href="#tile-position-random">タイル位置ランダム</a></li>
+<li class="l3"><a href="#tile-cell-clip">タイルを丸ごと描く</a></li>
+<li class="l3"><a href="#tile-position">タイル位置</a></li>
+<li class="l3"><a href="#tile-phase">基準</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<h2 id="shape">形と角度</h2>
+<figure class="shot"><img src="img/bs_tip.png?v=98997613" alt="「ペン先」の区分を開いたブラシ設定ウィンドウ" width="360" height="560" loading="lazy"></figure>
+<section class="item">
+<h3 id="tip-image">ペン先画像</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>画像</dd></div>
+</dl>
+<p>ペン先の形に使用する画像です。欄をクリックして、プロジェクトの中の画像を選択します。</p>
+<ul>
+<li>空のとき、ペン先は円になります。円の輪郭は「<a href="bs-size.html#hardness">硬さ</a>」、縦横の比は「<a href="#roundness">真円率</a>」で決まります。</li>
+<li>画像を指定すると、画像の不透明度（アルファ）がペン先の形になります。不透明な部分ほど濃く描画されます。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>空</span><span>ハートの画像</span></div><img src="img/fx/bs-tip__tip-image.png?v=3b829efd" alt="空、ハートの画像 の線の比較" width="399" height="212" loading="lazy"></div>
+<figcaption>ブラシの「ハートランダムスタンプ」、サイズ 40 の線。「ペン先画像」だけを替えています。</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="angle-mode">角度制御</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>固定 / ストローク方向 / スタンプごとランダム / ストロークごとランダム</dd></div>
+</dl>
+<p>ペン先の向きの決め方です。<br>向きは、ペン先画像を使用するブラシと、「真円率」が 1 未満のブラシで、線の見た目に現れます。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>選択肢</th><th>ペン先の向き</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">固定</th><td>「<a href="#tip-angle">角度</a>」の値のままです。線を曲げても、ペン先は回転しません。横長のペン先では、線の向きによって太さが変わります。</td></tr>
+<tr><th scope="row">ストローク方向</th><td>線の進む向きに「角度」を加えた向きです。線を曲げると、ペン先も線に沿って回転します。</td></tr>
+<tr><th scope="row">スタンプごとランダム</th><td>「角度」を中心に、「<a href="#angle-jitter">角度ランダム</a>」の範囲で、<a href="bs-ink.html">スタンプ</a>1個ごとに変わります。</td></tr>
+<tr><th scope="row">ストロークごとランダム</th><td>「角度」を中心に、「角度ランダム」の範囲で、線を1本描くごとに変わります。1本の線の中では変わりません。</td></tr>
+</tbody>
+</table></div>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>固定</span><span>ストローク方向</span><span>スタンプごとランダム</span></div><img src="img/fx/bs-tip__angle-mode.png?v=0363684d" alt="固定、ストローク方向、スタンプごとランダム の線の比較" width="399" height="357" loading="lazy"></div>
+<figcaption>横長のペン先（平筆）で描いた波線。「スタンプごとランダム」は「角度ランダム」が 180 のとき</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="tip-angle">角度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>-180〜180（度）</dd></div>
+</dl>
+<p>ペン先を回転させる角度です。<br>「角度制御」が「ストローク方向」のときは、線の進む向きに加える角度になります。</p>
+<p>「<a href="bs-dual.html">デュアル</a>」の先端と、「配置」が「ストローク」の柄も、ここで決まったペン先の向きに合わせて回転します。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>45</span><span>90</span></div><img src="img/fx/bs-tip__tip-angle.png?v=a698f793" alt="0、45、90 の線の比較" width="399" height="319" loading="lazy"></div>
+<figcaption>横長のペン先（平筆）で、左から右へ描いた線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="roundness">真円率</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0.05〜1</dd></div>
+</dl>
+<p>円のペン先の、縦横の比です。1 で正円になり、値が小さいほど、一方向に細い楕円になります。<br>「角度」が 0 のとき、楕円は横の幅が狭く、縦に長い形になります。縦に引いた線が細くなり、横に引いた線の太さは変わりません。<br>楕円の向きは「角度」と「角度制御」で決まるため、線の向きによって太さが変わる線になります。</p>
+<p>「配置」が「スタンプ」以外のときは、柄を切り抜く円の形に反映されます。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>1</span><span>0.5</span><span>0.2</span></div><img src="img/fx/bs-tip__roundness.png?v=7769765f" alt="1、0.5、0.2 の線の比較" width="399" height="357" loading="lazy"></div>
+<figcaption>サイズ 50、「角度」が 90、「角度制御」が「固定」の波線</figcaption></figure>
+<details class="off">
+<summary><span class="off-label">v1.0.5 では、動作保証の対象外です。</span><span class="off-open">説明を表示</span></summary>
+<p>ペン先画像を使用し、「<a href="#tip-placement">配置</a>」が「スタンプ」のブラシでは、画像の形がそのまま使用され、真円率は線に反映されません。</p>
+</details>
+</section>
+<section class="item">
+<h3 id="tip-scale">ペン先拡大率</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>1〜3</dd></div>
+</dl>
+<p>ペン先を、「<a href="bs-size.html#size">サイズ (px)</a>」に拡大率を掛けた大きさで描画します。<br>2 にすると、サイズの 2 倍の太さの線になります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>1</span><span>2</span><span>3</span></div><img src="img/fx/bs-tip__tip-scale.png?v=281e1111" alt="1、2、3 の線の比較" width="399" height="319" loading="lazy"></div>
+<figcaption>サイズ 20 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="angle-jitter">角度ランダム</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜180（度）</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「角度制御」が「スタンプごとランダム」「ストロークごとランダム」のとき</dd></div>
+</dl>
+<p>ペン先の向きを変える範囲です。向きは、「角度」から、プラスとマイナスの両側へ、指定した度数までの範囲で変わります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>30</span><span>180</span></div><img src="img/fx/bs-tip__angle-jitter.png?v=5a52de57" alt="0、30、180 の線の比較" width="399" height="255" loading="lazy"></div>
+<figcaption>「角度制御」が「スタンプごとランダム」のとき</figcaption></figure>
+</section>
+<h2 id="image">反転と2値化</h2>
+<p>ペン先画像の向きを裏返す項目と、濃淡を2値にする項目です。この章の項目は、「ペン先画像」を指定しているときに操作できます。</p>
+<section class="item">
+<h3 id="flip-x">左右反転</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+</dl>
+<p>オンにすると、ペン先画像を左右に裏返して使用します。<br>「配置」が「スタンプ」以外のときは、並べる柄の1枚ずつが裏返ります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>オフ</span><span>オン</span></div><img src="img/fx/bs-tip__flip-x.png?v=fb11bfbd" alt="オフ、オン の線の比較" width="399" height="187" loading="lazy"></div>
+<figcaption>右向きの矢印のペン先画像、サイズ 60、間隔 1.5</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="flip-y">上下反転</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+</dl>
+<p>オンにすると、ペン先画像を上下に裏返して使用します。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>オフ</span><span>オン</span></div><img src="img/fx/bs-tip__flip-y.png?v=5787d09b" alt="オフ、オン の線の比較" width="399" height="170" loading="lazy"></div></figure>
+</section>
+<section class="item">
+<h3 id="flip-x-random">左右反転ランダム</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+</dl>
+<p>オンにすると、スタンプ1個ごとに、左右に裏返すかどうかが半分の確率で決まります。<br>「左右反転」がオンのときは、裏返した向きを基準にして、同じ確率で元の向きに戻ります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>オフ</span><span>オン</span></div><img src="img/fx/bs-tip__flip-x-random.png?v=9f089146" alt="オフ、オン の線の比較" width="399" height="187" loading="lazy"></div>
+<figcaption>右向きの矢印のペン先画像、サイズ 60、間隔 1.5</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="flip-y-random">上下反転ランダム</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+</dl>
+<p>オンにすると、スタンプ1個ごとに、上下に裏返すかどうかが半分の確率で決まります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>オフ</span><span>オン</span></div><img src="img/fx/bs-tip__flip-y-random.png?v=955090ce" alt="オフ、オン の線の比較" width="399" height="170" loading="lazy"></div></figure>
+</section>
+<section class="item">
+<h3 id="binary-tip">ペン先を2値化</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+</dl>
+<p>ペン先画像の濃淡の扱いです。</p>
+<ul>
+<li>オフ：画像の濃淡が線の濃淡になります。「<a href="bs-size.html#hardness">硬さ</a>」が 1 に近いほど、画像の薄い部分も濃く描画されます。</li>
+<li>オン：画像の中で「<a href="#binary-threshold">2値しきい値</a>」より濃い部分だけが、濃淡の無い一定の濃さで描画されます。しきい値より薄い部分は描画されません。輪郭が明瞭な形になります。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>オフ</span><span>オン</span></div><img src="img/fx/bs-tip__binary-tip.png?v=345dac93" alt="オフ、オン の線の比較" width="399" height="212" loading="lazy"></div>
+<figcaption>硬さ 0.5、2値しきい値 0.5</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="smooth-tip-boundary">先端境界をなめらかに</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+</dl>
+<p>「ペン先を2値化」で切り出した形の輪郭を、内側だけでなく外側にもなめらかにします。<br>サイズが小さいときに、スタンプとスタンプの間が切れて見えるのを抑えます。</p>
+<p>「ペン先を2値化」がオフのブラシでは、「<a href="bs-stroke.html">ストローク</a>」の区分の「アンチエイリアス」が「硬め」のときに反映されます。</p>
+<details class="off">
+<summary><span class="off-label">v1.0.5 では、動作保証の対象外です。</span><span class="off-open">説明を表示</span></summary>
+<p>3Dビューでの描画にも反映されます。</p>
+</details>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>オフ</span><span>オン</span></div><img src="img/fx/bs-tip__smooth-tip-boundary.png?v=dddddec3" alt="オフ、オン の線の比較" width="720" height="306" loading="lazy"></div>
+<figcaption>「ペン先を2値化」オン、右向きの矢印のペン先画像、サイズ 14、間隔 1.4 の線を拡大表示したもの</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="binary-threshold">2値しきい値</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜1</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「ペン先を2値化」がオンのとき</dd></div>
+</dl>
+<p>ペン先画像のうち、描画する部分と描画しない部分を分ける濃さです。<br>値が大きいほど、画像の濃い部分だけが残り、形が小さくなります。値が小さいほど、薄い部分まで描画され、形が大きくなります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0.2</span><span>0.5</span><span>0.8</span></div><img src="img/fx/bs-tip__binary-threshold.png?v=76c58019" alt="0.2、0.5、0.8 の線の比較" width="399" height="319" loading="lazy"></div></figure>
+</section>
+<h2 id="texture">配置と濃淡</h2>
+<p>ペン先画像を、線の中に並べる柄として使うための項目です。この章の項目は、「ペン先画像」を指定しているときに操作できます。</p>
+<section class="item">
+<h3 id="tip-placement">配置</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>スタンプ / 固定配置 / テクスチャ / ストローク</dd></div>
+</dl>
+<p>ペン先画像を、スタンプの形と、線の中に並べる柄のどちらに使用するかを選択します。<br>「スタンプ」以外では、ペン先の形は円（「硬さ」と「真円率」で決まる形）になり、その円の中に、画像を並べた柄が現れます。柄の大きさと並べ方は、「<a href="#tile">タイル</a>」の項目で設定します。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>選択肢</th><th>画像の使われ方</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">スタンプ</th><td>画像が、ペン先の形そのものになります。画像は、ペン先と一緒に移動し、回転します。</td></tr>
+<tr><th scope="row">固定配置</th><td>画像を、テクスチャの上の決まった位置に、タイルとして敷き詰めます。線を描いた場所に、その位置の柄が現れます。同じ場所を何度なぞっても、柄はずれません。</td></tr>
+<tr><th scope="row">テクスチャ</th><td>「固定配置」と同じく、テクスチャの上に敷き詰めます。画像の中央の部分だけをタイルにするため、画像の周囲の余白が柄に入りません。</td></tr>
+<tr><th scope="row">ストローク</th><td>タイルを、ペン先の向き（「角度」と「角度制御」）に合わせて回転させて敷き詰めます。「角度制御」が「ストローク方向」のとき、柄が線の向きに沿います。柄の始まる位置は「<a href="#tile-phase">基準</a>」で選択します。</td></tr>
+</tbody>
+</table></div>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>スタンプ</span><span>固定配置</span><span>テクスチャ</span><span>ストローク</span></div><img src="img/fx/bs-tip__tip-placement.png?v=4cc96aba" alt="スタンプ、固定配置、テクスチャ、ストローク の線の比較" width="399" height="374" loading="lazy"></div>
+<figcaption>円の点の画像をペン先画像にしたブラシ（トーンブラシ）。「ストローク」の行は、「角度」が 20 のとき</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="tip-texture-strength">テクスチャ濃度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜1</dd></div>
+</dl>
+<p>柄を線に反映する度合いです。<br>1 では、画像の透明な部分は描画されません。値が小さいほど、透明な部分にも色が付き、0 では柄が消えて、円のペン先だけで描いた線になります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>1</span><span>0.5</span><span>0</span></div><img src="img/fx/bs-tip__tip-texture-strength.png?v=2fcb3af4" alt="1、0.5、0 の線の比較" width="399" height="280" loading="lazy"></div>
+<figcaption>ブラシの「トーンブラシ」で、「タイルを丸ごと描く」がオフのとき</figcaption></figure>
+<details class="off">
+<summary><span class="off-label">v1.0.5 では、動作保証の対象外です。</span><span class="off-open">説明を表示</span></summary>
+<p>「配置」が「スタンプ」のときは、線に反映されません。</p>
+</details>
+</section>
+<section class="item">
+<h3 id="tip-texture-min">最小の深さ</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜1</dd></div>
+</dl>
+<p>画像の最も薄い部分に与える濃さの下限です。<br>0 では、画像の透明な部分は描画されません。値が大きいほど、薄い部分が底上げされて、柄の濃淡の差が小さくなります。1 では濃淡の差が無くなります。<br>「配置」が「スタンプ」のときは、画像の形の内側にだけ反映され、画像の外側の透明な部分には色が付きません。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>0.4</span><span>0.8</span></div><img src="img/fx/bs-tip__tip-texture-min.png?v=b83fedf1" alt="0、0.4、0.8 の線の比較" width="399" height="280" loading="lazy"></div>
+<figcaption>ブラシの「トーンブラシ」で、「タイルを丸ごと描く」がオフのとき</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="tip-texture-contrast">テクスチャコントラスト</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>-1〜1</dd></div>
+</dl>
+<p>画像の濃淡の差の強さです。<br>値が大きいほど、濃い部分はより濃く、薄い部分はより薄くなり、柄の境目が明瞭になります。値が小さいほど、濃淡の差が小さくなり、全体が中間の濃さに近づきます。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>-1</span><span>-0.5</span><span>0</span></div><img src="img/fx/bs-tip__tip-texture-contrast.png?v=dad5e968" alt="-1、-0.5、0 の線の比較" width="399" height="319" loading="lazy"></div>
+<figcaption>「配置」が「テクスチャ」のブラシ（鉛筆）。サイズ 60、画像倍率 0.3</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="tip-texture-invert">テクスチャ反転</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+</dl>
+<p>オンにすると、柄の濃い部分と薄い部分が入れ替わります。画像の透明な部分が描画され、不透明な部分が抜けます。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>オフ</span><span>オン</span></div><img src="img/fx/bs-tip__tip-texture-invert.png?v=78bfa54c" alt="オフ、オン の線の比較" width="399" height="187" loading="lazy"></div>
+<figcaption>ブラシの「トーンブラシ」で、「タイルを丸ごと描く」がオフのとき</figcaption></figure>
+<details class="off">
+<summary><span class="off-label">v1.0.5 では、動作保証の対象外です。</span><span class="off-open">説明を表示</span></summary>
+<p>「配置」が「スタンプ」のときは、線に反映されません。</p>
+</details>
+</section>
+<section class="item">
+<h3 id="tip-apply">適用方法</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>透明度 / 濃度</dd></div>
+<div>
+<dt>対象</dt>
+<dd>ブラシ、消しゴム</dd></div>
+</dl>
+<p>柄を、線の何に反映するかを選択します。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>選択肢</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">透明度</th><td>柄の薄い部分ほど、線が透明になります。柄の形に抜けた線になります。</td></tr>
+<tr><th scope="row">濃度</th><td>線は抜けず、円のペン先の形のまま描画されます。柄の薄い部分ほど、描画色が暗くなります。暗くなる度合いは「テクスチャ濃度」で変わります。</td></tr>
+</tbody>
+</table></div>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>透明度</span><span>濃度</span></div><img src="img/fx/bs-tip__tip-apply.png?v=816ec7d9" alt="透明度、濃度 の線の比較" width="399" height="187" loading="lazy"></div>
+<figcaption>ブラシの「トーンブラシ」で、「タイルを丸ごと描く」がオフのとき</figcaption></figure>
+<details class="off">
+<summary><span class="off-label">v1.0.5 では、動作保証の対象外です。</span><span class="off-open">説明を表示</span></summary>
+<p>「配置」が「スタンプ」のときは、どちらを選択しても線は変わりません。</p>
+</details>
+</section>
+<h2 id="tile">タイル</h2>
+<figure class="shot"><img src="img/bs_tip_tile.png?v=b5103402" alt="「ペン先」の区分の、タイルの項目" width="360" height="560" loading="lazy"></figure>
+<p>柄の1枚（タイル）の大きさと並べ方を設定する項目です。「配置」が「スタンプ」以外のときに使います。</p>
+<section class="item">
+<h3 id="tip-size-unit">単位</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>ブラシ比 / px</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「配置」が「スタンプ」以外のとき</dd></div>
+</dl>
+<p>タイルの大きさの指定の方法です。</p>
+<ul>
+<li>ブラシ比：タイルの1辺が、「サイズ (px)」に「<a href="#tip-image-scale">画像倍率</a>」を掛けた長さになります。ブラシのサイズを変更すると、柄の大きさも変わります。</li>
+<li>px：タイルの1辺が「<a href="#tip-fixed-size">固定サイズ (px)</a>」の長さになります。ブラシのサイズを変更しても、柄の大きさは変わりません。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>ブラシ比 0.25・サイズ 64</span><span>ブラシ比 0.25・サイズ 128</span><span>px 16・サイズ 64</span><span>px 16・サイズ 128</span></div><img src="img/fx/bs-tip__tip-size-unit.png?v=ab862d7b" alt="ブラシ比 0.25・サイズ 64、ブラシ比 0.25・サイズ 128、px 16・サイズ 64、px 16・サイズ 128 の線の比較" width="399" height="382" loading="lazy"></div>
+<figcaption>ブラシの「トーンブラシ」の線。「単位」とサイズだけを替えています。</figcaption></figure>
+<div class="box note"><span class="box-label">補足</span>
+<div>
+<p>3Dビューで、「配置」が「ストローク」のブラシで描画するとき、単位が「px」でも、タイルの1辺はペン先の直径と同じ長さになります。</p></div></div>
+</section>
+<section class="item">
+<h3 id="tip-fixed-size">固定サイズ (px)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>1〜512</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「単位」が「px」のとき</dd></div>
+</dl>
+<p>タイルの1辺の長さです。テクスチャのピクセル数で指定します。値が大きいほど、柄が大きくなります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>32</span><span>128</span><span>512</span></div><img src="img/fx/bs-tip__tip-fixed-size.png?v=c9eda9fa" alt="32、128、512 の線の比較" width="399" height="382" loading="lazy"></div>
+<figcaption>ブラシの「トーンブラシ」、サイズ 200 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="tip-image-scale">画像倍率</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0.05〜8</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「単位」が「ブラシ比」のとき</dd></div>
+</dl>
+<p>タイルの1辺の長さを、「サイズ (px)」に対する倍率で指定します。<br>1 で、タイルの1辺が「サイズ (px)」と同じ長さになります。値が小さいほど、柄が細かくなり、線の幅の中に並ぶ柄の数が増えます。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0.2</span><span>0.35</span><span>0.7</span></div><img src="img/fx/bs-tip__tip-image-scale.png?v=1443624f" alt="0.2、0.35、0.7 の線の比較" width="399" height="280" loading="lazy"></div>
+<figcaption>サイズ 64 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="tile-rotation">タイル回転</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>-180〜180（度）</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「配置」が「スタンプ」以外のとき</dd></div>
+</dl>
+<p>敷き詰めたタイル全体を回転させる角度です。柄の並ぶ向きが変わります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>20</span><span>45</span></div><img src="img/fx/bs-tip__tile-rotation.png?v=6a8f7be1" alt="0、20、45 の線の比較" width="399" height="280" loading="lazy"></div></figure>
+</section>
+<section class="item">
+<h3 id="tile-rotation-random">タイル回転ランダム</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜180（度）</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「配置」が「スタンプ」以外のとき</dd></div>
+</dl>
+<p>スタンプ1個ごとに、タイルの回転を「タイル回転」からずらす範囲です。プラスとマイナスの両側へ、指定した度数までの範囲でずれます。<br>ずれた柄が重なって描画されるため、値が大きいほど、柄の規則的な並びが崩れます。<br>スタンプの間隔が狭いブラシでは、ずれた柄どうしが重なって柄のすき間が埋まり、線が塗りつぶした状態に近づきます。「タイル倍率ランダム」と「タイル位置ランダム」でも同じです。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>10</span><span>90</span></div><img src="img/fx/bs-tip__tile-rotation-random.png?v=53ad2034" alt="0、10、90 の線の比較" width="399" height="280" loading="lazy"></div></figure>
+</section>
+<section class="item">
+<h3 id="tile-scale-random">タイル倍率ランダム</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜1</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「配置」が「スタンプ」以外のとき</dd></div>
+</dl>
+<p>スタンプ1個ごとに、タイルの大きさを変える範囲です。<br>0.3 を指定すると、タイルの大きさが、0.7 倍から 1.3 倍の範囲で変わります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>0.1</span><span>0.5</span></div><img src="img/fx/bs-tip__tile-scale-random.png?v=d503e7d2" alt="0、0.1、0.5 の線の比較" width="399" height="280" loading="lazy"></div></figure>
+</section>
+<section class="item">
+<h3 id="tile-position-random">タイル位置ランダム</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜1</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「配置」が「スタンプ」以外のとき</dd></div>
+</dl>
+<p>スタンプ1個ごとに、タイルの位置を縦と横へずらす範囲です。タイル1枚の大きさを 1 とした割合で指定します。<br>値が大きいほど、柄の位置が揃わなくなります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>0.1</span><span>0.5</span></div><img src="img/fx/bs-tip__tile-position-random.png?v=d5e28393" alt="0、0.1、0.5 の線の比較" width="399" height="280" loading="lazy"></div></figure>
+</section>
+<section class="item">
+<h3 id="tile-cell-clip">タイルを丸ごと描く</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「配置」が「固定配置」のとき</dd></div>
+</dl>
+<p>線の縁にかかるタイルの扱いです。</p>
+<ul>
+<li>オフ：柄はペン先の円で切り抜かれます。線の縁では、柄が途中で切れます。</li>
+<li>オン：タイルの中心がペン先の円の内側にあるタイルは、円からはみ出す部分も含めて1枚全体が描画されます。中心が円の外側にあるタイルは描画されません。線の縁に、欠けた柄が残りません。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>オフ</span><span>オン</span></div><img src="img/fx/bs-tip__tile-cell-clip.png?v=6431cb08" alt="オフ、オン の線の比較" width="720" height="490" loading="lazy"></div>
+<figcaption>サイズ 40 の線を拡大表示したもの。オフでは、線の縁に欠けた点が残る</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="tile-position">タイル位置</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>横、縦それぞれ 0〜1</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「配置」が「スタンプ」以外のとき</dd></div>
+</dl>
+<p>敷き詰めたタイル全体を、横と縦へずらす量です。<br>タイル1枚の大きさを 1 とした割合で指定します。0.5 でタイルの半分だけずれ、1 は 0 と同じ位置になります。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>横 0、縦 0</span><span>横 0.5、縦 0</span><span>横 0、縦 0.5</span></div><img src="img/fx/bs-tip__tile-position.png?v=fa7ad065" alt="横 0、縦 0、横 0.5、縦 0、横 0、縦 0.5 の線の比較" width="399" height="338" loading="lazy"></div>
+<figcaption>「配置」が「固定配置」のブラシ（トーンブラシ）。サイズ 64、画像倍率 1 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="tile-phase">基準</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>キャンバス / ストローク</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「配置」が「ストローク」のとき</dd></div>
+</dl>
+<p>柄の並びの起点です。</p>
+<ul>
+<li>キャンバス：テクスチャの上の決まった位置が起点になります。線を描き始める場所を変えても、柄はテクスチャに対して同じ位置に現れます。</li>
+<li>ストローク：線の描き始めが起点になります。柄は線の中心に揃い、描き始めから、線の長さに沿って順に送られます。線を描くたびに、柄が同じ位置から始まります。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>キャンバス・描き始め 0.12</span><span>キャンバス・描き始め 0.15</span><span>ストローク・描き始め 0.12</span><span>ストローク・描き始め 0.15</span></div><img src="img/fx/bs-tip__tile-phase.png?v=3e9d2c31" alt="キャンバス・描き始め 0.12、キャンバス・描き始め 0.15、ストローク・描き始め 0.12、ストローク・描き始め 0.15 の線の比較" width="399" height="319" loading="lazy"></div>
+<figcaption>ブラシの「トーンブラシ」、サイズ 64、「配置」が「ストローク」、画像倍率 1、「位置」の縦が 0.5 の線。描き始めは、テクスチャの左端を 0、右端を 1 とした位置です。</figcaption></figure>
+</section>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="bs-window.html">ブラシ設定ウィンドウ</a>：区分の一覧と、ブラシ設定ウィンドウの開き方。</li>
+<li><a href="bs-size.html">ブラシサイズ</a>：円のペン先の輪郭（硬さ）と、ペン先の大きさを設定します。</li>
+<li><a href="bs-dual.html">デュアル</a>：ペン先に、もう1つの先端の形を重ねます。</li>
+<li><a href="bs-grain.html">質感</a>：ペン先の形とは別に、紙の目のような濃淡を線に重ねます。</li>
+<li><a href="bs-stroke.html">ストローク</a>：スタンプの間隔を設定します。</li>
+<li><a href="bs-scatter.html">散布</a>：スタンプの位置を、線の周囲へ散らします。</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#shape">形と角度</a></li>
+<li class="l3"><a href="#tip-image">ペン先画像</a></li>
+<li class="l3"><a href="#angle-mode">角度制御</a></li>
+<li class="l3"><a href="#tip-angle">角度</a></li>
+<li class="l3"><a href="#roundness">真円率</a></li>
+<li class="l3"><a href="#tip-scale">ペン先拡大率</a></li>
+<li class="l3"><a href="#angle-jitter">角度ランダム</a></li>
+<li class="l2"><a href="#image">反転と2値化</a></li>
+<li class="l3"><a href="#flip-x">左右反転</a></li>
+<li class="l3"><a href="#flip-y">上下反転</a></li>
+<li class="l3"><a href="#flip-x-random">左右反転ランダム</a></li>
+<li class="l3"><a href="#flip-y-random">上下反転ランダム</a></li>
+<li class="l3"><a href="#binary-tip">ペン先を2値化</a></li>
+<li class="l3"><a href="#smooth-tip-boundary">先端境界をなめらかに</a></li>
+<li class="l3"><a href="#binary-threshold">2値しきい値</a></li>
+<li class="l2"><a href="#texture">配置と濃淡</a></li>
+<li class="l3"><a href="#tip-placement">配置</a></li>
+<li class="l3"><a href="#tip-texture-strength">テクスチャ濃度</a></li>
+<li class="l3"><a href="#tip-texture-min">最小の深さ</a></li>
+<li class="l3"><a href="#tip-texture-contrast">テクスチャコントラスト</a></li>
+<li class="l3"><a href="#tip-texture-invert">テクスチャ反転</a></li>
+<li class="l3"><a href="#tip-apply">適用方法</a></li>
+<li class="l2"><a href="#tile">タイル</a></li>
+<li class="l3"><a href="#tip-size-unit">単位</a></li>
+<li class="l3"><a href="#tip-fixed-size">固定サイズ (px)</a></li>
+<li class="l3"><a href="#tip-image-scale">画像倍率</a></li>
+<li class="l3"><a href="#tile-rotation">タイル回転</a></li>
+<li class="l3"><a href="#tile-rotation-random">タイル回転ランダム</a></li>
+<li class="l3"><a href="#tile-scale-random">タイル倍率ランダム</a></li>
+<li class="l3"><a href="#tile-position-random">タイル位置ランダム</a></li>
+<li class="l3"><a href="#tile-cell-clip">タイルを丸ごと描く</a></li>
+<li class="l3"><a href="#tile-position">タイル位置</a></li>
+<li class="l3"><a href="#tile-phase">基準</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

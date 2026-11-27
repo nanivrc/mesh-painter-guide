@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>パネル配置 | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-6">画面とパネル</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg>パネル配置</h1>
+<dl class="facts">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-13">ツールバー</a>、<a href="#column-width">パネルの境目</a></dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#window">パネル管理ウィンドウ</a></li>
+<li class="l3"><a href="#panel-menu">パネル管理</a></li>
+<li class="l2"><a href="#layout">並び</a></li>
+<li class="l3"><a href="#panel-right-column">右カラムに表示</a></li>
+<li class="l3"><a href="#column-width">幅と高さ</a></li>
+<li class="l2"><a href="#detach">別ウィンドウ</a></li>
+<li class="l3"><a href="#panel-detach">ブラシ を別ウィンドウ化</a></li>
+<li class="l3"><a href="#detached-brush-panel">MP ブラシ</a></li>
+<li class="l3"><a href="#detached-layer-panel">MP レイヤー</a></li>
+<li class="l3"><a href="#detached-settings-panel">MP 設定</a></li>
+<li class="l3"><a href="#toggle-panels">全画面 / パネル切替</a></li>
+<li class="l3"><a href="#detached-view-3d">MP 3Dビュー</a></li>
+<li class="l3"><a href="#detached-view-2d">MP 2Dビュー</a></li>
+<li class="l3"><a href="#pin-to-front">最前面に固定</a></li>
+<li class="l3"><a href="#open-mesh-painter">Mesh Painterを開く</a></li>
+<li class="l3"><a href="#panel-restore-all">すべて 1 枚に戻す</a></li>
+<li class="l2"><a href="#visibility">表示</a></li>
+<li class="l3"><a href="#tool-visibility">ツールの表示</a></li>
+<li class="l3"><a href="#header-visibility">ヘッダーの表示</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<h2 id="window">パネル管理ウィンドウ</h2>
+<figure class="shot"><img src="img/toolbar_right.png?v=d31d0637" alt="ツールバーのボタン。元に戻す、やり直す、保存、パネル管理、設定" width="450" height="33" loading="lazy">
+<figcaption>ツールバーのボタン（元に戻す、やり直す、保存、パネル管理、設定）。</figcaption></figure>
+<figure class="shot"><img src="img/win_panel.png?v=e8af10a4" alt="「パネル管理」ウィンドウ。上から「編集パネル」「ビュー」「右カラムに表示」「ツールの表示」の見出しが並ぶ" width="292" height="561" loading="lazy">
+<figcaption>「パネル管理」ウィンドウの上の部分。下へスクロールすると、「ツールの表示」の続きと「ヘッダーの表示」があります。</figcaption></figure>
+<section class="item">
+<h3 id="panel-menu">パネル管理</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-13">ツールバー</a></dd></div>
+</dl>
+<p>パネルとビューの別ウィンドウ化、パネルの並び、ツールとヘッダーの表示を指定する「パネル管理」ウィンドウを開きます。ウィンドウには、次の見出しがあります。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>見出し</th><th>内容</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">「編集パネル」</th><td>ブラシ、レイヤー、設定のパネルの「<a href="#panel-detach">ブラシ を別ウィンドウ化</a>」のボタン</td></tr>
+<tr><th scope="row">「ビュー」</th><td>3Dビュー、2Dビューの「<a href="#panel-detach">ブラシ を別ウィンドウ化</a>」と同じ形のボタン</td></tr>
+<tr><th scope="row">「右カラムに表示」</th><td><a href="#panel-right-column">右カラムに表示</a>（各パネルを置く列と順番）、「<a href="#panel-restore-all">すべて 1 枚に戻す</a>」</td></tr>
+<tr><th scope="row">「ツールの表示」</th><td><a href="#tool-visibility">ツールの表示</a>（ツール欄に表示するツール）</td></tr>
+<tr><th scope="row">「ヘッダーの表示」</th><td><a href="#header-visibility">ヘッダーの表示</a>（ヘッダーに表示するボタン）</td></tr>
+</tbody>
+</table></div>
+</section>
+<h2 id="layout">並び</h2>
+<section class="item">
+<h3 id="panel-right-column">右カラムに表示</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#panel-menu">「パネル管理」ウィンドウ</a></dd></div>
+</dl>
+<p>パネルを置く列（ビューの左の列、または右の列）と、列の中の順番を指定します。</p>
+<div class="gallery wide">
+<figure><img src="img/panels_right_column_before.png?v=0eb099d4" alt="既定の並び" width="1600" height="900" loading="lazy">
+<figcaption>既定の並び</figcaption></figure>
+<figure><img src="img/panels_right_column_after.png?v=88ac78d0" alt="「ツール」をオンにした後" width="1600" height="900" loading="lazy">
+<figcaption>「ツール」をオンにした後</figcaption></figure></div>
+<p class="gallery-cap">「右カラムに表示」で「ツール」のチェックをオンにしたとき。ツールのパネルが、ビューの右の列の一番上へ移る</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>操作</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">パネルの名前のチェック</th><td>オンにすると、そのパネルがビューの右の列に置かれます。オフにすると、左の列に置かれます。</td></tr>
+</tbody>
+</table></div>
+<p>パネルの並びは<a href="prefs.html#profile">設定プロファイル</a>に含まれます。「設定」ウィンドウの「UIを初期化」を実行すると、既定の並びに戻ります。</p>
+</section>
+<section class="item">
+<h3 id="column-width">幅と高さ</h3>
+<p>パネルの列の幅と、パネルの高さを、境目やつまみのドラッグで変えます。</p>
+<figure class="shot zoomable"><a href="img/editor_overview.png?v=79b9edaf" class="zoom-link" aria-label="球を描画対象として開いたウィンドウの全体。左の列にツールとカラー、中央に3Dビューと2Dビュー、右の列にレイヤー、バリュー、参照画像が並ぶを拡大して表示"><img src="img/editor_overview.png?v=79b9edaf" alt="球を描画対象として開いたウィンドウの全体。左の列にツールとカラー、中央に3Dビューと2Dビュー、右の列にレイヤー、バリュー、参照画像が並ぶ" width="1548" height="900" loading="lazy"></a>
+<figcaption>既定の並びのウィンドウ。左の列とビューの境目、ビューと右の列の境目を、左右にドラッグできます。</figcaption></figure>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>操作</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">左の列とビューの境目を左右にドラッグ</th><td>左の列の幅が変わります。</td></tr>
+<tr><th scope="row">ビューと右の列の境目を左右にドラッグ</th><td>右の列の幅が変わります。</td></tr>
+<tr><th scope="row">パネルの下端のつまみを上下にドラッグ</th><td>そのパネルの高さが変わります。</td></tr>
+</tbody>
+</table></div>
+</section>
+<h2 id="detach">別ウィンドウ</h2>
+<p>パネルとビューを、ウィンドウから切り離して別ウィンドウにできます。別ウィンドウは、ウィンドウの外や別のモニターへ移動できます。</p>
+<section class="item">
+<h3 id="panel-detach">ブラシ を別ウィンドウ化</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#panel-menu">「パネル管理」ウィンドウ</a> ＞ 「編集パネル」「ビュー」</dd></div>
+</dl>
+<p>パネルまたはビューを、別ウィンドウにするボタンです。ボタンの「ブラシ」の所には、パネルまたはビューの名前が入ります（例：「レイヤー を別ウィンドウ化」「3Dビュー を別ウィンドウ化」）。<br>クリックすると、そのパネルまたはビューが別ウィンドウで開きます。「ブラシ を戻す」のように替わったボタンをクリックすると、元のウィンドウに戻ります。</p>
+<div class="gallery">
+<figure><img src="img/panels_detach_before.png?v=446c893f" alt="別ウィンドウにする前" width="292" height="185" loading="lazy">
+<figcaption>別ウィンドウにする前</figcaption></figure>
+<figure><img src="img/panels_detach_after.png?v=7aa57546" alt="別ウィンドウにした後" width="292" height="185" loading="lazy">
+<figcaption>別ウィンドウにした後</figcaption></figure></div>
+<p class="gallery-cap">「レイヤー を別ウィンドウ化」をクリックしたとき。ボタンの文字が「レイヤー を戻す」に替わる</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>ボタン</th><th>開く別ウィンドウ</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">「ブラシ を別ウィンドウ化」</th><td><a href="#detached-brush-panel">MP ブラシ</a></td></tr>
+<tr><th scope="row">「レイヤー を別ウィンドウ化」</th><td><a href="#detached-layer-panel">MP レイヤー</a></td></tr>
+<tr><th scope="row">「設定 を別ウィンドウ化」</th><td><a href="#detached-settings-panel">MP 設定</a></td></tr>
+<tr><th scope="row">「3Dビュー を別ウィンドウ化」</th><td><a href="#detached-view-3d">MP 3Dビュー</a></td></tr>
+<tr><th scope="row">「2Dビュー を別ウィンドウ化」</th><td><a href="#detached-view-2d">MP 2Dビュー</a></td></tr>
+</tbody>
+</table></div>
+</section>
+<section class="item">
+<h3 id="detached-brush-panel">MP ブラシ</h3>
+<dl class="spec">
+<div>
+<dt>開き方</dt>
+<dd>「ブラシ を別ウィンドウ化」</dd></div>
+</dl>
+<p>ツール、カラー、補助の3つのパネルが、まとめて「MP ブラシ」ウィンドウに移ります。<br>別ウィンドウにしている間は、履歴パネルを使用できません。</p>
+<div class="gallery">
+<figure><img src="img/panels_detached_brush.png?v=b8fcfd33" alt="MP ブラシ" width="227" height="373" loading="lazy">
+<figcaption>MP ブラシ</figcaption></figure></div>
+<p class="gallery-cap">「MP ブラシ」ウィンドウ。ツール、カラー、補助のパネルが入る</p>
+</section>
+<section class="item">
+<h3 id="detached-layer-panel">MP レイヤー</h3>
+<dl class="spec">
+<div>
+<dt>開き方</dt>
+<dd>「レイヤー を別ウィンドウ化」</dd></div>
+</dl>
+<p>レイヤーパネルが「MP レイヤー」ウィンドウに移ります。</p>
+<div class="gallery">
+<figure><img src="img/panels_detached_layer.png?v=7d1e9207" alt="MP レイヤー" width="200" height="373" loading="lazy">
+<figcaption>MP レイヤー</figcaption></figure></div>
+<p class="gallery-cap">「MP レイヤー」ウィンドウ</p>
+</section>
+<section class="item">
+<h3 id="detached-settings-panel">MP 設定</h3>
+<dl class="spec">
+<div>
+<dt>開き方</dt>
+<dd>「設定 を別ウィンドウ化」</dd></div>
+</dl>
+<p><a href="prefs.html">「設定」ウィンドウ</a>と同じ内容を、「MP 設定」ウィンドウとして開いたままにできます。</p>
+<div class="gallery">
+<figure><img src="img/panels_detached_settings.png?v=3c89dc84" alt="MP 設定" width="227" height="373" loading="lazy">
+<figcaption>MP 設定</figcaption></figure></div>
+<p class="gallery-cap">「MP 設定」ウィンドウ</p>
+</section>
+<section class="item">
+<h3 id="toggle-panels">全画面 / パネル切替</h3>
+<dl class="spec">
+<div>
+<dt>キー</dt>
+<dd><span class="keys"><kbd>F8</kbd></span></dd></div>
+</dl>
+<p>「MP ブラシ」「MP レイヤー」「MP 設定」の3つの別ウィンドウを、まとめて開閉します。</p>
+<ul>
+<li>3つのいずれかが開いているときに <span class="keys"><kbd>F8</kbd></span> を押すと、開いているものがすべて閉じます。</li>
+<li>3つとも開いていないときに <span class="keys"><kbd>F8</kbd></span> を押すと、3つとも開きます。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="detached-view-3d">MP 3Dビュー</h3>
+<dl class="spec">
+<div>
+<dt>開き方</dt>
+<dd>「3Dビュー を別ウィンドウ化」</dd></div>
+</dl>
+<p>3Dビューが「MP 3Dビュー」ウィンドウに移ります。</p>
+<div class="gallery">
+<figure><img src="img/panels_detached_view_3d.png?v=94094751" alt="MP 3Dビュー" width="347" height="360" loading="lazy">
+<figcaption>MP 3Dビュー</figcaption></figure></div>
+<p class="gallery-cap">「MP 3Dビュー」ウィンドウ</p>
+</section>
+<section class="item">
+<h3 id="detached-view-2d">MP 2Dビュー</h3>
+<dl class="spec">
+<div>
+<dt>開き方</dt>
+<dd>「2Dビュー を別ウィンドウ化」</dd></div>
+</dl>
+<p>2Dビューが「MP 2Dビュー」ウィンドウに移ります。</p>
+<div class="gallery">
+<figure><img src="img/panels_detached_view_2d.png?v=4127b8d5" alt="MP 2Dビュー" width="347" height="360" loading="lazy">
+<figcaption>MP 2Dビュー</figcaption></figure></div>
+<p class="gallery-cap">「MP 2Dビュー」ウィンドウ</p>
+<p>3Dビューと2Dビューの両方を別ウィンドウにすると、元のウィンドウのビューの場所にある「<a href="view.html#detached-view-redirect">分離ウィンドウを前面へ</a>」で別ウィンドウを前面に出し、「ビューをメインに戻す」でビューを元のウィンドウに戻します。</p>
+<p>別ウィンドウのビューでも、<a href="view.html#flip-h">左右反転</a>（<span class="keys"><kbd>H</kbd></span>）、<a href="view.html#reset-view">ビュー表示をリセット</a>（<span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>0</kbd></span>）、<a href="view.html#preset-front">3Dビューの向きのショートカット</a>、<a href="view.html#focus-cursor">3D カーソル位置へフォーカス</a>を使用できます。</p>
+</section>
+<section class="item">
+<h3 id="pin-to-front">最前面に固定</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#detach">別ウィンドウ</a>、小窓</dd></div>
+</dl>
+<p>オンにすると、そのウィンドウが、Unity のエディターのウィンドウより手前に固定して表示されます。</p>
+<p>対象は、別ウィンドウにしたビューとパネル、「ブラシ設定」ウィンドウ、ボタンから開く小窓です。<br>設定プロファイルにも含まれ、「UIを初期化」を実行するとオンに戻ります。</p>
+<p>別ウィンドウにしたビューとパネルでは、ウィンドウのメニューにも「最前面に固定」の項目があります。</p>
+</section>
+<section class="item">
+<h3 id="open-mesh-painter">Mesh Painterを開く</h3>
+<p>クリックすると、Mesh Painter のウィンドウが開きます。<br>Mesh Painter のウィンドウを閉じると、別ウィンドウも一緒に閉じます。</p>
+<div class="gallery">
+<figure><img src="img/panels_open_mesh_painter.png?v=e4a494eb" alt="描画対象を開いていないときの「MP レイヤー」" width="200" height="373" loading="lazy">
+<figcaption>描画対象を開いていないときの「MP レイヤー」</figcaption></figure></div>
+<p class="gallery-cap">描画対象を開いていないときに、「MP レイヤー」ウィンドウを開いたとき。パネルの代わりに「Mesh Painterを開く」のボタンだけが表示される</p>
+</section>
+<section class="item">
+<h3 id="panel-restore-all">すべて 1 枚に戻す</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#panel-menu">「パネル管理」ウィンドウ</a> ＞ 右カラムに表示</dd></div>
+</dl>
+<p>別ウィンドウにしたビューとパネル、「ブラシ設定」ウィンドウ、ボタンから開いた小窓をすべて閉じ、Mesh Painter のウィンドウ1つだけの状態に戻します。</p>
+<div class="gallery wide">
+<figure><img src="img/panels_restore_all_before.png?v=bbc384a5" alt="ブラシとレイヤーを別ウィンドウにした状態" width="1600" height="900" loading="lazy">
+<figcaption>ブラシとレイヤーを別ウィンドウにした状態</figcaption></figure>
+<figure><img src="img/panels_restore_all_after.png?v=a0f60de9" alt="すべて 1 枚に戻した後" width="1600" height="900" loading="lazy">
+<figcaption>すべて 1 枚に戻した後</figcaption></figure></div>
+<p class="gallery-cap">「ブラシ」と「レイヤー」を別ウィンドウにした状態から「すべて 1 枚に戻す」をクリックしたとき。別ウィンドウが閉じ、パネルがウィンドウの中へ戻る</p>
+</section>
+<h2 id="visibility">表示</h2>
+<section class="item">
+<h3 id="tool-visibility">ツールの表示</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#panel-menu">「パネル管理」ウィンドウ</a></dd></div>
+</dl>
+<p>チェックを外したツールが、ツール欄のボタンの並びから消えます。</p>
+<div class="gallery">
+<figure><img src="img/panels_tool_visibility_before.png?v=b9f2696d" alt="すべて表示" width="320" height="190" loading="lazy">
+<figcaption>すべて表示</figcaption></figure>
+<figure><img src="img/panels_tool_visibility_after.png?v=67fdc584" alt="「消しゴム」と「スポイト」のチェックを外した後" width="320" height="190" loading="lazy">
+<figcaption>「消しゴム」と「スポイト」のチェックを外した後</figcaption></figure></div>
+<p class="gallery-cap">ツールの表示で「消しゴム」と「スポイト」のチェックを外したとき。2つのボタンが並びから消え、残りのボタンが詰まる</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>行</th><th>ツール</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">描く</th><td>ブラシ、消しゴム、ぼかし / 指先、スポイト、歪み変形、曲線パス</td></tr>
+<tr><th scope="row">面を作る</th><td>グラデーション、塗りつぶし (UV島)、バケツ塗り (色の境界)</td></tr>
+<tr><th scope="row">置く</th><td>デカール、テキスト配置、パターン</td></tr>
+<tr><th scope="row">囲む</th><td>矩形選択、なげなわ選択、色域選択、選択ペン</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li>隠したツールも、<a href="shortcuts.html">ショートカット</a>では選択できます。</li>
+<li>隠したツールの一覧は設定プロファイルに含まれます。「UIを初期化」を実行すると、すべてのツールが表示に戻ります。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="header-visibility">ヘッダーの表示</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#panel-menu">「パネル管理」ウィンドウ</a></dd></div>
+</dl>
+<p>チェックを外した項目が、<a href="view.html#header">ヘッダー</a>から消えます。</p>
+<div class="gallery">
+<figure><img src="img/panels_header_visibility_before.png?v=0bf132da" alt="すべて表示" width="520" height="30" loading="lazy">
+<figcaption>すべて表示</figcaption></figure>
+<figure><img src="img/panels_header_visibility_after.png?v=bbf2b983" alt="「ミラー」「ライト」「UVワイヤ 3D」のチェックを外した後" width="520" height="30" loading="lazy">
+<figcaption>「ミラー」「ライト」「UVワイヤ 3D」のチェックを外した後</figcaption></figure></div>
+<p class="gallery-cap">ヘッダーの表示で「ミラー」「ライト」「UVワイヤ 3D」のチェックを外したとき。3つの項目がヘッダーから消える</p>
+<ul>
+<li><a href="view.html#mirror">ミラー</a></li>
+<li><a href="view.html#before-after">前/後比較</a></li>
+<li><a href="view.html#light">ライト</a></li>
+<li><a href="view.html#model-reflect">モデル反映</a></li>
+<li><a href="view.html#uv-wire-2d">UVワイヤ 2D</a></li>
+<li><a href="view.html#uv-wire-3d">UVワイヤ 3D</a></li>
+<li><a href="view.html#hide-geometry">なぞって隠す</a></li>
+<li><a href="view.html#view-display">メッシュ・テクスチャの表示</a></li>
+<li><a href="view.html#stroke-options">UVまたぎ</a></li>
+</ul>
+<p>「UVワイヤ 2D」と「UVワイヤ 3D」は、ボタンを隠しても、<a href="assist.html#assist">補助パネル</a>の「ワイヤ / 定規」で切り替えられます。<br>「UIを初期化」を実行すると、すべての項目が表示に戻ります。</p>
+</section>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="view.html#switch">ビューと表示</a>：ウィンドウの中のビューを「3D」「2D」「並べて表示」で切り替えます。</li>
+<li><a href="prefs.html">環境設定</a>：「UIを初期化」と設定プロファイルは、「設定」ウィンドウにあります。</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#window">パネル管理ウィンドウ</a></li>
+<li class="l3"><a href="#panel-menu">パネル管理</a></li>
+<li class="l2"><a href="#layout">並び</a></li>
+<li class="l3"><a href="#panel-right-column">右カラムに表示</a></li>
+<li class="l3"><a href="#column-width">幅と高さ</a></li>
+<li class="l2"><a href="#detach">別ウィンドウ</a></li>
+<li class="l3"><a href="#panel-detach">ブラシ を別ウィンドウ化</a></li>
+<li class="l3"><a href="#detached-brush-panel">MP ブラシ</a></li>
+<li class="l3"><a href="#detached-layer-panel">MP レイヤー</a></li>
+<li class="l3"><a href="#detached-settings-panel">MP 設定</a></li>
+<li class="l3"><a href="#toggle-panels">全画面 / パネル切替</a></li>
+<li class="l3"><a href="#detached-view-3d">MP 3Dビュー</a></li>
+<li class="l3"><a href="#detached-view-2d">MP 2Dビュー</a></li>
+<li class="l3"><a href="#pin-to-front">最前面に固定</a></li>
+<li class="l3"><a href="#open-mesh-painter">Mesh Painterを開く</a></li>
+<li class="l3"><a href="#panel-restore-all">すべて 1 枚に戻す</a></li>
+<li class="l2"><a href="#visibility">表示</a></li>
+<li class="l3"><a href="#tool-visibility">ツールの表示</a></li>
+<li class="l3"><a href="#header-visibility">ヘッダーの表示</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

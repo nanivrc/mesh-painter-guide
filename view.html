@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ビューと表示 | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-6">画面とパネル</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg>ビューと表示</h1>
+<dl class="facts">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-7">3Dビュー</a>、<a class="place" href="screen.html#area-8">2Dビュー</a>、<a class="place" href="screen.html#area-6">ヘッダー</a></dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#header">ヘッダー</a></li>
+<li class="l2"><a href="#switch">ビューの切り替え</a></li>
+<li class="l3"><a href="#view-mode-3d">3D</a></li>
+<li class="l3"><a href="#view-mode-2d">2D</a></li>
+<li class="l3"><a href="#view-mode-side">並べて表示</a></li>
+<li class="l3"><a href="#detached-view-redirect">分離ウィンドウを前面へ</a></li>
+<li class="l2"><a href="#common">共通</a></li>
+<li class="l3"><a href="#pan">一時パン</a></li>
+<li class="l3"><a href="#mirror">ミラー</a></li>
+<li class="l3"><a href="#before-after">前/後比較</a></li>
+<li class="l3"><a href="#reset-view">ビュー表示をリセット</a></li>
+<li class="l2"><a href="#view3d">3Dビュー</a></li>
+<li class="l3"><a href="#navigate-3d">視点</a></li>
+<li class="l3"><a href="#reset-3d">3Dビューリセット</a></li>
+<li class="l3"><a href="#preset-front">正面 / 背面 / 左 / 右</a></li>
+<li class="l3"><a href="#focus-cursor">3D カーソル位置へフォーカス</a></li>
+<li class="l3"><a href="#light">ライト</a></li>
+<li class="l3"><a href="#model-reflect">モデル反映</a></li>
+<li class="l3"><a href="#uv-wire-3d">UVワイヤ 3D</a></li>
+<li class="l3"><a href="#hide-geometry">なぞって隠す</a></li>
+<li class="l3"><a href="#view-display">メッシュ・テクスチャの表示</a></li>
+<li class="l3"><a href="#other-scene-meshes">他のメッシュを表示</a></li>
+<li class="l3"><a href="#other-edited-textures">他のテクスチャを表示</a></li>
+<li class="l3"><a href="#show-all-hidden">すべて表示</a></li>
+<li class="l3"><a href="#stroke-options">UVまたぎ</a></li>
+<li class="l3"><a href="#paint-across-meshes">複数メッシュをまたぐ</a></li>
+<li class="l3"><a href="#paint-across-uv">UVをまたぐ</a></li>
+<li class="l2"><a href="#view2d">2Dビュー</a></li>
+<li class="l3"><a href="#zoom-2d">拡大と縮小</a></li>
+<li class="l3"><a href="#reset-2d">2Dビューリセット</a></li>
+<li class="l3"><a href="#rotate-left">左回転 / 右回転</a></li>
+<li class="l3"><a href="#reset-display">表示リセット</a></li>
+<li class="l3"><a href="#flip-h">左右反転 / 上下反転</a></li>
+<li class="l3"><a href="#uv-wire-2d">UVワイヤ 2D</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<h2 id="header">ヘッダー</h2>
+<figure class="shot zoomable"><a href="img/view_header.png?v=e2ce22c6" class="zoom-link" aria-label="ビューのヘッダー。ビューの切り替えのタブ、テクスチャのタブ、ヘッダーのボタン、3Dビューのボタン、2Dビューのボタンがあるを拡大して表示"><img src="img/view_header.png?v=e2ce22c6" alt="ビューのヘッダー。ビューの切り替えのタブ、テクスチャのタブ、ヘッダーのボタン、3Dビューのボタン、2Dビューのボタンがある" width="900" height="64" loading="lazy"></a>
+<figcaption>「並べて表示」のときのヘッダー。</figcaption></figure>
+<p>ヘッダーには、ビューを切り替えるタブ、テクスチャのタブ、次のボタンがあります。</p>
+<ul>
+<li><a href="#mirror">ミラー</a>、<a href="#before-after">前/後比較</a>と「比較位置」：どのビューでも使用します。</li>
+<li><a href="#light">ライト</a>（色の箱と角度のスライダー）、<a href="#model-reflect">モデル反映</a>、<a href="#uv-wire-3d">UVワイヤ 3D</a>、<a href="#hide-geometry">なぞって隠す</a>、<a href="#view-display">メッシュ・テクスチャの表示</a>、<a href="#stroke-options">UVまたぎ</a>：3Dビューで使用します。</li>
+<li><a href="#uv-wire-2d">UVワイヤ 2D</a>：2Dビューで使用します。</li>
+</ul>
+<p>ヘッダーに表示するボタンは、パネル管理の「<a href="panels.html#header-visibility">ヘッダーの表示</a>」で選択できます。</p>
+<h2 id="switch">ビューの切り替え</h2>
+<p>ヘッダーの「3D」「2D」「並べて表示」のタブで、ウィンドウに表示するビューを選択します。</p>
+<section class="item">
+<h3 id="view-mode-3d">3D</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-6">ヘッダー</a></dd></div>
+</dl>
+<p>3Dビューだけを表示します。3Dビューでは、モデルの表面に直接描画します。</p>
+<div class="gallery">
+<figure><img src="img/view_mode_3d.png?v=a9ede1a7" alt="「3D」" width="900" height="880" loading="lazy">
+<figcaption>「3D」</figcaption></figure>
+<figure><img src="img/view_mode_2d.png?v=d8018292" alt="「2D」" width="900" height="880" loading="lazy">
+<figcaption>「2D」</figcaption></figure>
+<figure><img src="img/view_mode_side.png?v=4a3f8f93" alt="「並べて表示」" width="900" height="880" loading="lazy">
+<figcaption>「並べて表示」</figcaption></figure></div>
+<p class="gallery-cap">同じ描画対象で、タブを1つずつ選択したとき</p>
+</section>
+<section class="item">
+<h3 id="view-mode-2d">2D</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-6">ヘッダー</a></dd></div>
+</dl>
+<p>2Dビューだけを表示します。2Dビューでは、テクスチャを平面の画像として編集します。</p>
+</section>
+<section class="item">
+<h3 id="view-mode-side">並べて表示</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-6">ヘッダー</a></dd></div>
+</dl>
+<p>3Dビューを左に、2Dビューを右に並べて表示します。<br>2つのビューの境目を左右にドラッグすると、ビューの幅の割合が変わります。</p>
+</section>
+<section class="item">
+<h3 id="detached-view-redirect">分離ウィンドウを前面へ</h3>
+<p>3Dビューと2Dビューを別ウィンドウにして、元のウィンドウの中に表示するビューが残っていないときに、ビューの場所にある 2 つのボタンです。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>ボタン</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">「分離ウィンドウを前面へ」</th><td>別ウィンドウにした3Dビューと2Dビューのウィンドウが、ほかのウィンドウの手前に表示されます。</td></tr>
+<tr><th scope="row">「ビューをメインに戻す」</th><td>別ウィンドウにしたビューのウィンドウが閉じ、ビューが元のウィンドウの中に戻ります。</td></tr>
+</tbody>
+</table></div>
+</section>
+<h2 id="common">共通</h2>
+<section class="item">
+<h3 id="pan">一時パン</h3>
+<dl class="spec">
+<div>
+<dt>キー</dt>
+<dd><span class="keys"><kbd>Space</kbd></span></dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-7">3Dビュー</a>、<a class="place" href="screen.html#area-8">2Dビュー</a></dd></div>
+</dl>
+<p><span class="keys"><kbd>Space</kbd></span> を押している間だけ、左ドラッグで表示の位置が上下左右に動きます。</p>
+</section>
+<section class="item">
+<h3 id="mirror">ミラー</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-6">ヘッダー</a></dd></div>
+</dl>
+<p>オンの間、モデルの左右の中心（モデルのローカル座標の X=0）を境に、描画した位置の反対側にも同じ線が描画されます。3Dビューでも2Dビューでも働きます。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">ミラー オフ</div><img src="img/view_stroke.png?v=1a478f50" alt="ミラー オフ" width="900" height="467" loading="lazy"></div>
+<div>
+<div class="pair-label">ミラー オン</div><img src="img/view_mirror.png?v=df075c96" alt="ミラー オン" width="900" height="467" loading="lazy"></div></div>
+<figcaption>3Dビューで、片方の頬に同じ線を描いたとき。ミラーがオンのときは、反対の頬にも同じ線が描かれる</figcaption></figure>
+<p>対象は、ブラシ、消しゴム、ぼかし / 指先、歪み変形、選択ペンです。</p>
+<p>ミラーをオンにすると、<a href="assist.html#ruler-symmetry">定規</a>はオフになります。定規をオンにすると、ミラーはオフになります。</p>
+</section>
+<section class="item">
+<h3 id="before-after">前/後比較</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-6">ヘッダー</a></dd></div>
+</dl>
+<p>オンの間、3Dビューと2Dビューに縦の分割線が表示されます。<br>分割線の左に、編集を始める前の元のテクスチャが表示され、左上に「変更前」と表示されます。<br>分割線の右に、現在の編集結果が表示され、右上に「変更後」と表示されます。</p>
+<figure class="shot zoomable"><a href="img/view_before_after.png?v=707de9b9" class="zoom-link" aria-label="前/後比較をオンにした3Dビューと2Dビュー。分割線の片側は元のテクスチャ、もう片側は頬に線を描いた後のテクスチャを拡大して表示"><img src="img/view_before_after.png?v=707de9b9" alt="前/後比較をオンにした3Dビューと2Dビュー。分割線の片側は元のテクスチャ、もう片側は頬に線を描いた後のテクスチャ" width="900" height="467" loading="lazy"></a>
+<figcaption>片方の頬に線を描いた後に、前/後比較をオンにしたとき</figcaption></figure>
+<p>分割線の位置は、「比較位置」のスライダー、またはビューの上の分割線のドラッグで変更します。</p>
+</section>
+<section class="item">
+<h3 id="reset-view">ビュー表示をリセット</h3>
+<dl class="spec">
+<div>
+<dt>キー</dt>
+<dd><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>0</kbd></span></dd></div>
+</dl>
+<p>表示している3Dビューと2Dビューを、どちらも全体が見える表示に戻します。<br>3Dビューは向きも正面に戻ります。2Dビューは回転と反転も元に戻ります。</p>
+</section>
+<h2 id="view3d">3Dビュー</h2>
+<section class="item">
+<h3 id="navigate-3d">視点</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>操作</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">右ドラッグ、または <span class="keys"><kbd>Alt</kbd></span> を押しながら左ドラッグ</th><td>モデルの周りを回るように、視点の向きが変わります。</td></tr>
+<tr><th scope="row"><a href="#pan">一時パン</a>の操作</th><td>表示の位置が上下左右に動きます。</td></tr>
+<tr><th scope="row">マウスの中ボタンでドラッグ</th><td>ツールを替えずに、表示の位置が上下左右に動きます。</td></tr>
+<tr><th scope="row">マウスホイールを回す</th><td>モデルとの距離が変わり、表示が拡大または縮小されます。</td></tr>
+</tbody>
+</table></div>
+</section>
+<section class="item">
+<h3 id="reset-3d">3Dビューリセット</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-7">3Dビュー</a> ＞ 上のボタン</dd></div>
+</dl>
+<p>向きを正面に戻し、描画対象の全体が見える位置と距離に戻します。</p>
+</section>
+<section class="item">
+<h3 id="preset-front">正面 / 背面 / 左 / 右</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-7">3Dビュー</a> ＞ 上のボタン</dd></div>
+</dl>
+<p>クリックしたボタンの方向から水平に見る向きになり、描画対象の全体が見える距離に戻ります。</p>
+<div class="gallery">
+<figure><img src="img/view_preset_front.png?v=044ee740" alt="「正面」" width="450" height="640" loading="lazy">
+<figcaption>「正面」</figcaption></figure>
+<figure><img src="img/view_preset_back.png?v=603a8585" alt="「背面」" width="450" height="640" loading="lazy">
+<figcaption>「背面」</figcaption></figure>
+<figure><img src="img/view_preset_left.png?v=29634912" alt="「左」" width="450" height="640" loading="lazy">
+<figcaption>「左」</figcaption></figure>
+<figure><img src="img/view_preset_right.png?v=a670aa1d" alt="「右」" width="450" height="640" loading="lazy">
+<figcaption>「右」</figcaption></figure></div>
+<p class="gallery-cap">4つのボタンを1つずつクリックしたとき</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>ボタン</th><th>ショートカットの名前</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">「正面」</th><td>「3D 正面ビュー」</td></tr>
+<tr id="preset-back"><th scope="row">「背面」</th><td>「3D 背面ビュー」</td></tr>
+<tr id="preset-left"><th scope="row">「左」</th><td>「3D 左ビュー」</td></tr>
+<tr id="preset-right"><th scope="row">「右」</th><td>「3D 右ビュー」</td></tr>
+</tbody>
+</table></div>
+<p>ショートカットは、<a href="shortcuts.html">ショートカット</a>の設定でキーを割り当てると使用できます。</p>
+</section>
+<section class="item">
+<h3 id="focus-cursor">3D カーソル位置へフォーカス</h3>
+<p>3Dビューで、カーソルの下にあるモデルの位置が視点の回転の中心になり、モデルとの距離が近づきます。<br>ボタンは無く、<a href="shortcuts.html">ショートカット</a>の設定でキーを割り当てて使用します。</p>
+</section>
+<section class="item">
+<h3 id="light">ライト</h3>
+<dl class="spec">
+<div>
+<dt>ライト角度</dt>
+<dd>-180〜180 度</dd></div>
+</dl>
+<p>3Dビューのモデルを照らす光の色と、光が当たる水平方向の角度を指定します。</p>
+<div class="gallery">
+<figure><img src="img/view_light_base.png?v=83e7bf13" alt="白、0 度" width="368" height="467" loading="lazy">
+<figcaption>白、0 度</figcaption></figure>
+<figure><img src="img/view_light_color.png?v=bf859a49" alt="色を橙" width="368" height="467" loading="lazy">
+<figcaption>色を橙</figcaption></figure>
+<figure><img src="img/view_light_angle.png?v=f0f55cde" alt="ライト角度 90 度" width="368" height="467" loading="lazy">
+<figcaption>ライト角度 90 度</figcaption></figure></div>
+<p class="gallery-cap">ライトの色と「ライト角度」を、1つずつ変えたとき。角度を変えると、陰の付く側が変わる</p>
+<p>3Dビューでの見え方だけが変わり、テクスチャには影響しません。</p>
+</section>
+<section class="item">
+<h3 id="model-reflect">モデル反映</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-6">ヘッダー</a></dd></div>
+</dl>
+<p>シーンにあるモデルの現在の姿勢を、3Dビューのモデルに取り込み直します。</p>
+<p>シーンのモデルの姿勢を変えたあとは、このボタンをクリックして取り込み直します。</p>
+</section>
+<section class="item">
+<h3 id="uv-wire-3d">UVワイヤ 3D</h3>
+<p>オンにすると、3Dビューのモデルに、メッシュの線（ワイヤ）が重ねて表示されます。<br>同じ切り替えが、補助パネルの「ワイヤ / 定規」にもあります。一方を切り替えると、もう一方も同じ状態になります。<br>線の色は、補助パネルの「<a href="assist.html#wire-color">ワイヤ色</a>」で変更します。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">UVワイヤ 3D オフ</div><img src="img/view_base_3d.png?v=83e7bf13" alt="UVワイヤ 3D オフ" width="368" height="467" loading="lazy"></div>
+<div>
+<div class="pair-label">UVワイヤ 3D オン</div><img src="img/view_uvwire_3d.png?v=502ddd75" alt="UVワイヤ 3D オン" width="368" height="467" loading="lazy"></div></div>
+<figcaption>3Dビューのモデルに、メッシュの線が重なる</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="hide-geometry">なぞって隠す</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-6">ヘッダー</a></dd></div>
+</dl>
+<p>モデルの面を一時的に隠します。<br>隠した面は表示されず、描画やクリックの対象にもなりません。</p>
+<div class="gallery">
+<figure><img src="img/view_hide_before.png?v=044ee740" alt="隠す前" width="450" height="640" loading="lazy">
+<figcaption>隠す前</figcaption></figure>
+<figure><img src="img/view_hide_after.png?v=02f11cbf" alt="ペン幅 80 でなぞった後" width="450" height="640" loading="lazy">
+<figcaption>ペン幅 80 でなぞった後</figcaption></figure></div>
+<p class="gallery-cap">「ペン」を選択して、額をなぞったとき。なぞった面が隠れて、モデルの内側が見える</p>
+<ol class="steps">
+<li>
+<div class="step-main">ヘッダーの「なぞって隠す」をクリックする。</div>
+<div class="step-sub">「なぞって隠す」の設定は、ツール欄の「ツールプロパティ」で指定します。</div></li>
+<li>
+<div class="step-main">「隠す」が選択されていることを確かめ、隠し方を「ペン」「メッシュ」「囲み」から選択する。</div></li>
+<li>
+<div class="step-main">ビューの上で、隠す面をなぞる、クリックする、または囲む。</div></li>
+<li>
+<div class="step-main">もう一度「なぞって隠す」のボタンをクリックする。</div>
+<div class="step-sub">「なぞって隠す」を選択する前に使用していたツールに戻ります。</div></li>
+</ol>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>設定</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">「隠す」 / 「表示に戻す」</th><td>「隠す」では、指定した面が隠れます。<br>「表示に戻す」では、同じ操作で、隠した面が表示に戻ります。</td></tr>
+<tr><th scope="row">「ペン」 / 「メッシュ」 / 「囲み」</th><td>「ペン」：ドラッグしたペンの円に触れた三角ポリゴンが対象になります。<br>「メッシュ」：クリックしたメッシュの全体が、すべてのマテリアルの部分を含めて対象になります。<br>「囲み」：ドラッグで囲み、中心が囲みの内側にある三角ポリゴンが対象になります。</td></tr>
+<tr><th scope="row">「ペン幅」</th><td>「ペン」を選択しているときの、ペンの円の直径（2〜256）です。値が大きいほど、1回のドラッグで広い範囲の面が対象になります。</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li>マウスのボタンを押してから離すまでの1回の操作が、取り消しの履歴の1件になります。取り消すと、その操作で変わった面だけが元に戻ります。</li>
+<li>2Dビューで囲んでいる途中に <span class="keys"><kbd>Esc</kbd></span> を押すと、その囲みが取り消されます。</li>
+<li>隠した状態は、Mesh Painter のウィンドウを開いている間だけのものです。テクスチャにも保存するデータにも影響しません。</li>
+<li>隠した面をまとめて表示に戻すには、「<a href="#show-all-hidden">すべて表示</a>」をクリックします。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="view-display">メッシュ・テクスチャの表示</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-6">ヘッダー</a></dd></div>
+</dl>
+<figure class="shot"><img src="img/win_view_display.png?v=fc989fbc" alt="「メッシュ・テクスチャの表示」の小窓。「他のメッシュを表示」「他のメッシュを更新」「他のテクスチャを表示」が縦に並ぶ" width="380" height="196" loading="lazy">
+<figcaption>面を隠していないときの「メッシュ・テクスチャの表示」の小窓。</figcaption></figure>
+<p>クリックして、3Dビューに表示するものを選択します。</p>
+</section>
+<section class="item">
+<h3 id="other-scene-meshes">他のメッシュを表示</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#view-display">「メッシュ・テクスチャの表示」小窓</a></dd></div>
+</dl>
+<p>オンにすると、編集していないシーンのメッシュも、オンにした時点の状態で3Dビューに表示されます。</p>
+<div class="gallery wide">
+<figure><img src="img/view_other_meshes_off.png?v=a39308d2" alt="オフ" width="900" height="640" loading="lazy">
+<figcaption>オフ</figcaption></figure>
+<figure><img src="img/view_other_meshes_on.png?v=194ed7f1" alt="オン" width="900" height="640" loading="lazy">
+<figcaption>オン</figcaption></figure></div>
+<p class="gallery-cap">顔（Body）だけを描画対象にしたときの3Dビュー（左）と2Dビュー（右）。オンにすると、髪や服など、編集していないメッシュも3Dビューに表示される</p>
+<p>「他のメッシュを更新」をクリックすると、シーンのメッシュの現在の状態が表示されます。「他のメッシュを表示」をオンにして使用します。</p>
+</section>
+<section class="item">
+<h3 id="other-edited-textures">他のテクスチャを表示</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#view-display">「メッシュ・テクスチャの表示」小窓</a></dd></div>
+</dl>
+<p>オンにすると、編集中のマテリアルにある、編集していないほかのテクスチャ（メッシュに重ねて表示されるもの）も、3Dビューに表示されます。</p>
+<div class="gallery wide">
+<figure><img src="img/view_other_tex_off.png?v=a39308d2" alt="オフ" width="900" height="640" loading="lazy">
+<figcaption>オフ</figcaption></figure>
+<figure><img src="img/view_other_tex_on.png?v=ff930caf" alt="オン" width="900" height="640" loading="lazy">
+<figcaption>オン</figcaption></figure></div>
+<p class="gallery-cap">顔（Body）のマテリアルに、「メインテクスチャ 2」として赤い縞を割り当て、「メインテクスチャ」だけを描画対象にしたとき。縞は編集していないテクスチャで、オンのときだけ3Dビューに表示される</p>
+</section>
+<section class="item">
+<h3 id="show-all-hidden">すべて表示</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#view-display">「メッシュ・テクスチャの表示」小窓</a></dd></div>
+</dl>
+<p>「<a href="#hide-geometry">なぞって隠す</a>」で隠した面を、すべて表示に戻します。<br>1回のクリックが、取り消しの履歴の1件になります。</p>
+</section>
+<section class="item">
+<h3 id="stroke-options">UVまたぎ</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-6">ヘッダー</a></dd></div>
+</dl>
+<figure class="shot"><img src="img/win_stroke_options.png?v=5bf8d6c7" alt="「UVまたぎ」の小窓。「複数メッシュをまたぐ」と「UVをまたぐ」が縦に並び、どちらも ON になっている" width="400" height="169" loading="lazy">
+<figcaption>「UVまたぎ」の小窓。</figcaption></figure>
+<p>クリックして、3Dビューで描画した1本の線が、どこまで届くかを選択します。</p>
+</section>
+<section class="item">
+<h3 id="paint-across-meshes">複数メッシュをまたぐ</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#stroke-options">「UVまたぎ」小窓</a></dd></div>
+<div>
+<dt>Unity</dt>
+<dd>のプロジェクトごとに保存</dd></div>
+</dl>
+<p>オンにすると、3Dビューで描画した1本の線が、線が触れた別の描画対象にも続けて描画されます。<br>またぐ先になるのは、ヘッダーのタブに追加したテクスチャ（<a href="target.html#add-texture">テクスチャを追加</a>）です。</p>
+<div class="gallery">
+<figure><img src="img/view_across_mesh_off.png?v=be7786bf" alt="複数メッシュをまたぐ オフ" width="317" height="287" loading="lazy">
+<figcaption>複数メッシュをまたぐ オフ</figcaption></figure>
+<figure><img src="img/view_across_mesh_on.png?v=a26fa490" alt="複数メッシュをまたぐ オン" width="317" height="287" loading="lazy">
+<figcaption>複数メッシュをまたぐ オン</figcaption></figure></div>
+<p class="gallery-cap">顔と髪の2つを描画対象にして、顔から髪の毛束の上へ1本の線を描いたとき。オンのときだけ、髪の毛束にも線が描かれる</p>
+<p>ロックした描画対象の上をなぞったときの動作は、ブラシの「<a href="tool-brush.html#in-3d">3Dビューで描画するときの動作</a>」を参照してください。</p>
+</section>
+<section class="item">
+<h3 id="paint-across-uv">UVをまたぐ</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#stroke-options">「UVまたぎ」小窓</a></dd></div>
+<div>
+<dt>Unity</dt>
+<dd>のプロジェクトごとに保存</dd></div>
+</dl>
+<p>オンにすると、3Dビューで描画した線が、同じメッシュの中で、UV の上では離れている領域（別のUV島）にも描画されます。</p>
+<p>オフにすると、線は、描き始めたUV島の中だけに描画されます。<br>ぼかし / 指先、歪み変形も同じ動作になります。</p>
+<div class="gallery">
+<figure><img src="img/view_across_uv_off.png?v=55253cf5" alt="UVをまたぐ オフ" width="900" height="467" loading="lazy">
+<figcaption>UVをまたぐ オフ</figcaption></figure>
+<figure><img src="img/view_across_uv_on.png?v=00fc8791" alt="UVをまたぐ オン" width="900" height="467" loading="lazy">
+<figcaption>UVをまたぐ オン</figcaption></figure></div>
+<p class="gallery-cap">額から目を通って頬まで、1本の線を描いたとき。オフでは、目のUV島に線が描かれず、2Dビューの線が顔のUV島の境で途切れる。オンでは、目のUV島にも線が続く</p>
+</section>
+<h2 id="view2d">2Dビュー</h2>
+<section class="item">
+<h3 id="zoom-2d">拡大と縮小</h3>
+<p>2Dビューの上でマウスホイールを回すと、カーソルの位置を中心に、表示が拡大または縮小されます。<br>表示の位置は、<a href="#pan">一時パン</a>の操作か、マウスの中ボタンのドラッグで動かします。</p>
+</section>
+<section class="item">
+<h3 id="reset-2d">2Dビューリセット</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-8">2Dビュー</a> ＞ 上のボタン</dd></div>
+</dl>
+<p>表示を等倍（100%）にして中央に戻し、回転と反転も元に戻します。</p>
+</section>
+<section class="item">
+<h3 id="rotate-left">左回転 / 右回転</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-8">2Dビュー</a> ＞ 上のボタン、<a href="assist.html#assist">補助パネル</a> ＞ 2Dビュー</dd></div>
+<div>
+<dt>キー</dt>
+<dd><span class="keys"><kbd>-</kbd></span>（左回転）、<span class="keys"><kbd>=</kbd></span>（右回転）</dd></div>
+</dl>
+<p>2Dビューの表示を、15 度ずつ回転します。<br>表示だけが回転し、テクスチャは回転しません。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>ボタン</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">「左回転」</th><td>表示が左へ 15 度回転します。</td></tr>
+<tr id="rotate-right"><th scope="row">「右回転」</th><td>表示が右へ 15 度回転します。</td></tr>
+</tbody>
+</table></div>
+</section>
+<section class="item">
+<h3 id="reset-display">表示リセット</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-8">2Dビュー</a> ＞ 上のボタン、<a href="assist.html#assist">補助パネル</a> ＞ 2Dビュー</dd></div>
+</dl>
+<p>2Dビューの回転と、左右反転、上下反転を元に戻します。表示の倍率と位置は変わりません。</p>
+<p>ショートカットの「2Dビュー回転リセット」は、回転だけを元に戻し、反転は変えません。キーは<a href="shortcuts.html">ショートカット</a>で割り当てます。</p>
+</section>
+<section class="item">
+<h3 id="flip-h">左右反転 / 上下反転</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-8">2Dビュー</a> ＞ 上のボタン、<a href="assist.html#assist">補助パネル</a> ＞ 2Dビュー</dd></div>
+<div>
+<dt>キー</dt>
+<dd><span class="keys"><kbd>H</kbd></span>（左右反転）</dd></div>
+</dl>
+<p>2Dビューの表示を、鏡に映したように反転します。<br>表示だけが反転し、テクスチャは反転しません。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">反転なし</div><img src="img/view_flip_base.png?v=de33a474" alt="反転なし" width="441" height="444" loading="lazy"></div>
+<div>
+<div class="pair-label">左右反転</div><img src="img/view_flip_h.png?v=3b819920" alt="左右反転" width="441" height="444" loading="lazy"></div></div>
+<figcaption>片方の頬に線を描いた後に、左右反転をクリックしたとき。テクスチャは反転しない</figcaption></figure>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>ボタン</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">「左右反転」</th><td>表示の左右が入れ替わります。</td></tr>
+<tr id="flip-v"><th scope="row">「上下反転」</th><td>表示の上下が入れ替わります。ショートカットはありません。</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li>左右反転は、確定前の操作の途中でも使用できます。確定前の操作はそのまま残ります。</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="uv-wire-2d">UVワイヤ 2D</h3>
+<p>オンにすると、2Dビューのテクスチャに、UV の線（ワイヤ）が重ねて表示されます。<br>同じ切り替えが、補助パネルの「ワイヤ / 定規」にもあります。一方を切り替えると、もう一方も同じ状態になります。<br>線の色は、補助パネルの「<a href="assist.html#wire-color">ワイヤ色</a>」で変更します。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">UVワイヤ 2D オフ</div><img src="img/view_base_2d.png?v=0a7461a3" alt="UVワイヤ 2D オフ" width="441" height="444" loading="lazy"></div>
+<div>
+<div class="pair-label">UVワイヤ 2D オン</div><img src="img/view_uvwire_2d.png?v=8cf11d70" alt="UVワイヤ 2D オン" width="441" height="444" loading="lazy"></div></div>
+<figcaption>2Dビューのテクスチャに、UV の線が重なる</figcaption></figure>
+</section>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="assist.html">補助パネル</a>：定規（対称、直線、同心円）、ワイヤの色、バリュー表示は、補助パネルとバリューパネルにあります。</li>
+<li><a href="panels.html#detached-view-3d">パネル配置</a>：3Dビューと2Dビューを、別ウィンドウにして別のモニターへ移動できます。</li>
+<li><a href="prefs.html">環境設定</a>：「透過部: チェッカー」と「グリッド線を表示」は、「設定」ウィンドウにあります。</li>
+<li><a href="shortcuts.html">ショートカット</a>：視点のボタンと回転のボタンに、キーを割り当てられます。</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#header">ヘッダー</a></li>
+<li class="l2"><a href="#switch">ビューの切り替え</a></li>
+<li class="l3"><a href="#view-mode-3d">3D</a></li>
+<li class="l3"><a href="#view-mode-2d">2D</a></li>
+<li class="l3"><a href="#view-mode-side">並べて表示</a></li>
+<li class="l3"><a href="#detached-view-redirect">分離ウィンドウを前面へ</a></li>
+<li class="l2"><a href="#common">共通</a></li>
+<li class="l3"><a href="#pan">一時パン</a></li>
+<li class="l3"><a href="#mirror">ミラー</a></li>
+<li class="l3"><a href="#before-after">前/後比較</a></li>
+<li class="l3"><a href="#reset-view">ビュー表示をリセット</a></li>
+<li class="l2"><a href="#view3d">3Dビュー</a></li>
+<li class="l3"><a href="#navigate-3d">視点</a></li>
+<li class="l3"><a href="#reset-3d">3Dビューリセット</a></li>
+<li class="l3"><a href="#preset-front">正面 / 背面 / 左 / 右</a></li>
+<li class="l3"><a href="#focus-cursor">3D カーソル位置へフォーカス</a></li>
+<li class="l3"><a href="#light">ライト</a></li>
+<li class="l3"><a href="#model-reflect">モデル反映</a></li>
+<li class="l3"><a href="#uv-wire-3d">UVワイヤ 3D</a></li>
+<li class="l3"><a href="#hide-geometry">なぞって隠す</a></li>
+<li class="l3"><a href="#view-display">メッシュ・テクスチャの表示</a></li>
+<li class="l3"><a href="#other-scene-meshes">他のメッシュを表示</a></li>
+<li class="l3"><a href="#other-edited-textures">他のテクスチャを表示</a></li>
+<li class="l3"><a href="#show-all-hidden">すべて表示</a></li>
+<li class="l3"><a href="#stroke-options">UVまたぎ</a></li>
+<li class="l3"><a href="#paint-across-meshes">複数メッシュをまたぐ</a></li>
+<li class="l3"><a href="#paint-across-uv">UVをまたぐ</a></li>
+<li class="l2"><a href="#view2d">2Dビュー</a></li>
+<li class="l3"><a href="#zoom-2d">拡大と縮小</a></li>
+<li class="l3"><a href="#reset-2d">2Dビューリセット</a></li>
+<li class="l3"><a href="#rotate-left">左回転 / 右回転</a></li>
+<li class="l3"><a href="#reset-display">表示リセット</a></li>
+<li class="l3"><a href="#flip-h">左右反転 / 上下反転</a></li>
+<li class="l3"><a href="#uv-wire-2d">UVワイヤ 2D</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

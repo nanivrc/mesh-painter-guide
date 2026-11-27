@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ぼかし / 指先 | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-2">ツール</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg>ぼかし / 指先</h1>
+<dl class="facts">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-1">ツール</a> ＞ 描く</dd></div>
+<div>
+<dt>ショートカット</dt>
+<dd><span class="keys"><kbd>S</kbd></span></dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#use">使い方</a></li>
+<li class="l2"><a href="#modes">ぼかしと指先</a></li>
+<li class="l2"><a href="#props">ツール欄</a></li>
+<li class="l3"><a href="#size">サイズ (px)</a></li>
+<li class="l3"><a href="#blur-strength">ぼかし強度 (%)</a></li>
+<li class="l3"><a href="#smudge-strength">引きずり強度 (%)</a></li>
+<li class="l3"><a href="#size-presets">サイズ一覧</a></li>
+<li class="l3"><a href="#adjust">調整 ▼</a></li>
+<li class="l2"><a href="#brush-settings">サブツール設定</a></li>
+<li class="l2"><a href="#rules">仕様</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">使う前</div><img src="img/res_blur_before.png?v=32902e4c" alt="使う前" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">使った後</div><img src="img/res_blur_after.png?v=ee772b15" alt="使った後" width="382" height="212" loading="lazy"></div></div>
+<figcaption>「ぼかし」で、赤と青の境目を左右になぞった結果</figcaption></figure>
+<h2 id="use">使い方</h2>
+<ol class="steps">
+<li>
+<div class="step-main">ツール欄 ＞ 描く ＞ ぼかし / 指先のボタンをクリックする。</div></li>
+<li>
+<div class="step-main">「サブツール」の一覧から、使用する行を選択する。</div></li>
+<li>
+<div class="step-main">「サイズ (px)」で効果の幅を、「ぼかし強度 (%)」または「引きずり強度 (%)」で効果の強さを指定する。</div></li>
+<li>
+<div class="step-main">3Dビューのモデルの上、または2Dビューのテクスチャの上をドラッグする。</div>
+<div class="step-sub">レイヤーパネルで選択しているレイヤーの、なぞった部分が変化します。</div></li>
+</ol>
+<h2 id="modes">ぼかしと指先</h2>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>サブツールの種類</th><th>なぞった結果</th><th>最初から入っているサブツール</th></tr>
+</thead>
+<tbody>
+<tr id="mode-blur"><th scope="row">ぼかし</th><td>なぞった部分の色が、周囲の色と混ざってぼやけます。色の位置は動きません。</td><td>「やわらかぼかし」「細部ぼかし」「広いぼかし」「広い肌ぼかし」「絵具ぼかし」</td></tr>
+<tr id="mode-smudge"><th scope="row">指先</th><td>ドラッグを始めた側の色が、ドラッグした方向へ引きずられて伸びます。</td><td>「指先」「細部なじませ指先」「絵具指先」</td></tr>
+</tbody>
+</table></div>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">ぼかし</div><img src="img/res_blur_after.png?v=ee772b15" alt="ぼかし" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">指先</div><img src="img/res_smudge_after.png?v=8ef914be" alt="指先" width="382" height="212" loading="lazy"></div></div>
+<figcaption>赤と青の線の上を、上から下へなぞったとき。ぼかしは色が混ざり、指先は色が引きずられる</figcaption></figure>
+<h2 id="props">ツール欄</h2>
+<figure class="shot"><img src="img/tool_blur.png?v=637acf32" alt="ぼかし / 指先を選択したときのツール欄" width="321" height="679" loading="lazy">
+<figcaption>ぼかしのサブツールを選択したときのツール欄</figcaption></figure>
+<section class="item">
+<h3 id="size">サイズ (px)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>1〜4096</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツールプロパティ</a></dd></div>
+</dl>
+<p>効果がかかる幅です。<br>変更した値は、選択中のサブツールの設定として保存されます。<br>キーとドラッグでの変更は、ブラシの「<a href="tool-brush.html#size">サイズ (px)</a>」と同じ操作です。</p>
+<div class="gallery">
+<figure><img src="img/tool-blur_size_40.png?v=59a7edb0" alt="サイズ 40" width="382" height="212" loading="lazy">
+<figcaption>サイズ 40</figcaption></figure>
+<figure><img src="img/tool-blur_size_240.png?v=604a52c2" alt="サイズ 240" width="382" height="212" loading="lazy">
+<figcaption>サイズ 240</figcaption></figure></div>
+<p class="gallery-cap">赤と青の帯の境目を、同じ線で 2 回ぼかしたとき</p>
+</section>
+<section class="item">
+<h3 id="blur-strength">ぼかし強度 (%)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜100</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツールプロパティ</a></dd></div>
+<div>
+<dt>条件</dt>
+<dd>ぼかしのサブツールを選択しているとき</dd></div>
+</dl>
+<p>元の色と、ぼかした色を混ぜる割合です。</p>
+<div class="gallery">
+<figure><img src="img/tool-blur_base.png?v=32902e4c" alt="ぼかす前" width="382" height="212" loading="lazy">
+<figcaption>ぼかす前</figcaption></figure>
+<figure><img src="img/tool-blur_str20.png?v=71e1c663" alt="ぼかし強度 20" width="382" height="212" loading="lazy">
+<figcaption>ぼかし強度 20</figcaption></figure>
+<figure><img src="img/tool-blur_str60.png?v=3f111238" alt="ぼかし強度 60" width="382" height="212" loading="lazy">
+<figcaption>ぼかし強度 60</figcaption></figure>
+<figure><img src="img/tool-blur_str100.png?v=40dc13d1" alt="ぼかし強度 100" width="382" height="212" loading="lazy">
+<figcaption>ぼかし強度 100</figcaption></figure></div>
+<p class="gallery-cap">「やわらかぼかし」で、赤と青の境目を左右になぞったとき。値が大きいほど、境目の色が混ざる</p>
+</section>
+<section class="item">
+<h3 id="smudge-strength">引きずり強度 (%)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜100</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツールプロパティ</a></dd></div>
+<div>
+<dt>条件</dt>
+<dd>指先のサブツールを選択しているとき</dd></div>
+</dl>
+<p>元の色と、引きずってきた色を混ぜる割合です。<br>値が大きいほど、色が長く伸びます。値が小さいほど、元の色が残り、色の伸びが短くなります。</p>
+<div class="gallery">
+<figure><img src="img/tool-blur_base.png?v=32902e4c" alt="引きずる前" width="382" height="212" loading="lazy">
+<figcaption>引きずる前</figcaption></figure>
+<figure><img src="img/tool-smudge_str30.png?v=f5324a93" alt="引きずり強度 30" width="382" height="212" loading="lazy">
+<figcaption>引きずり強度 30</figcaption></figure>
+<figure><img src="img/tool-smudge_str60.png?v=b3edc0d3" alt="引きずり強度 60" width="382" height="212" loading="lazy">
+<figcaption>引きずり強度 60</figcaption></figure>
+<figure><img src="img/tool-smudge_str100.png?v=8ef914be" alt="引きずり強度 100" width="382" height="212" loading="lazy">
+<figcaption>引きずり強度 100</figcaption></figure></div>
+<p class="gallery-cap">「指先」で、赤と青の帯の上を、上から下へ3本なぞったとき。値が大きいほど、色が長く伸びる</p>
+</section>
+<section class="item">
+<h3 id="size-presets">サイズ一覧</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツール設定</a></dd></div>
+</dl>
+<p>クリックすると、選択中のサブツールの「サイズ (px)」がボタンの数値になります。<br>ブラシの「<a href="tool-brush.html#size-presets">サイズの一覧</a>」と同じボタンです。</p>
+</section>
+<section class="item">
+<h3 id="adjust">調整 ▼</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-3">ツールプロパティ</a></dd></div>
+</dl>
+<p>クリックして、手ブレ補正と筆圧の設定（<a href="tool-common.html#global-input">全体入力設定</a>）を指定します。</p>
+<div class="gallery">
+<figure><img src="img/tool-blur_adjust.png?v=3de63220" alt="「調整 ▲」を開いた状態" width="321" height="376" loading="lazy">
+<figcaption>「調整 ▲」を開いた状態</figcaption></figure></div>
+<p class="gallery-cap">「調整 ▼」をクリックしたときの「ツールプロパティ」（ぼかし / 指先）</p>
+</section>
+<h2 id="brush-settings">サブツール設定</h2>
+<p>サブツールの一覧で行をダブルクリックして、ぼかしの行では「ぼかし設定」、指先の行では「指先設定」ウィンドウで指定します。</p>
+<ul>
+<li><a href="brush-list.html">ブラシ一覧</a>：サブツールの追加、複製、削除、並べ替え</li>
+<li><a href="bs-window.html">ブラシ設定ウィンドウ</a>：ウィンドウの使い方と、区分ごとの項目</li>
+</ul>
+<h2 id="rules">仕様</h2>
+<ul>
+<li>2Dビューのぼかしは、UV島の境界で区切らず、テクスチャ全体を1枚の画像としてぼかします。</li>
+<li>3Dビューでの、メッシュが重なっている場所の扱い、「UVをまたぐ」と「複数メッシュをまたぐ」の扱い、定規がオンの間の扱いは、<a href="tool-brush.html#in-3d">ブラシの3Dビューでの動作</a>と同じです。</li>
+</ul>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="tool-warp.html">歪み変形</a>：色を混ぜずに、描画した内容の形を動かします。</li>
+<li><a href="tool-common.html#global-input">ツールの共通操作</a>：手ブレ補正と筆圧の設定は、ぼかし / 指先にも適用されます。</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#use">使い方</a></li>
+<li class="l2"><a href="#modes">ぼかしと指先</a></li>
+<li class="l2"><a href="#props">ツール欄</a></li>
+<li class="l3"><a href="#size">サイズ (px)</a></li>
+<li class="l3"><a href="#blur-strength">ぼかし強度 (%)</a></li>
+<li class="l3"><a href="#smudge-strength">引きずり強度 (%)</a></li>
+<li class="l3"><a href="#size-presets">サイズ一覧</a></li>
+<li class="l3"><a href="#adjust">調整 ▼</a></li>
+<li class="l2"><a href="#brush-settings">サブツール設定</a></li>
+<li class="l2"><a href="#rules">仕様</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

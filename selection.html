@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>選択範囲 | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-2">ツール</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg>選択範囲</h1>
+<dl class="facts">
+<div>
+<dt>場所</dt>
+<dd><a href="#selection-panel">「選択範囲」小窓</a>、<a class="place" href="screen.html#area-9">レイヤーの右クリックメニュー</a></dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#about">概要</a></li>
+<li class="l2"><a href="#combine">重ね方</a></li>
+<li class="l2"><a href="#selection-panel">「選択範囲」小窓</a></li>
+<li class="l2"><a href="#panel-items">小窓（選択範囲あり）</a></li>
+<li class="l3"><a href="#clear-selection">キャンセル</a></li>
+<li class="l3"><a href="#invert">反転</a></li>
+<li class="l3"><a href="#amount">量の欄 (px)</a></li>
+<li class="l3"><a href="#expand">拡張</a></li>
+<li class="l3"><a href="#shrink">縮小</a></li>
+<li class="l3"><a href="#feather">ぼかし</a></li>
+<li class="l3"><a href="#fill">塗りつぶし</a></li>
+<li class="l3"><a href="#flip-copy-horizontal">左右反転コピー</a></li>
+<li class="l3"><a href="#flip-copy-vertical">上下反転コピー</a></li>
+<li class="l2"><a href="#transform">移動と変形</a></li>
+<li class="l3"><a href="#move">移動</a></li>
+<li class="l3"><a href="#move-items">移動中</a></li>
+<li class="l2"><a href="#copy-paste">コピーと貼り付け</a></li>
+<li class="l3"><a href="#copy">コピー</a></li>
+<li class="l3"><a href="#paste">貼り付け</a></li>
+<li class="l2"><a href="#other">全選択とマスク作成</a></li>
+<li class="l3"><a href="#select-all">全選択</a></li>
+<li class="l3"><a href="#mask-from-selection">選択範囲からマスクを作成</a></li>
+<li class="l2"><a href="#shortcuts">ショートカット</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<h2 id="about">概要</h2>
+<p>選択範囲は、テクスチャの上で「描画を反映する場所」を限定する範囲です。<br>選択範囲がある間、ブラシ、消しゴム、グラデーション、塗りつぶしの結果は、選択範囲の内側にだけ反映され、外側は変化しません。</p>
+<p>選択範囲には濃さがあります。<br><a href="#feather">ぼかし</a>を実行した選択範囲の縁や、<a href="tool-select-pen.html">選択ペン</a>の赤い面が薄い場所は、薄い選択範囲になります。薄い場所では、描画も薄く反映されます。</p>
+<ul>
+<li><a href="tool-select-rect.html">矩形選択</a>：ドラッグした長方形</li>
+<li><a href="tool-select-lasso.html">なげなわ選択</a>：ドラッグした軌跡で囲んだ形</li>
+<li><a href="tool-select-color.html">色域選択</a>：クリックした位置の色に近い範囲</li>
+<li><a href="tool-select-pen.html">選択ペン</a>：ブラシでなぞった場所</li>
+</ul>
+<h2 id="combine">重ね方</h2>
+<p>新しく囲んだ範囲を、すでにある選択範囲とどう重ねるかの指定です。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>重ね方</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr id="combine-new"><th scope="row">「新規選択」</th><td>すでにある選択範囲を解除し、囲んだ範囲だけを選択範囲にします。</td></tr>
+<tr id="combine-add"><th scope="row">「追加選択」</th><td>すでにある選択範囲に、囲んだ範囲を足します。</td></tr>
+<tr id="combine-subtract"><th scope="row">「部分解除」</th><td>すでにある選択範囲から、囲んだ範囲を除きます。</td></tr>
+<tr id="combine-intersect"><th scope="row">「選択中を選択」</th><td>すでにある選択範囲と、囲んだ範囲が重なる部分だけを残します。</td></tr>
+</tbody>
+</table></div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>ツール</th><th>指定する場所</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">矩形選択、なげなわ選択</th><td>「ツール設定」の重ね方の切り替え（<a href="tool-select-rect.html#combine">矩形選択の項目</a>）。<br><span class="keys"><kbd>Shift</kbd></span> を押しながらドラッグすると、切り替えの選択にかかわらず「追加選択」になります。<br><span class="keys"><kbd>Ctrl</kbd></span> を押しながらのドラッグは色の取得になるため、キーで「部分解除」「選択中を選択」にはできません。</td></tr>
+<tr><th scope="row">色域選択</th><td>「選択を確定」をクリックするときに押しているキー（<a href="tool-select-color.html#confirm">選択を確定</a>）。<br>キーなしは「新規選択」、<span class="keys"><kbd>Shift</kbd></span> は「追加選択」、<span class="keys"><kbd>Ctrl</kbd></span> は「部分解除」、<span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd></span> は「選択中を選択」です。</td></tr>
+<tr><th scope="row">選択ペン</th><td>編集を始めたときの選択範囲に、「選択追加」「選択消し」でなぞって足し引きします。</td></tr>
+</tbody>
+</table></div>
+<h2 id="selection-panel">「選択範囲」小窓</h2>
+<p>選択範囲に対する操作は、「選択範囲」の小窓のボタンで実行します。<br>見出しをドラッグすると移動でき、Mesh Painter のウィンドウの外へも出せます。</p>
+<p>選択範囲があるときは<a href="#panel-items">選択範囲ありの項目</a>を、選択範囲の移動中は<a href="#move-items">移動中の項目</a>を、選択ペンの編集中は<a href="tool-select-pen.html#panel">選択ペンの小窓</a>の項目を使います。</p>
+<h2 id="panel-items">小窓（選択範囲あり）</h2>
+<p>選択範囲があるときに、「選択範囲」の小窓で使う項目です。</p>
+<section class="item">
+<h3 id="clear-selection">キャンセル</h3>
+<dl class="spec">
+<div>
+<dt>キー</dt>
+<dd><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>D</kbd></span>（2Dビューを操作しているとき）</dd></div>
+</dl>
+<p>選択範囲を解除します。<br>選択範囲の移動中に実行すると、移動を取り消してから、選択範囲を解除します。</p>
+<ul>
+<li>「選択範囲」の小窓の「キャンセル」</li>
+<li>矩形選択、なげなわ選択の「ツール設定」の「キャンセル」</li>
+<li><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>D</kbd></span>（<a href="#shortcuts">ショートカット</a>）</li>
+</ul>
+<p>色域選択で「選択を確定」をクリックした直後は、色域選択の「キャンセル」と <span class="keys"><kbd>Esc</kbd></span> でも、確定した選択範囲が解除されます。</p>
+</section>
+<section class="item">
+<h3 id="invert">反転</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#selection-panel">「選択範囲」小窓</a></dd></div>
+</dl>
+<p>選択範囲の内側と外側を入れ替えます。<br>薄い選択範囲の場所は、濃さが逆になります。</p>
+<div class="gallery">
+<figure><img src="img/selection_base.png?v=6b74c871" alt="元の選択範囲" width="255" height="255" loading="lazy">
+<figcaption>元の選択範囲</figcaption></figure>
+<figure><img src="img/selection_invert.png?v=2e0f4b9b" alt="反転" width="255" height="255" loading="lazy">
+<figcaption>反転</figcaption></figure></div>
+<p class="gallery-cap">中央の長方形を選択して操作した後、選択範囲を紫の描画色で塗りつぶしたとき</p>
+</section>
+<section class="item">
+<h3 id="amount">量の欄 (px)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>1〜128（整数）</dd></div>
+<div>
+<dt>場所</dt>
+<dd><a href="#selection-panel">「選択範囲」小窓</a></dd></div>
+</dl>
+<p>「拡張」「縮小」「ぼかし」が使用する量を、テクスチャの画素数で指定します。</p>
+</section>
+<section class="item">
+<h3 id="expand">拡張</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#selection-panel">「選択範囲」小窓</a></dd></div>
+</dl>
+<p>選択範囲の縁を、<a href="#amount">量の欄</a>の画素数だけ外側へ広げます。</p>
+<div class="gallery">
+<figure><img src="img/selection_base.png?v=6b74c871" alt="元の選択範囲" width="255" height="255" loading="lazy">
+<figcaption>元の選択範囲</figcaption></figure>
+<figure><img src="img/selection_expand.png?v=898a420e" alt="拡張（量 40）" width="255" height="255" loading="lazy">
+<figcaption>拡張（量 40）</figcaption></figure></div>
+<p class="gallery-cap">中央の長方形を選択して操作した後、選択範囲を紫の描画色で塗りつぶしたとき</p>
+</section>
+<section class="item">
+<h3 id="shrink">縮小</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#selection-panel">「選択範囲」小窓</a></dd></div>
+</dl>
+<p>選択範囲の縁を、<a href="#amount">量の欄</a>の画素数だけ内側へ狭めます。</p>
+<div class="gallery">
+<figure><img src="img/selection_base.png?v=6b74c871" alt="元の選択範囲" width="255" height="255" loading="lazy">
+<figcaption>元の選択範囲</figcaption></figure>
+<figure><img src="img/selection_shrink.png?v=2ed0a66b" alt="縮小（量 40）" width="255" height="255" loading="lazy">
+<figcaption>縮小（量 40）</figcaption></figure></div>
+<p class="gallery-cap">中央の長方形を選択して操作した後、選択範囲を紫の描画色で塗りつぶしたとき</p>
+</section>
+<section class="item">
+<h3 id="feather">ぼかし</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#selection-panel">「選択範囲」小窓</a></dd></div>
+</dl>
+<p>選択範囲の境界を、<a href="#amount">量の欄</a>の画素数の幅でぼかします。<br>実行した後は、選択範囲の縁が、内側から外側へ向かって徐々に薄くなります。この状態で描画や塗りつぶしを行うと、縁の部分は薄く反映され、境界が目立たなくなります。</p>
+<div class="gallery">
+<figure><img src="img/selection_base.png?v=6b74c871" alt="元の選択範囲" width="255" height="255" loading="lazy">
+<figcaption>元の選択範囲</figcaption></figure>
+<figure><img src="img/selection_feather.png?v=03554fcd" alt="ぼかし（量 40）" width="255" height="255" loading="lazy">
+<figcaption>ぼかし（量 40）</figcaption></figure></div>
+<p class="gallery-cap">中央の長方形を選択して操作した後、選択範囲を紫の描画色で塗りつぶしたとき</p>
+</section>
+<section class="item">
+<h3 id="fill">塗りつぶし</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#selection-panel">「選択範囲」小窓</a></dd></div>
+</dl>
+<p>選択範囲の内側を、描画色で塗りつぶします。<br>塗りつぶす先は、レイヤーパネルで選択しているレイヤーです。レイヤーマスクを編集しているときは、マスクが塗りつぶされます。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">塗りつぶす前</div><img src="img/selection_fill_before.png?v=10baf2a1" alt="塗りつぶす前" width="382" height="212" loading="lazy"></div>
+<div>
+<div class="pair-label">黄色で塗りつぶした後</div><img src="img/selection_fill_after.png?v=15c3cabf" alt="黄色で塗りつぶした後" width="382" height="212" loading="lazy"></div></div>
+<figcaption>青い帯の上に長方形の選択範囲を作り、描画色を黄色にして「塗りつぶし」を実行したとき</figcaption></figure>
+<ul>
+<li>透明度ロックがオンのレイヤーでは、すでに描画されている画素だけが描画色になります。</li>
+</ul>
+<p>レイヤーパネルで、レイヤーを右クリックして「選択範囲を描画色で塗りつぶし」を選択しても、同じ操作になります。この場合は、右クリックしたレイヤーが選択されてから塗りつぶされます。<br>選択範囲が無いときは、同じメニューの「レイヤー全体を描画色で塗りつぶし」で、レイヤー全体を塗りつぶします（<a href="layers.html">レイヤー</a>）。</p>
+</section>
+<section class="item">
+<h3 id="flip-copy-horizontal">左右反転コピー</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#selection-panel">「選択範囲」小窓</a></dd></div>
+<div>
+<dt>対象</dt>
+<dd>フィルターレイヤー以外</dd></div>
+</dl>
+<p>選択しているレイヤーの、選択範囲の内側の画素を、左右に反転して新しいレイヤーに複製します。</p>
+<div class="gallery">
+<figure><img src="img/selection_flip_before.png?v=462b2218" alt="元（選択範囲の長方形）" width="340" height="340" loading="lazy">
+<figcaption>元（選択範囲の長方形）</figcaption></figure>
+<figure><img src="img/selection_flip_horizontal.png?v=4247154f" alt="左右反転コピー後" width="340" height="340" loading="lazy">
+<figcaption>左右反転コピー後</figcaption></figure></div>
+<p class="gallery-cap">赤と青の点を描いたレイヤーで、点を含む長方形を選択して、「左右反転コピー」を実行したとき。長方形の中央を軸にした、左右が逆の複製が重なる</p>
+<ul>
+<li>反転の軸は、選択範囲を囲む長方形の中央を通る縦の線です。複製は、元と同じ位置に、左右が逆になって配置されます。</li>
+<li>新しいレイヤーは「反転コピーレイヤー」という名前で、元のレイヤーのすぐ上に作成され、選択された状態になります。不透明度、合成モード、クリッピングは、元のレイヤーと同じになります。</li>
+<li>選択範囲の移動中に実行すると、移動を確定してから複製します。</li>
+</ul>
+<p>レイヤーパネルで、レイヤーを右クリックして「選択範囲を反転コピー (左右)」を選択しても、同じ操作になります。<br>選択範囲が無いときは、同じメニューの「レイヤー全体を反転コピー (左右)」で、レイヤー全体を複製します（<a href="layers.html">レイヤー</a>）。</p>
+</section>
+<section class="item">
+<h3 id="flip-copy-vertical">上下反転コピー</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#selection-panel">「選択範囲」小窓</a></dd></div>
+<div>
+<dt>対象</dt>
+<dd>フィルターレイヤー以外</dd></div>
+</dl>
+<p>選択範囲の内側の画素を、上下に反転して新しいレイヤーに複製します。<br>反転の軸が、選択範囲を囲む長方形の中央を通る横の線になります。ほかの動作は「<a href="#flip-copy-horizontal">左右反転コピー</a>」と同じです。</p>
+<div class="gallery">
+<figure><img src="img/selection_flip_before.png?v=462b2218" alt="元（選択範囲の長方形）" width="340" height="340" loading="lazy">
+<figcaption>元（選択範囲の長方形）</figcaption></figure>
+<figure><img src="img/selection_flip_vertical.png?v=febab76c" alt="上下反転コピー後" width="340" height="340" loading="lazy">
+<figcaption>上下反転コピー後</figcaption></figure></div>
+<p class="gallery-cap">赤と青の点を描いたレイヤーで、点を含む長方形を選択して、「上下反転コピー」を実行したとき。長方形の中央を軸にした、上下が逆の複製が重なる</p>
+<p>レイヤーの右クリックメニューでは「選択範囲を反転コピー (上下)」です。</p>
+</section>
+<h2 id="transform">移動と変形</h2>
+<section class="item">
+<h3 id="move">移動</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a href="#selection-panel">「選択範囲」小窓</a></dd></div>
+<div>
+<dt>キー</dt>
+<dd><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>T</kbd></span>（2Dビューを操作しているとき）</dd></div>
+</dl>
+<p>選択しているレイヤーの、選択範囲の内側の画素を切り取り、位置、大きさ、角度を変えられる状態にします。</p>
+<div class="gallery">
+<figure><img src="img/selection_move_before.png?v=d55e56bf" alt="移動前" width="340" height="340" loading="lazy">
+<figcaption>移動前</figcaption></figure>
+<figure><img src="img/selection_move_dragging.png?v=311a98ee" alt="移動中（右下へドラッグ）" width="340" height="340" loading="lazy">
+<figcaption>移動中（右下へドラッグ）</figcaption></figure>
+<figure><img src="img/selection_move_after.png?v=c6ec9413" alt="確定後" width="340" height="340" loading="lazy">
+<figcaption>確定後</figcaption></figure></div>
+<p class="gallery-cap">赤い点を長方形で選択して「移動」を実行し、枠の内側を右下へドラッグして「確定」したとき。青い点は選択範囲の外なので動かない</p>
+<ol class="steps">
+<li>
+<div class="step-main">「選択範囲」の小窓の「移動」をクリックする。</div></li>
+<li>
+<div class="step-main">変形の枠をドラッグして、位置、大きさ、角度を変更する。</div></li>
+<li>
+<div class="step-main">小窓の「確定」をクリックする（または <span class="keys"><kbd>Enter</kbd></span> を押す）。</div>
+<div class="step-sub">画素が移動した先に描画され、選択範囲も移動した先の形になります。</div></li>
+</ol>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>ドラッグする場所</th><th>結果</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">枠の内側</th><td>移動します。</td></tr>
+<tr><th scope="row">枠の四隅</th><td>拡大、縮小します。倍率は 0.05 から 16 までです。</td></tr>
+<tr><th scope="row">回転のつまみ</th><td>回転します。角度は -180° から 180° までです。</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li>確定した移動は、1回の取り消しで元に戻ります。</li>
+<li>2Dビューと3Dビューのどちらでも操作できます。3Dビューでは、カーソルがモデルの上にある間だけ移動が進みます。</li>
+<li>移動中は、ツールがブラシに切り替わります。矩形選択、なげなわ選択、色域選択のいずれかを使用中に開始した場合は、確定またはキャンセルの後に、そのツールへ戻ります。</li>
+</ul>
+<div class="box warn"><span class="box-label">注意</span>
+<div>
+<p>透明度ロックがオンのレイヤーでは、移動を開始できません。</p></div></div>
+</section>
+<section class="item">
+<h3 id="move-items">移動中</h3>
+<p>移動中に、「選択範囲」の小窓で使う項目です。</p>
+<figure class="pair">
+<div class="pair-row">
+<div>
+<div class="pair-label">移動を開始した直後（倍率 1、角度 0）</div><img src="img/selection_move-items_before.png?v=60f2bf91" alt="移動を開始した直後（倍率 1、角度 0）" width="228" height="171" loading="lazy"></div>
+<div>
+<div class="pair-label">倍率 1.5、角度 30 度に変えた状態</div><img src="img/selection_move-items_after.png?v=73f25247" alt="倍率 1.5、角度 30 度に変えた状態" width="228" height="171" loading="lazy"></div></div>
+<figcaption>赤い棒と青い点を長方形で囲んで「移動」を開始し、変形の枠で倍率と角度を変えたとき</figcaption></figure>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>項目</th><th>内容</th></tr>
+</thead>
+<tbody>
+<tr id="move-flip-h"><th scope="row">「左右反転」</th><td>オンにすると、移動中の内容が左右に反転します。移動を開始するたびにオフになります。</td></tr>
+<tr id="move-flip-v"><th scope="row">「上下反転」</th><td>オンにすると、移動中の内容が上下に反転します。移動を開始するたびにオフになります。</td></tr>
+<tr id="move-snap"><th scope="row">「スナップ」</th><td>磁石のアイコンの切り替えです。オンにすると、移動、拡大縮小、回転が、区切りの位置や角度に吸着します。デカールとパターンの配置と共通の設定です（<a href="tool-common.html#snap">ツールの共通操作</a>）。</td></tr>
+<tr id="move-copy"><th scope="row">「コピー」</th><td>移動、変形した後の状態の画素をコピーします（<a href="#copy">コピー</a>）。</td></tr>
+<tr id="move-paste"><th scope="row">「貼り付け」</th><td>コピーした内容を貼り付けます（<a href="#paste">貼り付け</a>）。進行中の移動は取りやめになります。</td></tr>
+<tr id="move-reset"><th scope="row">「リセット」</th><td>位置、倍率、角度、反転を、移動を開始したときの状態に戻します。移動中の状態は続きます。</td></tr>
+<tr id="move-commit"><th scope="row">「確定」</th><td>画素を、移動した先に描画します。</td></tr>
+<tr id="move-cancel"><th scope="row">「キャンセル」</th><td>移動を取り消し、画素と選択範囲を、移動を始める前の状態に戻します。</td></tr>
+</tbody>
+</table></div>
+</section>
+<h2 id="copy-paste">コピーと貼り付け</h2>
+<section class="item">
+<h3 id="copy">コピー</h3>
+<dl class="spec">
+<div>
+<dt>キー</dt>
+<dd><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>C</kbd></span>（2Dビューを操作しているとき）</dd></div>
+</dl>
+<p>選択しているレイヤーの、選択範囲の内側の画素と、選択範囲の形をコピーします。<br>コピーした内容は Mesh Painter の中に保持されます。OS のクリップボードには入らないため、ほかのソフトウェアには貼り付けられません。</p>
+<p>選択範囲の移動中に実行すると、移動、変形した後の状態の画素と形がコピーされます。</p>
+<ul>
+<li>矩形選択、なげなわ選択の「ツール設定」の「コピー」</li>
+<li>移動中の「選択範囲」の小窓の「コピー」</li>
+<li><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>C</kbd></span>（<a href="#shortcuts">ショートカット</a>）</li>
+</ul>
+</section>
+<section class="item">
+<h3 id="paste">貼り付け</h3>
+<dl class="spec">
+<div>
+<dt>キー</dt>
+<dd><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>V</kbd></span>（2Dビューを操作しているとき）</dd></div>
+</dl>
+<p>コピーした画素を、新しいレイヤーに貼り付けます。</p>
+<ol class="steps">
+<li>
+<div class="step-main">「貼り付け」をクリックする（または2Dビューの上で <span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>V</kbd></span> を押す）。</div>
+<div class="step-sub">選択しているレイヤーの上に「貼り付けレイヤー」という名前のレイヤーが作成され、コピーした画素が、コピー元と同じ位置に配置されます。</div>
+<div class="step-sub">選択範囲は、コピーしたときの形になります。貼り付けた内容は、そのまま<a href="#move">移動</a>の状態です。</div></li>
+<li>
+<div class="step-main">変形の枠をドラッグして位置、大きさ、角度を変更し、「確定」をクリックする。</div></li>
+</ol>
+<ul>
+<li>矩形選択、なげなわ選択の「ツール設定」の「貼り付け」</li>
+<li>移動中の「選択範囲」の小窓の「貼り付け」</li>
+<li><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>V</kbd></span>（<a href="#shortcuts">ショートカット</a>）</li>
+</ul>
+<ul>
+<li>選択範囲の移動中に実行すると、進行中の移動は確定されずに取りやめになり、画素は元の位置に戻ります。</li>
+<li>貼り付けは、コピー元と同じ大きさのテクスチャの編集対象でだけ実行できます。</li>
+<li>貼り付けるには、レイヤーの数を上限未満にします。</li>
+</ul>
+</section>
+<h2 id="other">全選択とマスク作成</h2>
+<section class="item">
+<h3 id="select-all">全選択</h3>
+<dl class="spec">
+<div>
+<dt>キー</dt>
+<dd><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>A</kbd></span>（2Dビューを操作しているとき）</dd></div>
+</dl>
+<p>テクスチャの全体を選択範囲にします。</p>
+<p>実行する方法は、ショートカットだけです。</p>
+</section>
+<section class="item">
+<h3 id="mask-from-selection">選択範囲からマスクを作成</h3>
+<dl class="spec">
+<div>
+<dt>場所</dt>
+<dd><a class="place" href="screen.html#area-9">レイヤーの右クリックメニュー</a></dd></div>
+</dl>
+<p>選択範囲の形を、右クリックしたレイヤーのレイヤーマスクにします。<br>実行すると、レイヤーの内容のうち、選択範囲の内側だけが表示され、外側が隠れます。</p>
+<div class="gallery">
+<figure><img src="img/layer_mask_selection.png?v=66abee21" alt="選択範囲（長方形）" width="382" height="212" loading="lazy">
+<figcaption>選択範囲（長方形）</figcaption></figure>
+<figure><img src="img/layer_mask_enabled_sel.png?v=ed50fcff" alt="マスクを作成した後" width="382" height="212" loading="lazy">
+<figcaption>マスクを作成した後</figcaption></figure></div>
+<p class="gallery-cap">赤い波線のレイヤーで、中央の長方形を選択して「選択範囲からマスクを作成」を実行したとき。選択範囲の外側の赤い線が隠れる</p>
+<ol class="steps">
+<li>
+<div class="step-main">選択ツールで、レイヤーの内容を残す場所を選択範囲にする。</div></li>
+<li>
+<div class="step-main">レイヤーパネルで、マスクを付けるレイヤーを右クリックし、「選択範囲からマスクを作成」を選択する。</div>
+<div class="step-sub">右クリックしたレイヤーが選択され、選択範囲の形のマスクが作成されます。</div></li>
+</ol>
+<ul>
+<li>レイヤーに、有効なマスクがすでにあるときは、マスクの内容が選択範囲の形に書き換えられます。</li>
+<li>マスクが無いとき、またはマスクが無効のときは、新しいマスクが作成され、有効になります。</li>
+</ul>
+<p>マスクの編集と、有効、無効の切り替え：<a href="layers.html">レイヤー</a></p>
+</section>
+<h2 id="shortcuts">ショートカット</h2>
+<p>選択範囲のショートカットは、カーソルが2Dビューの上にあるときだけ働きます。分離した2Dビューと、2Dビューの小窓の上でも働きます。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>既定のキー</th><th>操作</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row"><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>A</kbd></span></th><td><a href="#select-all">全選択</a></td></tr>
+<tr><th scope="row"><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>D</kbd></span></th><td><a href="#clear-selection">キャンセル</a>（一覧での名前は「選択範囲をキャンセル」）</td></tr>
+<tr><th scope="row"><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>C</kbd></span></th><td><a href="#copy">コピー</a></td></tr>
+<tr><th scope="row"><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>V</kbd></span></th><td><a href="#paste">貼り付け</a></td></tr>
+<tr><th scope="row"><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>T</kbd></span></th><td><a href="#move">移動</a></td></tr>
+</tbody>
+</table></div>
+<ul>
+<li>3Dビューで作業しているときは、同じ操作を「選択範囲」の小窓と「ツール設定」のボタンで実行できます。</li>
+</ul>
+<p>キーの割り当ては、<a href="shortcuts.html">ショートカット</a>の設定で変更できます。</p>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="tool-select-rect.html">矩形選択</a>：長方形で囲んで選択します。</li>
+<li><a href="layers.html">レイヤー</a>：塗りつぶし、反転コピー、マスクの作成は、レイヤーの右クリックメニューからも実行します。</li>
+<li><a href="tool-common.html">ツールの共通操作</a>：確定前の操作があるときの確認と、スナップの設定</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#about">概要</a></li>
+<li class="l2"><a href="#combine">重ね方</a></li>
+<li class="l2"><a href="#selection-panel">「選択範囲」小窓</a></li>
+<li class="l2"><a href="#panel-items">小窓（選択範囲あり）</a></li>
+<li class="l3"><a href="#clear-selection">キャンセル</a></li>
+<li class="l3"><a href="#invert">反転</a></li>
+<li class="l3"><a href="#amount">量の欄 (px)</a></li>
+<li class="l3"><a href="#expand">拡張</a></li>
+<li class="l3"><a href="#shrink">縮小</a></li>
+<li class="l3"><a href="#feather">ぼかし</a></li>
+<li class="l3"><a href="#fill">塗りつぶし</a></li>
+<li class="l3"><a href="#flip-copy-horizontal">左右反転コピー</a></li>
+<li class="l3"><a href="#flip-copy-vertical">上下反転コピー</a></li>
+<li class="l2"><a href="#transform">移動と変形</a></li>
+<li class="l3"><a href="#move">移動</a></li>
+<li class="l3"><a href="#move-items">移動中</a></li>
+<li class="l2"><a href="#copy-paste">コピーと貼り付け</a></li>
+<li class="l3"><a href="#copy">コピー</a></li>
+<li class="l3"><a href="#paste">貼り付け</a></li>
+<li class="l2"><a href="#other">全選択とマスク作成</a></li>
+<li class="l3"><a href="#select-all">全選択</a></li>
+<li class="l3"><a href="#mask-from-selection">選択範囲からマスクを作成</a></li>
+<li class="l2"><a href="#shortcuts">ショートカット</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>

@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>散布 | Mesh Painter ガイド</title>
+<meta name="description" content="Mesh Painter v1.0.5 の使い方、ツール、設定の説明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css?v=202611270932">
+</head>
+<body class="k-doc">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<button type="button" class="menu-btn" id="menu-btn" aria-controls="side" aria-expanded="false">ページ一覧</button>
+<a class="brand" href="index.html">Mesh Painter ガイド<span class="ver">v1.0.5</span></a>
+</header>
+<div class="shell">
+<nav class="side" id="side" aria-label="ページ一覧">
+<div class="side-head"><span>ページ一覧</span><button type="button" class="side-close" id="side-close">閉じる</button></div>
+<ul class="side-top">
+<li><a href="start.html"><span>はじめに</span></a></li>
+<li><a href="purpose.html"><span>やりたいことから探す</span></a></li>
+<li><a href="screen.html"><span>画面から探す</span></a></li>
+</ul>
+<details>
+<summary><span>開始と保存</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="target.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-target"></use></svg><span>開始とタブ</span></a></li>
+<li><a href="save.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-save"></use></svg><span>保存と書き出し</span></a></li>
+<li><a href="import.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-file-open"></use></svg><span>読み込み</span></a></li>
+<li><a href="history.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-undo"></use></svg><span>取り消しと履歴</span></a></li>
+<li><a href="trial.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hourglass"></use></svg><span>体験版の制限</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>ツール</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="tool-brush.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-paint"></use></svg><span>ブラシ</span></a></li>
+<li><a href="tool-eraser.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eraser"></use></svg><span>消しゴム</span></a></li>
+<li><a href="tool-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>ぼかし / 指先</span></a></li>
+<li><a href="tool-eyedropper.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eyedropper"></use></svg><span>スポイト</span></a></li>
+<li><a href="tool-warp.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-warp"></use></svg><span>歪み変形</span></a></li>
+<li><a href="tool-curve.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-curve-path"></use></svg><span>曲線パス</span></a></li>
+<li><a href="tool-gradient.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient"></use></svg><span>グラデーション</span></a></li>
+<li><a href="tool-fill-island.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-fill"></use></svg><span>塗りつぶし (UV島)</span></a></li>
+<li><a href="tool-bucket.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-bucket"></use></svg><span>バケツ塗り (色の境界)</span></a></li>
+<li><a href="tool-decal.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-decal"></use></svg><span>デカール</span></a></li>
+<li><a href="tool-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-place"></use></svg><span>テキスト配置</span></a></li>
+<li><a href="tool-pattern.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-pattern"></use></svg><span>パターン</span></a></li>
+<li><a href="tool-select-rect.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select-rect"></use></svg><span>矩形選択</span></a></li>
+<li><a href="tool-select-lasso.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lasso"></use></svg><span>なげなわ選択</span></a></li>
+<li><a href="tool-select-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-range-select"></use></svg><span>色域選択</span></a></li>
+<li><a href="tool-select-pen.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-selection-pen"></use></svg><span>選択ペン</span></a></li>
+<li><a href="selection.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-select"></use></svg><span>選択範囲</span></a></li>
+<li><a href="tool-common.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tools"></use></svg><span>ツールの共通操作</span></a></li>
+</ul>
+</details>
+<details open>
+<summary><span>ブラシ</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="brush-list.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list-details"></use></svg><span>ブラシ一覧</span></a></li>
+<li><a href="bs-window.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>ブラシ設定ウィンドウ</span></a></li>
+<li class="sub"><a href="bs-basic.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-info-circle"></use></svg><span>基本</span></a></li>
+<li class="sub"><a href="bs-size.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-measure"></use></svg><span>ブラシサイズ</span></a></li>
+<li class="sub"><a href="bs-ink.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-droplet"></use></svg><span>インク</span></a></li>
+<li class="sub"><a href="bs-secondary.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-swatch"></use></svg><span>2ndカラー</span></a></li>
+<li class="sub"><a href="bs-color-jitter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-color-filter"></use></svg><span>色変化</span></a></li>
+<li class="sub"><a href="bs-tip.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ballpen"></use></svg><span>ペン先</span></a></li>
+<li class="sub"><a href="bs-dual.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-circles"></use></svg><span>デュアル</span></a></li>
+<li class="sub"><a href="bs-grain.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-texture"></use></svg><span>質感</span></a></li>
+<li class="sub"><a href="bs-stroke.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-scribble"></use></svg><span>ストローク</span></a></li>
+<li class="sub"><a href="bs-scatter.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg><span>散布</span></a></li>
+<li class="sub"><a href="bs-dynamics.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-activity"></use></svg><span>ダイナミクス</span></a></li>
+<li class="sub"><a href="bs-pressure.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-hand-finger"></use></svg><span>筆圧</span></a></li>
+<li><a href="bs-items.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-list"></use></svg><span>ブラシ設定項目一覧</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layers.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-stack-2"></use></svg><span>レイヤー</span></a></li>
+<li><a href="layer-text.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-text-size"></use></svg><span>テキストレイヤー</span></a></li>
+<li><a href="layer-folders.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-folder"></use></svg><span>フォルダー</span></a></li>
+<li><a href="layer-appearance.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-eye-open"></use></svg><span>表示と重ね方</span></a></li>
+<li><a href="layer-mask.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-mask"></use></svg><span>レイヤーマスク</span></a></li>
+<li><a href="layer-locks.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-lock"></use></svg><span>ロック</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>レイヤー効果</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="layer-effects.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-sparkles"></use></svg><span>レイヤー効果</span></a></li>
+<li><a href="le-edge.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-edge-effect"></use></svg><span>縁取り・縁ぼかし</span></a></li>
+<li><a href="le-color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-tune"></use></svg><span>色調補正</span></a></li>
+<li><a href="le-blur.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-blur"></use></svg><span>一括ぼかし</span></a></li>
+<li><a href="le-filter.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-filter"></use></svg><span>フィルターレイヤー</span></a></li>
+<li><a href="le-gradient-map.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-gradient-map"></use></svg><span>グラデーションマップ</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>画面とパネル</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="view.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-cube-3d-sphere"></use></svg><span>ビューと表示</span></a></li>
+<li><a href="color.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-palette"></use></svg><span>カラー</span></a></li>
+<li><a href="assist.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-ruler-2"></use></svg><span>補助パネル</span></a></li>
+<li><a href="panels.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-panels"></use></svg><span>パネル配置</span></a></li>
+</ul>
+</details>
+<details>
+<summary><span>設定とキー</span><svg class="ic chev" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-chevron-down"></use></svg></summary>
+<ul>
+<li><a href="prefs.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-settings"></use></svg><span>環境設定</span></a></li>
+<li><a href="shortcuts.html"><svg class="ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-keyboard"></use></svg><span>ショートカット</span></a></li>
+</ul>
+</details>
+<ul class="side-bottom">
+<li><a href="about.html"><span>製品紹介</span></a></li>
+<li><a href="licenses.html"><span>ライセンス</span></a></li>
+</ul>
+</nav>
+<div class="side-backdrop" id="side-backdrop"></div>
+<div class="frame has-toc">
+<main id="main">
+<nav class="crumb" aria-label="現在の位置"><a href="index.html">機能一覧</a><span class="sep" aria-hidden="true">›</span><a href="index.html#grp-3">ブラシ</a>
+</nav>
+<h1><svg class="ic h1-ic" aria-hidden="true"><use href="assets/icons.svg?v=202611270932#i-grain"></use></svg>散布</h1>
+<dl class="facts">
+<div>
+<dt>対象</dt>
+<dd>ブラシ、消しゴム</dd></div>
+</dl>
+<details class="toc-inline">
+<summary>このページの内容</summary>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#items">項目</a></li>
+<li class="l3"><a href="#scatter-unit">単位</a></li>
+<li class="l3"><a href="#scatter-width">散布幅</a></li>
+<li class="l3"><a href="#particle-density">粒子密度</a></li>
+<li class="l3"><a href="#scatter-distribution">分布</a></li>
+<li class="l3"><a href="#scatter-min-spacing">最小間隔 (px)</a></li>
+<li class="l3"><a href="#scatter-dot-min">点サイズ最小 (px)</a></li>
+<li class="l3"><a href="#scatter-dot-max">点サイズ最大 (px)</a></li>
+<li class="l3"><a href="#scatter-center">中心にも描画</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</details>
+<h2 id="items">項目</h2>
+<figure class="shot"><img src="img/bs_scatter.png?v=b53e5220" alt="「散布」の区分を開いたブラシ設定ウィンドウ" width="359" height="560" loading="lazy"></figure>
+<p>線は、<a href="bs-ink.html">スタンプ</a>を、経路に沿って「<a href="bs-stroke.html#spacing">間隔</a>」ごとに配置して描画されます。<br>散布を使用すると、配置する位置が、経路の上の位置を中心とする円の中のランダムな位置へ移動します。</p>
+<section class="item">
+<h3 id="scatter-unit">単位</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>ブラシ比 / px</dd></div>
+</dl>
+<p>「<a href="#scatter-width">散布幅</a>」の値の単位を選択します。</p>
+<ul>
+<li>ブラシ比：散布幅を、ブラシの半径に対する倍率で指定します。「<a href="bs-size.html#size">サイズ (px)</a>」を変更すると、ばらつく範囲も同じ割合で変わります。</li>
+<li>px：散布幅を、テクスチャのピクセル数で指定します。「サイズ (px)」を変更しても、ばらつく範囲は変わりません。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>ブラシ比 3、サイズ 16</span><span>ブラシ比 3、サイズ 48</span><span>px 24、サイズ 16</span><span>px 24、サイズ 48</span></div><img src="img/fx/bs-scatter__scatter-unit.png?v=92bbf022" alt="ブラシ比 3、サイズ 16、ブラシ比 3、サイズ 48、px 24、サイズ 16、px 24、サイズ 48 の線の比較" width="399" height="382" loading="lazy"></div>
+<figcaption>ペン、間隔 0.6、粒子密度 1、「中心にも描画」オフの線。「単位」、散布幅、サイズだけを替えています。</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="scatter-width">散布幅</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>「ブラシ比」のとき 0〜4、「px」のとき 0〜4096</dd></div>
+</dl>
+<p>スタンプがばらつく範囲の半径です。経路の上の位置から、この半径の円の中に、スタンプが配置されます。</p>
+<ul>
+<li>値が大きいほど、スタンプが経路から遠くまでばらつき、線の幅が広がります。</li>
+</ul>
+<p>「単位」が「ブラシ比」のとき、1 はブラシの半径と同じ距離、2 はブラシのサイズ（直径）と同じ距離です。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>1</span><span>3</span></div><img src="img/fx/bs-scatter__scatter-width.png?v=77637ffb" alt="0、1、3 の線の比較" width="399" height="331" loading="lazy"></div>
+<figcaption>サイズ 16、間隔 0.6、単位「ブラシ比」、粒子密度 1、「中心にも描画」オフの線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="particle-density">粒子密度</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>1〜32</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「散布幅」が 0 より大きいとき</dd></div>
+</dl>
+<p>経路の上の 1 つの位置につき、スタンプを配置する数です。</p>
+<ul>
+<li>値が大きいほど、同じ範囲に配置される数が増え、粒の詰まった線になります。</li>
+</ul>
+<p>粒の詰まり方は、「<a href="bs-stroke.html#spacing">間隔</a>」でも変わります。間隔が小さいほど、配置する位置そのものが増えます。<br>筆圧で数を変えるには、「<a href="bs-dynamics.html#dyn-scatter">ダイナミクス</a>」の「散布」を使用します。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>1</span><span>4</span><span>16</span></div><img src="img/fx/bs-scatter__particle-density.png?v=4a033bdf" alt="1、4、16 の線の比較" width="399" height="331" loading="lazy"></div>
+<figcaption>サイズ 16、間隔 0.6、散布幅 3 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="scatter-distribution">分布</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>均一 / ガウス / 中心寄り / 外側寄り / リング / 自然</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「散布幅」が 0 より大きいとき</dd></div>
+</dl>
+<p>「散布幅」の円の中で、スタンプがどの位置に多く配置されるかを選択します。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>選択肢</th><th>配置される位置</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">均一</th><td>円の中に、偏りなく配置されます。</td></tr>
+<tr><th scope="row">ガウス</th><td>円の中心の近くに多く、中心から離れるほどなめらかに少なくなります。</td></tr>
+<tr><th scope="row">中心寄り</th><td>「ガウス」より強く中心に集まります。</td></tr>
+<tr><th scope="row">外側寄り</th><td>円の外周の近くに多く配置されます。</td></tr>
+<tr><th scope="row">リング</th><td>円の外周の近くに限って配置されます。中心の付近が空いた、輪の形になります。</td></tr>
+<tr><th scope="row">自然</th><td>1 つの位置に配置する複数のスタンプが、重なりにくく、円の全体に散らばります。</td></tr>
+</tbody>
+</table></div>
+<p>「自然」の配置は、「粒子密度」が 2 以上のときに、ほかの選択肢との違いが現れます。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>均一</span><span>中心寄り</span><span>外側寄り</span><span>リング</span></div><img src="img/fx/bs-scatter__scatter-distribution.png?v=848c233d" alt="均一、中心寄り、外側寄り、リング の線の比較" width="399" height="374" loading="lazy"></div>
+<figcaption>サイズ 30、間隔 4、散布幅 3（半径 45 ピクセル）、粒子密度 32、点サイズ最小と最大が 8 の線。間隔が広いため、経路の上の 1 つの位置ごとに、スタンプのまとまりが 1 つずつ離れて並びます。</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="scatter-min-spacing">最小間隔 (px)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜256</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「散布幅」が 0 より大きいとき</dd></div>
+</dl>
+<p>スタンプを、経路の上の位置から、この距離以上離して配置します。</p>
+<ul>
+<li>値が大きいほど、経路の付近が空き、線の中央に隙間のある線になります。</li>
+<li>「散布幅」の半径以上の値にすると、すべてのスタンプが、「散布幅」の円の外周に配置されます。</li>
+</ul>
+<p>3Dビューで描画するときは、この項目は、「単位」が「px」のときに限って効きます。<br>「<a href="#scatter-center">中心にも描画</a>」がオンのとき、中心に配置される 1 個は、この項目の対象になりません。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>0</span><span>20</span><span>45</span></div><img src="img/fx/bs-scatter__scatter-min-spacing.png?v=9a86a6a8" alt="0、20、45 の線の比較" width="399" height="306" loading="lazy"></div>
+<figcaption>サイズ 30、間隔 4、散布幅 3（半径 45 ピクセル）、粒子密度 32、点サイズ最小と最大が 8 の線。間隔が広いため、経路の上の 1 つの位置ごとに、スタンプのまとまりが 1 つずつ離れて並びます。</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="scatter-dot-min">点サイズ最小 (px)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜256</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「散布幅」が 0 より大きいとき</dd></div>
+</dl>
+<p>散布で配置するスタンプ 1 個ずつの大きさの下限を、ピクセル数で指定します。「<a href="#scatter-dot-max">点サイズ最大 (px)</a>」と組み合わせて使用します。</p>
+<p>「点サイズ最小 (px)」と「点サイズ最大 (px)」のどちらかが 0 より大きいとき、配置されるスタンプの大きさは、「サイズ (px)」の値の代わりに、最小から最大までの範囲でランダムに決まります。</p>
+<ul>
+<li>両方が 0 のとき、スタンプの大きさは「サイズ (px)」の値で決まります。</li>
+<li>最小と最大の差が大きいほど、大きさの不ぞろいな粒が混ざります。</li>
+<li>一方が 0 のときは、すべてのスタンプが、0 でない方の値の大きさになります。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>最小 0 / 最大 30</span><span>最小 10 / 最大 30</span><span>最小 24 / 最大 30</span></div><img src="img/fx/bs-scatter__scatter-dot-min.png?v=0deabc29" alt="最小 0 / 最大 30、最小 10 / 最大 30、最小 24 / 最大 30 の線の比較" width="399" height="331" loading="lazy"></div>
+<figcaption>サイズ 16、散布幅 3、粒子密度 3、点サイズ最大 30 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="scatter-dot-max">点サイズ最大 (px)</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>0〜256</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「散布幅」が 0 より大きいとき</dd></div>
+</dl>
+<p>散布で配置するスタンプ 1 個ずつの大きさの上限を、ピクセル数で指定します。<br>大きさの決まり方は、「<a href="#scatter-dot-min">点サイズ最小 (px)</a>」に記載しています。</p>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>最小 0 / 最大 0</span><span>最小 6 / 最大 6</span><span>最小 6 / 最大 30</span></div><img src="img/fx/bs-scatter__scatter-dot-max.png?v=bce34798" alt="最小 0 / 最大 0、最小 6 / 最大 6、最小 6 / 最大 30 の線の比較" width="399" height="331" loading="lazy"></div>
+<figcaption>サイズ 16、散布幅 3、粒子密度 3 の線</figcaption></figure>
+</section>
+<section class="item">
+<h3 id="scatter-center">中心にも描画</h3>
+<dl class="spec">
+<div>
+<dt>値</dt>
+<dd>オン / オフ</dd></div>
+<div>
+<dt>条件</dt>
+<dd>「散布幅」が 0 より大きいとき</dd></div>
+</dl>
+<p>経路の上の 1 つの位置に配置するスタンプのうち、1 個を、ばらつかせずに経路の上に配置するかどうかを切り替えます。</p>
+<ul>
+<li>オン：1 個は経路の上に配置され、残りが周囲にばらつきます。線の芯が残ります。「粒子密度」が 1 のときは、すべてのスタンプが経路の上に配置されるため、散布の効果は現れません。</li>
+<li>オフ：すべてのスタンプが、周囲にばらついて配置されます。</li>
+</ul>
+<figure class="fx">
+<div class="fx-grid">
+<div class="fx-labels" aria-hidden="true"><span>オン</span><span>オフ</span></div><img src="img/fx/bs-scatter__scatter-center.png?v=6f07c87b" alt="オン、オフ の線の比較" width="399" height="255" loading="lazy"></div>
+<figcaption>サイズ 16、散布幅 3、粒子密度 3 の線</figcaption></figure>
+</section>
+<h2 id="related">関連</h2>
+<ul>
+<li><a href="bs-window.html">ブラシ設定ウィンドウ</a>：区分の一覧と、ブラシ設定ウィンドウの開き方。</li>
+<li><a href="bs-dynamics.html#dyn-scatter">ダイナミクス</a>：筆圧で、1 つの位置に配置する数を変える設定は、ダイナミクスの区分の「散布」にあります。</li>
+<li><a href="bs-stroke.html#spacing">ストローク</a>：配置する位置の間隔は、ストロークの区分の「間隔」で設定します。</li>
+<li><a href="bs-tip.html">ペン先</a>：スタンプの形は、ペン先の区分で設定します。</li>
+</ul>
+</main>
+<nav class="toc" aria-label="このページの内容">
+<div class="toc-title">このページの内容</div>
+<ul>
+<li class="l2"><a href="#items">項目</a></li>
+<li class="l3"><a href="#scatter-unit">単位</a></li>
+<li class="l3"><a href="#scatter-width">散布幅</a></li>
+<li class="l3"><a href="#particle-density">粒子密度</a></li>
+<li class="l3"><a href="#scatter-distribution">分布</a></li>
+<li class="l3"><a href="#scatter-min-spacing">最小間隔 (px)</a></li>
+<li class="l3"><a href="#scatter-dot-min">点サイズ最小 (px)</a></li>
+<li class="l3"><a href="#scatter-dot-max">点サイズ最大 (px)</a></li>
+<li class="l3"><a href="#scatter-center">中心にも描画</a></li>
+<li class="l2"><a href="#related">関連</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="assets/site.js?v=202611270932"></script>
+</body>
+</html>
